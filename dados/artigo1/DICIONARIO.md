@@ -1,0 +1,64 @@
+# Tabelas do artigo sobre a persistência das noites quentes
+
+Resultados do teste de permutação, da decomposição em três fatores, da auditoria da referência e do aquecimento uniforme, com Manaus corrigida. Os programas estão em [`codigo/artigo1`](../../codigo/artigo1). O formato é o mesmo das outras tabelas: ponto e vírgula, vírgula decimal e UTF-8 com BOM.
+
+Todas as médias nacionais e regionais são por morador, com a população do Censo 2022. As noites são contadas por ano.
+
+## Tabelas
+
+| Arquivo | Linhas | Cada linha é | Conteúdo |
+|---|---|---|---|
+| `medias_por_morador.csv` | 108 | limiar, região e medida | Média de 1970–1989 e de 2006–2025 e a mudança |
+| `permutacao_series_anuais.csv` | 1.008 | limiar, região e ano | Valor observado e valor esperado ao acaso em cada ano |
+| `permutacao_excesso.csv` | 270 | limiar, ordem dos dias, região, medida e período | Observado, esperado, excesso e razão |
+| `decomposicao_cenarios.csv` | 1.080 | os oito cenários de cada medida e região | Valores que entram na decomposição |
+| `decomposicao_tres_fatores.csv` | 135 | limiar, ordem dos dias, região e medida | Mudança do excesso e a parte de cada fator |
+| `ordem_dos_dias_media_nacional.csv` | 108 | limiar, região e medida | Média de 2006–2023 com a ordem do ERA5-Land e com a do BR-DWGD |
+| `estacoes_longas.csv` | 91 | estação do INMET | Estações com registro longo, o degrau de cada uma e o resultado individual |
+| `decomposicao_estacoes.csv` | 5 | medida | Decomposição nas 72 estações com degrau menor que 1,0 °C |
+| `decomposicao_estacoes_classes.csv` | 4 | classe de duração | Mudança e parte da ordem dos dias em sequências de 5 a 6, 7 a 9, 10 a 13 e 14 ou mais noites |
+| `decomposicao_estacoes_por_degrau.csv` | 24 | conjunto de estações e medida | A mesma decomposição com outros cortes de degrau |
+| `decomposicao_estacoes_ordem_dos_vizinhos.csv` | 28 | ordem dos dias e medida | A mesma decomposição com a ordem dos dias de estações vizinhas |
+| `auditoria_razoes_de_duracao.csv` | 410 | rede, conjunto, limiar, ordem dos dias e medida | Duração com a ordem de outra fonte, dividida pela da ordem do próprio local |
+| `auditoria_sensibilidade_nacional.csv` | 5 | medida | Média nacional se a razão das estações valesse para o Norte e o Nordeste inteiros |
+| `auditoria_aeroportos.csv` | 29 | aeroporto | Aeroportos da comparação e as noites em sequências de dez ou mais em cada ordem |
+| `auditoria_influencia_dos_aeroportos.csv` | 2 | número de aeroportos retirados | Menor e maior razão entre todas as retiradas possíveis |
+| `auditoria_pares_aeroporto_estacao.csv` | 71 | aeroporto e estação a menos de 15 km | Mínimas iguais, diferença, correlação e noites, de 2006 a 2025 |
+| `auditoria_noites_aeroporto_estacao.csv` | 19 | aeroporto e estação mais próxima | Noites a 25 °C nos mesmos dias, com as duas mínimas em grau inteiro, de 2009 a 2025 |
+| `auditoria_correlacao_diaria_norte.csv` | 9 | fonte e distância | Correlação entre um dia e o seguinte dentro do mês, municípios do Norte, 1970–1989 |
+| `auditoria_nivel_por_periodo.csv` | 14 | conjunto de estações e período | Diferença entre a referência e as estações longas |
+| `aquecimento_uniforme_regioes.csv` | 162 | aquecimento, limiar e região | De 0 a 2 °C somados a todos os dias de 2006–2025, em passos de 0,25 °C |
+| `aquecimento_uniforme_municipios.csv` | 5.570 | município | Com 0 e com 1 °C |
+
+`replicas/` guarda as réplicas do bootstrap, de onde saem os intervalos da decomposição. O conteúdo de cada arquivo está descrito em `a2_replicas.py` e `a4_estacoes_longas.py`.
+
+## Campos
+
+| Campo | Significado |
+|---|---|
+| `limiar_C` | Limiar da noite quente, 20 ou 25 °C |
+| `regiao` | Brasil, as cinco regiões, Brasil e Norte sem Manaus, e Manaus |
+| `medida` | `noites por ano`, `maior sequência` do ano ou noites em sequências de `5 ou mais`, `7 ou mais`, `10 ou mais` e `14 ou mais` |
+| `ordem_dos_dias`, `fonte_da_ordem` | Base que dá a ordem dos dias. As noites quentes de cada mês não mudam com ela |
+| `esperado_ao_acaso` | Média sobre as ordens possíveis dos dias dentro de cada mês. Exata nas sequências de 5, 7, 10 e 14 ou mais, e média de séries embaralhadas na maior sequência |
+| `excesso`, `razao` | Observado menos esperado, e observado dividido pelo esperado |
+| `periodo_da_ordem`, `periodo_da_distribuicao_entre_anos`, `periodo_da_frequencia` | De qual período vem cada fator no cenário: 1 é 1970–1989, 2 é o período recente |
+| `excesso_periodo_recente` | 2006–2025 com a ordem do ERA5-Land, 2006–2023 com a do BR-DWGD |
+| `frequencia`, `distribuicao_entre_anos`, `ordem_dos_dias` | Parte de cada fator na mudança do excesso, em noites (valor de Shapley). As três somam a mudança |
+| `parte_da_frequencia_pct` | Parte da frequência dividida pela mudança. Passa de 100% quando os outros fatores são negativos |
+| `ordem_em_um_passo` | Parte da ordem dos dias quando ela troca junto com a distribuição entre os anos, como em uma decomposição de dois fatores |
+| `*_ic95_inf`, `*_ic95_sup` | Intervalo de 95%. Vazio onde não foi calculado |
+| `ordem_dos_dias_simultaneo_inf`, `ordem_dos_dias_simultaneo_sup` | Intervalo de 95% simultâneo para as quatro durações |
+| `degrau_C`, `data_do_degrau`, `meses_comparados` | Maior mudança de média na diferença mensal entre estação e referência, a data dela e o número de meses usados |
+| `na_estimativa_principal` | `sim` quando o degrau é menor que 1,0 °C |
+| `locais` | Estações ou aeroportos na conta |
+| `duracao_media_na_ordem_de_comparacao` | Média entre os locais da medida na ordem que serve de base à razão. Com valores perto de zero, a razão se apoia em poucas noites |
+| `municipio`, `uf` em `auditoria_aeroportos.csv` | Município da célula habitada mais próxima do aeroporto, usada para ler o ERA5-Land e o BR-DWGD |
+| `minimas_iguais_pct` | Percentual dos dias em que a mínima do aeroporto e a da estação coincidem |
+| `referencia_menos_estacao_C` | Média da diferença, em °C, nas estações com 1.000 dias válidos ou mais no período |
+
+## Leitura dos intervalos
+
+Os intervalos vêm de sorteios de blocos de quatro anos. Nas estações e nos aeroportos, os locais também são sorteados, em caixas de 5°. A 25 °C, cada réplica refaz a decomposição inteira. As três partes têm intervalo próprio, e as medidas são correlacionadas entre si.
+
+No Centro-Oeste, no Sudeste e no Sul, as estações têm poucas noites em sequências longas a 25 °C, e as razões de `auditoria_razoes_de_duracao.csv` variam muito. A coluna da duração média mostra onde isso acontece.

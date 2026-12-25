@@ -1,0 +1,29 @@
+﻿ordem_dos_dias_de;estacoes;medida;mudanca;frequencia;distribuicao_entre_anos;ordem_dos_dias
+própria estação;72;5 ou mais;1,1676;0,9766;0,0194;0,1716
+própria estação;72;7 ou mais;0,9069;0,8048;-0,005;0,107
+própria estação;72;10 ou mais;0,5384;0,5368;-0,0398;0,0414
+própria estação;72;14 ou mais;0,4323;0,4134;-0,0179;0,0367
+vizinhas além de 5 km;72;5 ou mais;1,1176;1,2061;-0,0397;-0,0489
+vizinhas além de 5 km;72;7 ou mais;0,8948;0,9455;-0,0462;-0,0044
+vizinhas além de 5 km;72;10 ou mais;0,6072;0,7035;-0,0595;-0,0369
+vizinhas além de 5 km;72;14 ou mais;0,3587;0,4161;-0,0262;-0,0312
+vizinhas além de 50 km;72;5 ou mais;1,2217;1,2442;-0,0146;-0,0079
+vizinhas além de 50 km;72;7 ou mais;0,924;0,9628;-0,0481;0,0093
+vizinhas além de 50 km;72;10 ou mais;0,6236;0,7202;-0,0634;-0,0332
+vizinhas além de 50 km;72;14 ou mais;0,3821;0,4269;-0,0175;-0,0272
+vizinhas além de 200 km;72;5 ou mais;1,2552;1,2781;-0,062;0,0391
+vizinhas além de 200 km;72;7 ou mais;0,8942;0,9504;-0,0531;-0,0032
+vizinhas além de 200 km;72;10 ou mais;0,7113;0,7171;-0,0431;0,0373
+vizinhas além de 200 km;72;14 ou mais;0,4729;0,4734;-0,0004;-0,0002
+vizinha mais próxima;72;5 ou mais;1,0388;0,9901;-0,0261;0,0748
+vizinha mais próxima;72;7 ou mais;0,7812;0,7536;-0,0546;0,0822
+vizinha mais próxima;72;10 ou mais;0,4956;0,5741;-0,087;0,0085
+vizinha mais próxima;72;14 ou mais;0,2566;0,3227;-0,0448;-0,0213
+BR-DWGD;72;5 ou mais;1,1953;1,0452;0,0247;0,1254
+BR-DWGD;72;7 ou mais;0,9118;0,8406;-0,0201;0,0913
+BR-DWGD;72;10 ou mais;0,5216;0,5298;-0,0632;0,055
+BR-DWGD;72;14 ou mais;0,3728;0,4063;-0,0554;0,022
+ERA5-Land;72;5 ou mais;1,7278;1,7035;-0,0359;0,0602
+ERA5-Land;72;7 ou mais;1,4408;1,4895;-0,0715;0,0228
+ERA5-Land;72;10 ou mais;1,1559;1,2223;-0,0742;0,0078
+ERA5-Land;72;14 ou mais;0,9584;0,8848;-0,0045;0,0781

@@ -22,6 +22,8 @@ Tabelas da versão 2.2. Todas usam ponto e vírgula como separador, vírgula com
 | `observado_1970_2025_ponderado.csv`, `observado_1970_2025_ponderado_25C.csv` | 36.120 | município de São Paulo e ano | Noites observadas |
 | `conferencia_com_estacoes.csv` | 477 | estação paulista e ano | Noites de 20 °C na estação e no painel |
 
+As tabelas das análises de persistência ficam em `artigo1/`, com [dicionário próprio](artigo1/DICIONARIO.md).
+
 As tabelas nacionais têm 5.570 municípios. Fernando de Noronha fica fora, porque a grade não cobre a ilha.
 
 ## Campos comuns

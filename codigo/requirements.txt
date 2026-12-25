@@ -1,5 +1,5 @@
 # Python 3.13.18
-# programas 1 a 5
+# programas 1 a 5 e artigo1, que também usa o g++
 numpy==2.5.3
 pandas==3.0.5
 scipy==1.18.1

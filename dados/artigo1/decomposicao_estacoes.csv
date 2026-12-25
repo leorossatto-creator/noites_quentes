@@ -1,0 +1,6 @@
+﻿medida;estacoes;excesso_1970_1989;excesso_2006_2025;mudanca;mudanca_ic95_inf;mudanca_ic95_sup;frequencia;frequencia_ic95_inf;frequencia_ic95_sup;distribuicao_entre_anos;distribuicao_entre_anos_ic95_inf;distribuicao_entre_anos_ic95_sup;ordem_dos_dias;ordem_dos_dias_ic95_inf;ordem_dos_dias_ic95_sup;ordem_dos_dias_simultaneo_inf;ordem_dos_dias_simultaneo_sup;parte_da_frequencia_pct;replicas
+maior sequência;72;0,1857;0,5352;0,3495;0,1638;0,7162;0,3241;0,1708;0,602;-0,0193;-0,0805;0,124;0,0447;-0,0445;0,1415;;;92,7;400
+5 ou mais;72;0,2833;1,4868;1,2035;0,4602;2,3104;1,0149;0,3821;1,9852;0,0041;-0,1845;0,2153;0,1845;-0,0029;0,4086;-0,0923;0,4612;84,3;2400
+7 ou mais;72;0,1728;1,1198;0,9471;0,2895;1,9259;0,8316;0,2589;1,6898;-0,009;-0,1924;0,2015;0,1245;-0,0513;0,3389;-0,1426;0,3916;87,8;2400
+10 ou mais;72;0,1316;0,7329;0,6013;0,0908;1,4538;0,5826;0,1402;1,2785;-0,0271;-0,217;0,2166;0,0458;-0,1684;0,249;-0,2235;0,315;96,9;2400
+14 ou mais;72;0,0234;0,5069;0,4835;0,0685;1,1421;0,4422;0,0813;1,0552;-0,0043;-0,1811;0,2131;0,0456;-0,1206;0,2035;-0,1695;0,2608;91,5;2400

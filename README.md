@@ -13,7 +13,9 @@ Autor: Leonardo Rossatto Queiroz, doutor em Ciência do Sistema Terrestre (INPE)
 |---|---|
 | `brasil.html`, `index.html`, `brasil/` | Os dois painéis e os dados de cada estado |
 | `dados/` | 20 tabelas CSV. O significado de cada campo está em [`dados/DICIONARIO.md`](dados/DICIONARIO.md) |
+| `dados/artigo1/` | 21 tabelas das análises de persistência das noites quentes, com [dicionário próprio](dados/artigo1/DICIONARIO.md), e as réplicas dos intervalos |
 | `codigo/` | Programas que geram a referência, a correção de Manaus, as contagens, a confiança, a validação e as tabelas |
+| `codigo/artigo1/` | Programas do teste de permutação, da decomposição, da auditoria e do aquecimento uniforme |
 | `CITATION.cff` | Como citar |
 
 ## Método
@@ -68,6 +70,44 @@ Conferência em 25/12/2026. Na versão 2.1, a referência, as contagens observad
 
 O caderno de preparação é o registro das células que montaram as entradas, sem execução direta de ponta a ponta. As bases originais somam dezenas de gigabytes e ficam nos endereços da lista de fontes. A montagem das páginas HTML fica fora desta pasta.
 
+## Análises de persistência
+
+Quatro análises de um artigo em preparação sobre as sequências de noites quentes, todas com Manaus corrigida.
+
+| Análise | Pergunta |
+|---|---|
+| Permutação | As noites quentes vêm mais agrupadas do que viriam ao acaso dentro de cada mês? |
+| Decomposição em três fatores | Quanto da mudança desde 1970–1989 vem da frequência das noites, da distribuição do calor entre os anos e da ordem dos dias? |
+| Auditoria da referência | O ERA5-Land e o BR-DWGD reproduzem a duração das sequências medida em 648 estações do INMET e em 29 aeroportos? |
+| Aquecimento uniforme | O que acontece com as noites e com as sequências quando todos os dias ficam até 2 °C mais quentes? |
+
+| Programa em `codigo/artigo1/` | Lê | Grava |
+|---|---|---|
+| `a1_base.py` | `RB.npy`, `cel_br.npz`, `br_mean.npy` e as saídas de `1b_manaus.py` | A base do artigo, com as quatro linhas de Manaus |
+| `a2_replicas.py` | A base do artigo | As réplicas da decomposição nacional |
+| `a3_permutacao_decomposicao.py` | A base do artigo e as réplicas | `medias_por_morador.csv`, `permutacao_*.csv`, `decomposicao_cenarios.csv`, `decomposicao_tres_fatores.csv` e `ordem_dos_dias_media_nacional.csv` |
+| `a4_estacoes_longas.py` | Estações, a referência e as réplicas | `estacoes_longas.csv` e `decomposicao_estacoes*.csv` |
+| `a5_auditoria.py` | Estações, aeroportos, as três bases e as tabelas de a3 e a4 | `auditoria_*.csv` |
+| `a6_aquecimento_uniforme.py` | A base do artigo | `aquecimento_uniforme_*.csv` |
+| `../baixar/aeroportos_noaa.py` | Arquivos diários da NOAA/NCEI | `gsod.pkl`, a mínima diária dos aeroportos |
+
+`nucleo.py` e `nucleo_estacoes.py` guardam as contagens e as trocas usadas por esses programas. A parte pesada está em `tresf.cpp`, compilado com o `g++` na primeira execução.
+
+```
+cd codigo
+python baixar/aeroportos_noaa.py PASTA
+cd artigo1
+python a1_base.py PASTA PASTA_MANAUS PASTA_ARTIGO
+python a3_permutacao_decomposicao.py PASTA_ARTIGO ../../dados/artigo1/replicas PASTA_SAIDA
+python a4_estacoes_longas.py PASTA ../../dados/artigo1/replicas PASTA_SAIDA
+python a5_auditoria.py PASTA PASTA_SAIDA PASTA_SAIDA
+python a6_aquecimento_uniforme.py PASTA_ARTIGO PASTA_SAIDA
+```
+
+As réplicas nacionais levam cerca de duas horas em dois núcleos e por isso acompanham as tabelas, em `dados/artigo1/replicas/`. O comando que gera cada arquivo está no cabeçalho de `a2_replicas.py` e de `a4_estacoes_longas.py`.
+
+Conferência em 25/12/2026. As 21 tabelas saíram destes programas. As réplicas publicadas são as do estudo, e uma amostra foi refeita com as mesmas sementes: dez da média nacional e dez das estações. As das estações saíram idênticas. Nas nacionais, a única diferença está no valor esperado ao acaso da maior sequência, que usa séries embaralhadas, nas médias que incluem Manaus. Ela fica perto de 0,02 noite por réplica no país, porque a correção da cidade entrou depois dos primeiros sorteios.
+
 ## Fontes
 
 | Base | Endereço |
@@ -78,12 +118,13 @@ O caderno de preparação é o registro das células que montaram as entradas, s
 | Modelos climáticos | NEX-GDDP-CMIP6, NASA (NCCS THREDDS) |
 | Estações do INMET | Zenodo [19964979](https://doi.org/10.5281/zenodo.19964979) (automáticas) e [17634937](https://doi.org/10.5281/zenodo.17634937) (convencionais) |
 | Aeroportos de Manaus | NOAA/NCEI, [Global Surface Summary of the Day](https://www.ncei.noaa.gov/data/global-summary-of-the-day/), registros 82111099999 (Eduardo Gomes, SBEG) e 82332099999 (Ponta Pelada, SBMN) |
+| Aeroportos da auditoria | NOAA/NCEI, Global Surface Summary of the Day, [gov.noaa.ncdc:C00516](https://www.ncei.noaa.gov/data/global-summary-of-the-day/), aeroportos brasileiros de 1970 a 2025. Os 29 usados estão em `dados/artigo1/auditoria_aeroportos.csv` |
 | População e malha municipal | IBGE, grade estatística de 1 km do Censo 2022 e malha de 2025 |
 | Aquecimento global e sensibilidade dos modelos | IPCC AR6 WGI e Hausfather et al. (2022), Zenodo [6476375](https://doi.org/10.5281/zenodo.6476375) |
 
 ## Versões
 
-**2.2** (25/12/2026). Corrige a referência de Manaus, cujo nível acompanhava um único registro não homogêneo, o da estação 82331. Em 2006–25, a cidade passa de 193 para 53 noites de 25 °C por ano, e a maior sequência, de 46 para 11. Na média do país, 2006–25 passa de 10,4 para 8,9 noites por morador. As noites e as sequências dos outros municípios são as mesmas da 2.1. A margem de confiança foi recalculada sem a 82331, e em 362 municípios além de Manaus o nível de 2006–25 mudou em ao menos uma das quatro medidas. Entram a validação da margem por região, os registros diários de Manaus e os programas da correção. O DOI desta versão é criado com a publicação no Zenodo.
+**2.2** (25/12/2026). Corrige a referência de Manaus, cujo nível acompanhava um único registro não homogêneo, o da estação 82331. Em 2006–25, a cidade passa de 193 para 53 noites de 25 °C por ano, e a maior sequência, de 46 para 11. Na média do país, 2006–25 passa de 10,4 para 8,9 noites por morador. As noites e as sequências dos outros municípios são as mesmas da 2.1. A margem de confiança foi recalculada sem a 82331, e em 362 municípios além de Manaus o nível de 2006–25 mudou em ao menos uma das quatro medidas. Entram a validação da margem por região, os registros diários de Manaus e os programas da correção. Entram também o código e as tabelas das análises de persistência: permutação, decomposição, auditoria da referência e aquecimento uniforme. O DOI desta versão é criado com a publicação no Zenodo.
 
 **2.1** (25/12/2026). Os quantis corrigidos passam a ser postos em ordem crescente, no lugar de um máximo acumulado que empurrava as projeções para cima. Total e sequências usam a mesma máscara diária. As tabelas de sequência ganham o método e a cronologia, e a leitura com a ordem dos modelos entra em arquivo próprio. Código, README e dicionário de dados passam a acompanhar o repositório. DOI [10.5281/zenodo.25638687](https://doi.org/10.5281/zenodo.25638687).
 

@@ -1,0 +1,109 @@
+﻿limiar_C;regiao;medida;ordem_era5land;ordem_br_dwgd;diferenca_pct
+25;Brasil;noites por ano;8,017;8,017;0,0
+25;Brasil;maior sequência;1,802;1,588;-11,9
+25;Brasil;5 ou mais;3,58;3,141;-12,3
+25;Brasil;7 ou mais;2,721;2,263;-16,8
+25;Brasil;10 ou mais;1,929;1,562;-19,0
+25;Brasil;14 ou mais;1,302;1,008;-22,6
+25;Norte;noites por ano;19,508;19,508;0,0
+25;Norte;maior sequência;4,216;3,838;-9,0
+25;Norte;5 ou mais;9,007;7,784;-13,6
+25;Norte;7 ou mais;6,939;5,786;-16,6
+25;Norte;10 ou mais;5,111;4,217;-17,5
+25;Norte;14 ou mais;3,502;2,955;-15,6
+25;Nordeste;noites por ano;19,904;19,904;0,0
+25;Nordeste;maior sequência;4,178;3,635;-13,0
+25;Nordeste;5 ou mais;9,516;8,524;-10,4
+25;Nordeste;7 ou mais;7,39;6,196;-16,2
+25;Nordeste;10 ou mais;5,266;4,25;-19,3
+25;Nordeste;14 ou mais;3,549;2,709;-23,7
+25;Centro-Oeste;noites por ano;3,7;3,7;0,0
+25;Centro-Oeste;maior sequência;0,848;0,72;-15,2
+25;Centro-Oeste;5 ou mais;1,484;1,069;-28,0
+25;Centro-Oeste;7 ou mais;1,018;0,702;-31,0
+25;Centro-Oeste;10 ou mais;0,644;0,481;-25,3
+25;Centro-Oeste;14 ou mais;0,446;0,326;-26,8
+25;Sudeste;noites por ano;1,54;1,54;0,0
+25;Sudeste;maior sequência;0,514;0,461;-10,2
+25;Sudeste;5 ou mais;0,3;0,221;-26,2
+25;Sudeste;7 ou mais;0,134;0,105;-21,3
+25;Sudeste;10 ou mais;0,055;0,044;-19,0
+25;Sudeste;14 ou mais;0,028;0,0;-100,0
+25;Sul;noites por ano;0,356;0,356;0,0
+25;Sul;maior sequência;0,232;0,212;-8,5
+25;Sul;5 ou mais;0,035;0,026;-24,8
+25;Sul;7 ou mais;0,012;0,008;-32,5
+25;Sul;10 ou mais;0,003;0,003;
+25;Sul;14 ou mais;0,0;0,0;
+25;Brasil sem Manaus;noites por ano;7,628;7,628;0,0
+25;Brasil sem Manaus;maior sequência;1,719;1,504;-12,5
+25;Brasil sem Manaus;5 ou mais;3,387;2,97;-12,3
+25;Brasil sem Manaus;7 ou mais;2,566;2,125;-17,2
+25;Brasil sem Manaus;10 ou mais;1,805;1,448;-19,8
+25;Brasil sem Manaus;14 ou mais;1,223;0,932;-23,8
+25;Norte sem Manaus;noites por ano;15,949;15,949;0,0
+25;Norte sem Manaus;maior sequência;3,455;3,033;-12,2
+25;Norte sem Manaus;5 ou mais;7,193;6,159;-14,4
+25;Norte sem Manaus;7 ou mais;5,461;4,442;-18,7
+25;Norte sem Manaus;10 ou mais;3,911;3,083;-21,2
+25;Norte sem Manaus;14 ou mais;2,76;2,218;-19,6
+25;Manaus;noites por ano;45,856;45,856;0,0
+25;Manaus;maior sequência;9,847;9,802;-0,5
+25;Manaus;5 ou mais;22,429;19,818;-11,6
+25;Manaus;7 ou mais;17,877;15,739;-12,0
+25;Manaus;10 ou mais;13,995;12,613;-9,9
+25;Manaus;14 ou mais;8,992;8,41;-6,5
+20;Brasil;noites por ano;165,295;165,295;0,0
+20;Brasil;maior sequência;104,326;103,458;-0,8
+20;Brasil;5 ou mais;145,2;143,806;-1,0
+20;Brasil;7 ou mais;138,522;136,983;-1,1
+20;Brasil;10 ou mais;130,962;129,373;-1,2
+20;Brasil;14 ou mais;123,727;122,143;-1,3
+20;Norte;noites por ano;348,754;348,754;0,0
+20;Norte;maior sequência;309,527;309,716;0,1
+20;Norte;5 ou mais;343,355;343,684;0,1
+20;Norte;7 ou mais;340,887;341,43;0,2
+20;Norte;10 ou mais;337,637;338,497;0,3
+20;Norte;14 ou mais;333,851;334,766;0,3
+20;Nordeste;noites por ano;292,846;292,846;0,0
+20;Nordeste;maior sequência;214,627;213,606;-0,5
+20;Nordeste;5 ou mais;275,475;274,447;-0,4
+20;Nordeste;7 ou mais;268,83;267,733;-0,4
+20;Nordeste;10 ou mais;260,678;259,589;-0,4
+20;Nordeste;14 ou mais;252,472;251,015;-0,6
+20;Centro-Oeste;noites por ano;138,059;138,059;0,0
+20;Centro-Oeste;maior sequência;55,78;54,855;-1,7
+20;Centro-Oeste;5 ou mais;112,762;110,889;-1,7
+20;Centro-Oeste;7 ou mais;104,656;102,335;-2,2
+20;Centro-Oeste;10 ou mais;94,995;92,949;-2,2
+20;Centro-Oeste;14 ou mais;85,404;83,299;-2,5
+20;Sudeste;noites por ano;88,007;88,007;0,0
+20;Sudeste;maior sequência;32,136;31,106;-3,2
+20;Sudeste;5 ou mais;64,342;62,48;-2,9
+20;Sudeste;7 ou mais;57,034;54,879;-3,8
+20;Sudeste;10 ou mais;49,454;47,128;-4,7
+20;Sudeste;14 ou mais;42,532;40,425;-5,0
+20;Sul;noites por ano;59,935;59,935;0,0
+20;Sul;maior sequência;15,008;14,299;-4,7
+20;Sul;5 ou mais;39,293;37,822;-3,7
+20;Sul;7 ou mais;32,676;31,293;-4,2
+20;Sul;10 ou mais;24,903;23,314;-6,4
+20;Sul;14 ou mais;17,835;16,337;-8,4
+20;Brasil sem Manaus;noites por ano;163,244;163,244;0,0
+20;Brasil sem Manaus;maior sequência;101,682;100,805;-0,9
+20;Brasil sem Manaus;5 ou mais;142,942;141,534;-1,0
+20;Brasil sem Manaus;7 ou mais;136,196;134,641;-1,1
+20;Brasil sem Manaus;10 ou mais;128,559;126,953;-1,2
+20;Brasil sem Manaus;14 ou mais;121,249;119,649;-1,3
+20;Norte sem Manaus;noites por ano;346,554;346,554;0,0
+20;Norte sem Manaus;maior sequência;302,471;302,685;0,1
+20;Norte sem Manaus;5 ou mais;340,427;340,801;0,1
+20;Norte sem Manaus;7 ou mais;337,627;338,243;0,2
+20;Norte sem Manaus;10 ou mais;333,94;334,916;0,3
+20;Norte sem Manaus;14 ou mais;329,645;330,684;0,3
+20;Manaus;noites por ano;365,037;365,037;0,0
+20;Manaus;maior sequência;361,76;361,77;0,0
+20;Manaus;5 ou mais;365,026;365,027;0,0
+20;Manaus;7 ou mais;365,017;365,018;0,0
+20;Manaus;10 ou mais;365,004;365,001;-0,0
+20;Manaus;14 ou mais;364,988;364,984;-0,0
