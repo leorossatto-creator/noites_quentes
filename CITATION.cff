@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Se usar o painel ou os dados, cite como indicado abaixo."
+type: dataset
+title: "Noites quentes nos municípios do Brasil, 1970 a 2050"
+abstract: "Noites com temperatura mínima de 20 °C ou mais e de 25 °C ou mais em cada município brasileiro, com a maior sequência de noites seguidas, observadas de 1970 a 2025 e projetadas para 2030 a 2050 em quatro cenários do IPCC, com o nível de confiança de cada município."
+authors:
+  - family-names: "Queiroz"
+    given-names: "Leonardo Rossatto"
+    orcid: "https://orcid.org/0000-0003-4639-8344"
+version: "2.0"
+date-released: "2026-12-25"
+url: "https://leorossatto-creator.github.io/noites_quentes/brasil.html"
+repository-code: "https://github.com/leorossatto-creator/noites_quentes"
+keywords:
+  - noites tropicais
+  - temperatura mínima
+  - mudança do clima
+  - municípios brasileiros
+  - CMIP6
