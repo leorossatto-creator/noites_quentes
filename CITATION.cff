@@ -13,6 +13,9 @@ identifiers:
     value: 10.5281/zenodo.25633121
     description: "Todas as versões"
   - type: doi
+    value: 10.5281/zenodo.25638687
+    description: "Versão 2.1"
+  - type: doi
     value: 10.5281/zenodo.25633122
     description: "Versão 2.0"
 license: CC-BY-4.0

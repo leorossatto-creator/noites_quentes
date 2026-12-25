@@ -68,12 +68,14 @@ O caderno de preparação é o registro das células que montaram as entradas, s
 
 ## Versões
 
-**2.1** (25/12/2026). Os quantis corrigidos passam a ser postos em ordem crescente, no lugar de um máximo acumulado que empurrava as projeções para cima. Total e sequências usam a mesma máscara diária. As tabelas de sequência ganham o método e a cronologia, e a leitura com a ordem dos modelos entra em arquivo próprio. Código, README e dicionário de dados passam a acompanhar o repositório.
+**2.1** (25/12/2026). Os quantis corrigidos passam a ser postos em ordem crescente, no lugar de um máximo acumulado que empurrava as projeções para cima. Total e sequências usam a mesma máscara diária. As tabelas de sequência ganham o método e a cronologia, e a leitura com a ordem dos modelos entra em arquivo próprio. Código, README e dicionário de dados passam a acompanhar o repositório. DOI [10.5281/zenodo.25638687](https://doi.org/10.5281/zenodo.25638687).
 
 **2.0** (25/12/2026). Brasil inteiro, limiar de 25 °C, noites seguidas e nível de confiança por município. DOI [10.5281/zenodo.25633122](https://doi.org/10.5281/zenodo.25633122).
 
 ## Como citar
 
-QUEIROZ, Leonardo Rossatto. **Noites quentes nos municípios do Brasil, 1970 a 2050**. Versão 2.1. Zenodo, 2026. DOI: [10.5281/zenodo.25633121](https://doi.org/10.5281/zenodo.25633121). Este DOI leva à versão arquivada mais recente.
+QUEIROZ, Leonardo Rossatto. **Noites quentes nos municípios do Brasil, 1970 a 2050**. Versão 2.1. Zenodo, 2026. DOI: [10.5281/zenodo.25638687](https://doi.org/10.5281/zenodo.25638687).
+
+Para citar o trabalho sem fixar a versão, use [10.5281/zenodo.25633121](https://doi.org/10.5281/zenodo.25633121), que leva sempre à mais recente.
 
 Licença [CC BY 4.0](LICENSE).
