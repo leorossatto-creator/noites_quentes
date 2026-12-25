@@ -19,7 +19,7 @@ identifiers:
     value: 10.5281/zenodo.25633122
     description: "Versão 2.0"
 license: CC-BY-4.0
-version: "2.1"
+version: "2.2"
 date-released: "2026-12-25"
 url: "https://leorossatto-creator.github.io/noites_quentes/brasil.html"
 repository-code: "https://github.com/leorossatto-creator/noites_quentes"

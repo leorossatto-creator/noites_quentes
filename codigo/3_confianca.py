@@ -2,12 +2,15 @@
 
 Uso: python 3_confianca.py PASTA
 
-Lê    saídas de 2_noites_quentes.py, RB.npy, cel_br.npz
+Lê    saídas de 2_noites_quentes.py (com Manaus corrigida por 2b_junta_manaus.py), RB.npy, cel_br.npz
+      manaus_estacoes.npz  referência corrigida no lugar das estações de Manaus
       SS.pkl e est_br.npz  tabela das 723 estações do INMET e mínima diária de cada uma (cadernos/preparacao.ipynb)
 Grava confianca.npz        [medida, período, município]; medidas: noites 20, noites 25, sequência 20, sequência 25;
                            períodos: 1970-89, 2006-25 e as 20 combinações de cenário e ano-alvo
       MG margem típica, K nível (0 muito baixa a 4 muito alta), AC modelos com aumento, SN mudança por meio grau;
       MG1, K1 e AC1 são os mesmos campos com a sequência na ordem dos dias dos modelos (M1).
+      EST e PAN são o valor de cada estação e o do painel no lugar dela, em 2009-25 [medida, estação]; USA marca as estações
+      que entram na curva. Ficam fora Abrolhos, no mar, e a convencional de Manaus (82331), com salto por volta de 2010.
 
 1. Em cada estação, o desvio entre painel e estação (2009-25) é comparado com a sensibilidade local, isto é,
    quantas noites mudam quando a mínima muda meio grau. A curva é a média do desvio em 14 faixas, não decrescente.
@@ -54,15 +57,15 @@ def nivel(E, V):
 # --- estações: painel no mesmo local e nos mesmos dias, 2009-25
 est = pd.read_pickle(C / 'SS.pkl'); Sc = np.load(C / 'est_br.npz')['Sc']; RB = np.load(C / 'RB.npy', mmap_mode='r'); DEL = np.load(C / 'cel_br.npz')['DEL']
 dia = np.datetime64('1970-01-01') + np.arange(RB.shape[1]); ano = dia.astype('datetime64[Y]').astype(int) + 1970; mes = dia.astype('datetime64[M]').astype(int) % 12
-q = ano >= 2009; painel = (np.asarray(RB[D.ref[est.m.values]]) + DEL[est.cel.values][:, mes].astype('f4'))[:, q]; Sc = Sc[:, q]; y = ano[q] - 2009; ny = y.max() + 1
-usa = ~est.nome.str.contains('ABROLHOS|Abrolhos').values; mun = est.m.values.astype(int); tem = ~np.isnan(Sc)
+q = ano >= 2009; painel = (np.asarray(RB[D.ref[est.m.values]]) + DEL[est.cel.values][:, mes].astype('f4')); mao = np.load(C / 'manaus_estacoes.npz'); painel[mao['estacao']] = mao['painel']; painel = painel[:, q]; Sc = Sc[:, q]; y = ano[q] - 2009; ny = y.max() + 1
+usa = ~est.nome.str.contains('ABROLHOS|Abrolhos').values & (est.est.values != '82331'); mun = est.m.values.astype(int); tem = ~np.isnan(Sc)
 
 
 def anual(x, falta, limiar):                       # só anos com 350 dias válidos ou mais
     a = sequencia(x, falta, y, ny, limiar); a[np.bincount(y[~falta], minlength=ny) < 350] = np.nan; return a
 
 
-CURVA, MEDIDO = [], []                             # por medida: curva e desvio medido em cada município com estação
+CURVA, MEDIDO, EST, PAN, SENS = [], [], [], [], []                             # por medida: curva e desvio medido em cada município com estação
 for tipo in ('noites', 'sequência'):
     for t in LIMIARES:
         if tipo == 'noites':
@@ -75,7 +78,7 @@ for tipo in ('noites', 'sequência'):
                 if np.isfinite(a).sum() < 3: continue
                 x = painel[i].astype('f8'); b, hi, lo = [np.nanmean(anual(x + d, falta, float(t))) for d in (0, .5, -.5)]; o[i], p[i], s[i] = np.nanmean(a), b, (hi - lo) / 2
         e = np.abs(p - o); k = usa & np.isfinite(o); CURVA.append(curva(s[k], e[k]))
-        d = np.full(N, np.nan); m = pd.Series(e[k]).groupby(mun[k]).mean(); d[m.index] = m.values; MEDIDO.append(d)
+        d = np.full(N, np.nan); m = pd.Series(e[k]).groupby(mun[k]).mean(); d[m.index] = m.values; MEDIDO.append(d); EST.append(o); PAN.append(p); SENS.append(s)
 
 
 # --- municípios
@@ -114,5 +117,5 @@ def tudo(M, n):                                    # M: M1 ou M2 para as sequên
 
 MG, K, AC, SN = tudo(D.M2, '2'); MG1, K1, AC1, _ = tudo(D.M1, '1')
 com_estacao = np.isin(np.arange(N), mun[usa])
-np.savez_compressed(C / 'confianca.npz', MG=MG, K=K.astype('u1'), AC=AC.astype('u1'), SN=SN, MG1=MG1, K1=K1.astype('u1'), AC1=AC1.astype('u1'), com_estacao=com_estacao)
+np.savez_compressed(C / 'confianca.npz', MG=MG, K=K.astype('u1'), AC=AC.astype('u1'), SN=SN, MG1=MG1, K1=K1.astype('u1'), AC1=AC1.astype('u1'), com_estacao=com_estacao, EST=np.stack(EST), PAN=np.stack(PAN), SENS=np.stack(SENS), USA=usa)
 print('confiança gravada', K.shape)

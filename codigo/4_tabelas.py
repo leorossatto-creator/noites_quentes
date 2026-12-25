@@ -4,7 +4,8 @@ Uso: python 4_tabelas.py PASTA PASTA_DADOS_ATUAL PASTA_SAIDA
 
 Lê    saídas de 2_noites_quentes.py e confianca.npz
 Grava as tabelas de noites, sequências e confiança. As colunas que vêm de outra fonte (leitura direta do BR-DWGD e
-      aquecimento global do IPCC) e as duas tabelas de conferência com estações são mantidas de PASTA_DADOS_ATUAL."""
+      aquecimento global do IPCC) e a conferência com estações de São Paulo são mantidas de PASTA_DADOS_ATUAL. Na conferência
+      do país, os campos do painel são refeitos no lugar de cada estação."""
 import numpy as np, pandas as pd, sys, pathlib, shutil
 from comum import *
 
@@ -86,5 +87,9 @@ for i, t in enumerate(LIMIARES):
     if t == 25: d['moradores_com_ao_menos_uma_pct'] = (D.obs['q25'][SP] * 100).ravel().round(0)
     d['br_dwgd_direto'] = velho['br_dwgd_direto'].values; d.to_csv(SAI / nome, **FMT)
 
-for f in ('conferencia_com_estacoes.csv', 'brasil_conferencia_estacoes_2009_2025.csv'): shutil.copy(ATUAL / f, SAI / f)
+# conferência com as estações do INMET, 2009-25; as que ficam fora do cálculo da margem estão marcadas
+d = le('brasil_conferencia_estacoes_2009_2025.csv')
+for j, (nome, casas) in enumerate((('noites_20C', 1), ('noites_25C', 2), ('maior_sequencia_20C', 1), ('maior_sequencia_25C', 1))): d[f'{nome}_painel'] = CF['PAN'][j].round(casas)
+d['usada_na_margem'] = np.where(CF['USA'], 'sim', 'não'); d.to_csv(SAI / 'brasil_conferencia_estacoes_2009_2025.csv', **FMT)
+shutil.copy(ATUAL / 'conferencia_com_estacoes.csv', SAI / 'conferencia_com_estacoes.csv')
 print('tabelas gravadas em', SAI)

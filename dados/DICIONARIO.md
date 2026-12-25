@@ -1,6 +1,6 @@
 # Dicionário de dados
 
-Tabelas da versão 2.1. Todas usam ponto e vírgula como separador, vírgula como decimal e UTF-8 com BOM, e abrem direto no Excel em português. Em Python: `pd.read_csv(arquivo, sep=';', decimal=',', encoding='utf-8-sig')`. Em R: `read_csv2(arquivo)`.
+Tabelas da versão 2.2. Todas usam ponto e vírgula como separador, vírgula como decimal e UTF-8 com BOM, e abrem direto no Excel em português. Em Python: `pd.read_csv(arquivo, sep=';', decimal=',', encoding='utf-8-sig')`. Em R: `read_csv2(arquivo)`.
 
 **Noite quente** é o dia com temperatura mínima igual ou superior ao limiar, de 20 °C ou de 25 °C, indicado no nome do arquivo. Quando o nome não traz o limiar, vale 20 °C. Os valores de um município são médias dos moradores, com a população do Censo 2022.
 
@@ -15,6 +15,8 @@ Tabelas da versão 2.1. Todas usam ponto e vírgula como separador, vírgula com
 | `brasil_sequencias_observado_20C_1970_2025.csv`, `brasil_sequencias_observado_25C_1970_2025.csv` | 5.570 | município | Maior sequência em cada ano, uma coluna por ano |
 | `brasil_confianca.csv` | 22.280 | município e medida | Margem típica e nível de confiança |
 | `brasil_conferencia_estacoes_2009_2025.csv` | 723 | estação do INMET | Estação e painel no mesmo local e nos mesmos dias |
+| `brasil_validacao_da_confianca.csv` | 24 | medida e região | Erro medido nas estações comparado com a margem prevista sem o bloco de cada uma |
+| `manaus_registros_diarios.csv` | 17.837 | dia, de 1973 a 2025 | Mínima diária dos três registros que dão o nível de Manaus |
 | `projecoes_por_municipio.csv`, `projecoes_por_municipio_25C.csv` | 12.900 | município de São Paulo, cenário e ano-alvo | Noites por ano |
 | `projecoes_por_modelo.csv` | 12.900 | município de São Paulo, cenário e ano-alvo | Noites de 20 °C por ano em cada um dos 12 modelos, uma coluna por modelo |
 | `observado_1970_2025_ponderado.csv`, `observado_1970_2025_ponderado_25C.csv` | 36.120 | município de São Paulo e ano | Noites observadas |
@@ -84,5 +86,30 @@ Abaixo de 5 noites, a margem é comparada com 5. Margem de até uma noite dá ao
 | `lat`, `lon` | Coordenadas em graus decimais |
 | `noites_*_estacao`, `noites_*_painel` | Noites por ano na estação e na célula do painel onde ela está, de 2009 a 2025, nos mesmos dias |
 | `maior_sequencia_*_estacao`, `maior_sequencia_*_painel` | Maior sequência do ano, média dos anos com 350 dias válidos ou mais. Vazio com menos de três anos assim |
+| `usada_na_margem` | `sim` quando a estação entra no cálculo da margem típica. Ficam fora Abrolhos, no mar, e a convencional de Manaus (82331), de registro não homogêneo |
 | `dias_validos` | Dias com medição no ano. `noites_estacao` já vem corrigida para o ano inteiro |
 | `painel_no_local`, `painel_media_ponderada` | Painel na célula da estação e na média dos moradores do município |
+
+## Validação da confiança
+
+O país é dividido em 39 blocos de 5° por 5°. Cada estação recebe a margem de uma curva calculada só com os outros blocos.
+
+| Campo | Significado |
+|---|---|
+| `medida`, `regiao` | Uma das quatro medidas da tabela de confiança, no Brasil ou em uma das cinco regiões |
+| `estacoes` | Estações na conta |
+| `erro_medio_medido` | Média da diferença absoluta entre estação e painel, em noites |
+| `margem_media_prevista` | Média da margem que essas estações receberam, em noites |
+| `razao` | Erro medido dividido pela margem prevista. Acima de 1, a margem é menor que o erro |
+| `razao_ic95_inferior`, `razao_ic95_superior` | Intervalo de 95%, com 6.000 sorteios de blocos inteiros |
+
+## Registros diários de Manaus
+
+| Campo | Significado | Unidade |
+|---|---|---|
+| `data` | Dia | |
+| `A101_C` | Estação automática do INMET, usada a partir de 2005 | °C |
+| `SBEG_F` | Aeroporto Eduardo Gomes, NOAA/NCEI 82111099999 | °F, como na fonte |
+| `SBMN_F` | Aeroporto Ponta Pelada, NOAA/NCEI 82332099999 | °F, como na fonte |
+
+O tratamento está em `codigo/1b_manaus.py`.
