@@ -7,6 +7,14 @@ authors:
   - family-names: "Queiroz"
     given-names: "Leonardo Rossatto"
     orcid: "https://orcid.org/0000-0003-4639-8344"
+doi: 10.5281/zenodo.25633121
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25633121
+    description: "Todas as versões"
+  - type: doi
+    value: 10.5281/zenodo.25633122
+    description: "Versão 2.0"
 license: CC-BY-4.0
 version: "2.0"
 date-released: "2026-12-25"
