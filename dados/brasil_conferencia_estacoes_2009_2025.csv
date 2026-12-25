@@ -1,0 +1,724 @@
+﻿estacao;tipo;municipio;uf;lat;lon;noites_20C_estacao;noites_20C_painel;noites_25C_estacao;noites_25C_painel
+A736;automática;Ariranha;SP;-21,1331;-48,8403;108,0;95,9;0,0;0,39
+A725;automática;Avaré;SP;-23,0997;-48,9456;41,7;39,1;0,0;0,09
+A741;automática;Jaú;SP;-22,3708;-48,5572;107,3;81,2;0,14;0,28
+A746;automática;Barra do Turvo;SP;-24,9631;-48,4164;13,7;9,4;0,0;0,0
+A748;automática;Barretos;SP;-20,5589;-48,5447;88,5;73,4;0,0;0,08
+A755;automática;Barueri;SP;-23,5233;-46,8692;24,5;26,2;0,0;0,0
+A705;automática;Bauru;SP;-22,3581;-49,0289;72,4;86,4;0,0;0,4
+A764;automática;Bebedouro;SP;-20,9492;-48,4897;172,3;114,1;0,0;0,25
+A765;automática;Bertioga;SP;-23,8447;-46,1433;175,2;203,0;4,48;13,13
+A744;automática;Bragança Paulista;SP;-22,9519;-46,5306;27,0;21,8;0,0;0,0
+A769;automática;Cachoeira Paulista;SP;-22,6889;-45,0056;55,8;65,0;0,0;0,17
+A706;automática;Campos do Jordão;SP;-22,7503;-45,6039;0,0;0,1;0,0;0,0
+A738;automática;Casa Branca;SP;-21,7797;-47,0797;75,4;77,8;0,07;0,07
+A762;automática;Dracena;SP;-21,4578;-51,5522;185,1;186,6;1,21;1,74
+A708;automática;Franca;SP;-20,58;-47,38;48,0;53,6;0,55;0,34
+A737;automática;Ibitinga;SP;-21,8556;-48,6667;79,9;70,8;0,07;0,14
+A712;automática;Iguape;SP;-24,7167;-47,55;128,3;139,3;0,54;1,88
+A714;automática;Itapeva;SP;-23,9814;-48,8853;29,7;35,3;0,0;0,0
+A739;automática;Itapira;SP;-22,415;-46,8053;60,7;46,8;0,0;0,07
+A753;automática;Ituverava;SP;-20,3594;-47,775;60,4;50,9;0,0;0,2
+A733;automática;Jales;SP;-20,165;-50,595;175,3;175,9;0,16;0,63
+A735;automática;José Bonifácio;SP;-21,0856;-49,9206;139,2;136,2;0,08;0,16
+A727;automática;Lins;SP;-21,6653;-49,7342;142,9;146,5;0,36;0,78
+A763;automática;Marília;SP;-22,2352;-49,9651;122,5;102,8;3,48;2,49
+A716;automática;Ourinhos;SP;-22,9486;-49,8942;98,1;117,6;0,25;0,59
+A726;automática;Piracicaba;SP;-22,7028;-47,6231;70,2;75,9;0,0;0,08
+A747;automática;Pradópolis;SP;-21,3383;-48,1139;81,9;56,1;0,0;0,06
+A707;automática;Presidente Prudente;SP;-22,12;-51,4;171,0;185,4;4,16;4,1
+A718;automática;Rancharia;SP;-22,3725;-50,9742;82,2;80,0;0,5;0,29
+A766;automática;Registro;SP;-24,5331;-47,8642;124,2;131,5;0,75;1,31
+A711;automática;São Carlos;SP;-21,9797;-47,8833;36,6;69,3;0,0;0,32
+A740;automática;São Luiz do Paraitinga;SP;-23,2283;-45,4172;8,8;7,7;0,0;0,0
+A715;automática;São Miguel Arcanjo;SP;-23,8514;-48,1644;23,8;30,9;0,0;0,0
+A771;automática;São Paulo;SP;-23,7245;-46,6775;34,4;37,7;0,0;0,0
+A701;automática;São Paulo;SP;-23,4833;-46,6167;59,6;44,2;0,12;0,0
+A767;automática;São Sebastião;SP;-23,8108;-45,4025;244,7;55,7;26,28;0,0
+A770;automática;São Simão;SP;-21,4611;-47,5794;107,4;26,9;0,33;0,49
+A713;automática;Boituva;SP;-23,35;-47,6667;34,9;56,1;0,0;0,0
+A728;automática;Taubaté;SP;-23,0419;-45,5203;55,2;44,7;0,0;0,0
+A768;automática;Tupã;SP;-21,9273;-50,4903;142,9;124,5;1,31;1,83
+A734;automática;Bento de Abreu;SP;-21,3192;-50,9303;152,9;153,6;0,28;0,55
+A729;automática;Votuporanga;SP;-20,4031;-49,9658;175,3;103,2;0,47;0,19
+A422;automática;Caravelas;BA;-17,9642;-38,6961;362,8;283,0;120,55;2,02
+A360;automática;Marco;CE;-3,1208;-40,0869;365,1;365,2;5,15;6,8
+A657;automática;Afonso Cláudio;ES;-20,1042;-41,1069;85,8;53,8;0,65;0,0
+A045;automática;Brasília;DF;-15,5964;-47,6258;3,2;5,8;0,0;0,0
+A549;automática;Águas Vermelhas;MG;-15,7522;-41,4583;21,6;4,0;0,0;0,0
+A908;automática;Água Boa;MT;-14,0161;-52,2122;242,4;246,6;0,61;0,7
+A756;automática;Água Clara;MS;-20,4444;-52,8756;173,7;191,2;0,98;1,25
+A534;automática;Aimorés;MG;-19,5328;-41,0908;214,2;212,9;0,15;0,81
+A826;automática;Alegrete;RS;-29,7117;-55,5261;55,1;58,0;0,84;0,71
+A617;automática;Alegre;ES;-20,7506;-41,4889;171,8;149,4;0,39;0,26
+A615;automática;Alfredo Chaves;ES;-20,6364;-40,7414;202,0;192,5;7,35;2,36
+A053;automática;Almas;TO;-11,2842;-47,2122;249,4;277,4;3,22;1,9
+A508;automática;Almenara;MG;-16,1667;-40,6878;255,1;238,7;7,7;2,28
+A253;automática;Altamira;PA;-3,2703;-52,3947;364,8;365,2;1,98;5,29
+A924;automática;Alta Floresta;MT;-9,8494;-56,1;263,3;281,2;0,0;0,84
+A909;automática;Alto Araguaia;MT;-17,3394;-53,2242;105,0;109,9;0,0;0,17
+A024;automática;Alto Paraíso de Goiás;GO;-14,1331;-47,5231;2,7;2,9;0,0;0,0
+A223;automática;Alto Parnaíba;MA;-9,1081;-45,9319;249,4;276,3;1,84;3,53
+A934;automática;Alto Taquari;MT;-17,8156;-53,2875;46,5;43,8;0,0;0,0
+A336;automática;Alvorada do Gurguéia;PI;-8,4431;-43,8647;289,5;310,2;10,57;6,84
+A750;automática;Amambai;MS;-23,0025;-55,3294;96,3;116,9;0,3;1,12
+A434;automática;Amargosa;BA;-13,0094;-39,6169;186,1;138,4;0,0;0,0
+S701;automática;Angélica;MS;-22,1481;-53,7637;173,8;181,9;1,86;2,16
+A628;automática;Angra dos Reis;RJ;-22,9756;-44,3033;192,0;81,7;4,41;0,0
+A910;automática;Apiacás;MT;-9,5639;-57,3936;303,6;310,3;0,24;0,12
+A340;automática;Apodi;RN;-5,6264;-37,815;360,9;365,2;14,9;41,75
+A113;automática;Apuí;AM;-7,2153;-59,8886;332,6;351,5;0,0;0,58
+A719;automática;Aquidauana;MS;-20,4756;-55,7839;214,3;230,1;12,63;14,07
+A409;automática;Aracaju;SE;-10,9503;-37,05;364,0;365,1;121,86;122,82
+A566;automática;Araçuaí;MG;-16,8489;-42,0353;166,8;210,3;1,38;2,89
+A013;automática;Aragarças;GO;-15,9058;-52,2439;249,3;231,5;4,75;1,36
+A054;automática;Araguaçu;TO;-12,5922;-49,5286;236,5;260,8;1,19;2,83
+A021;automática;Araguaína;TO;-7,1042;-48,2011;253,7;277,7;0,0;1,11
+A044;automática;Araguatins;TO;-5,6436;-48,1117;346,1;355,2;10,27;9,75
+S702;automática;Aral Moreira;MS;-22,955;-55,626;122,4;88,2;1,86;0,31
+A353;automática;Arapiraca;AL;-9,8042;-36,6189;258,2;274,9;0,0;0,0
+A867;automática;Araranguá;SC;-28,9314;-49,4981;82,1;75,6;0,0;0,06
+A505;automática;Araxá;MG;-19,6056;-46,9494;36,0;21,6;0,0;0,25
+A309;automática;Arcoverde;PE;-8,4169;-37,0833;102,4;69,6;0,0;0,22
+A310;automática;Areia;PB;-6,975;-35,685;183,4;250,0;0,0;0,0
+A940;automática;Ariquemes;RO;-9,9489;-62,9619;311,2;326,2;0,2;0,89
+A606;automática;Arraial do Cabo;RJ;-22,9833;-42,0167;282,6;268,0;8,08;7,45
+A120;automática;Presidente Figueiredo;AM;-2,0564;-60,0256;365,1;365,2;24,34;3,16
+A220;automática;Bacabal;MA;-4,2431;-44,795;357,4;365,2;30,05;42,92
+A827;automática;Bagé;RS;-31,3478;-54,0133;27,3;32,4;0,19;0,25
+A375;automática;Baixa Grande do Ribeiro;PI;-8,3335;-45,0946;296,5;249,8;1,6;1,14
+A204;automática;Balsas;MA;-7,4553;-46,0275;275,2;300,9;0,92;1,16
+A565;automática;Bambuí;MG;-20,0311;-46,0089;49,8;17,7;0,0;0,37
+A502;automática;Barbacena;MG;-21,2289;-43,7669;0,4;1,0;0,0;0,0
+A315;automática;Barbalha;CE;-7,3181;-39,3017;287,2;139,3;2,22;0,0
+A128;automática;Barcelos;AM;-0,9586;-62,9422;363,3;365,2;11,04;25,11
+A429;automática;Barra;BA;-11,0847;-43,1392;253,3;265,6;14,53;18,23
+A221;automática;Barra do Corda;MA;-5,5067;-45,2369;327,4;359,7;11,45;28,4
+A402;automática;Barreiras;BA;-12,15;-45,0167;199,2;209,9;2,84;1,52
+A759;automática;Bataguassu;MS;-21,7501;-52,4713;184,1;184,2;3,65;4,43
+A757;automática;Bela Vista;MS;-22,1008;-56,54;161,3;189,1;4,47;5,76
+A201;automática;Belém;PA;-1,4103;-48,4383;365,1;365,2;9,09;3,71
+A447;automática;Santa Cruz Cabrália;BA;-16,0881;-39,2156;145,6;187,9;0,08;0,0
+A521;automática;Belo Horizonte;MG;-19,8839;-43,9694;62,3;87,9;0,06;0,24
+F501;automática;Belo Horizonte;MG;-19,98;-43,9586;6,6;79,8;0,0;0,17
+A840;automática;Bento Gonçalves;RS;-29,1672;-51,5347;21,2;33,0;0,0;0,0
+A135;automática;Boa Vista;RR;2,8169;-60,6908;365,2;365,2;55,17;128,39
+A110;automática;Boca do Acre;AM;-8,7767;-67,3322;322,9;329,1;3,17;3,71
+A845;automática;Orleans;SC;-28,1333;-49,4833;0,0;11,5;0,0;0,0
+A418;automática;Bom Jesus da Lapa;BA;-13,4167;-43,1842;270,0;230,9;10,85;3,85
+A326;automática;Bom Jesus;PI;-9,0833;-44,3167;286,9;239,1;10,79;0,92
+S704;automática;Bonito;MS;-21,2468;-56,4504;181,0;207,2;1,8;1,8
+A226;automática;Bragança;PA;-1,0453;-46,7828;365,2;365,2;35,32;42,39
+A001;automática;Brasília;DF;-15,7894;-47,9258;10,2;20,1;0,0;0,0
+A927;automática;Sapezal;MT;-12,8719;-58,3872;258,3;268,6;0,0;0,0
+A927b;automática;Brasnorte;MT;-12,5219;-58,2314;283,2;274,9;1,66;0,66
+A042;automática;Brasília;DF;-15,5997;-48,1311;27,2;54,6;0,0;0,13
+A421;automática;Brejo Grande;SE;-10,4794;-36,4819;352,4;360,7;22,95;19,81
+A228;automática;Breves;PA;-1,6803;-50,4781;365,2;365,2;1,19;1,19
+A433;automática;Brumado;BA;-14,1817;-41,6722;194,4;203,4;4,64;0,86
+A238;automática;Buriticupu;MA;-4,3206;-46,4497;330,7;357,1;2,58;2,13
+A432;automática;Buritirama;BA;-10,7231;-43,6511;244,7;236,1;4,08;2,38
+A544;automática;Buritis;MG;-15,5242;-46,4356;42,4;155,7;0,0;0,15
+S706;automática;Caarapó;MS;-22,6571;-54,8193;145,3;135,1;2,05;0,51
+A348;automática;Cabaceiras;PB;-7,4833;-36,2864;261,8;237,0;0,0;0,07
+A329;automática;Cabrobó;PE;-8,5031;-39,3139;322,0;326,4;22,3;24,53
+A859;automática;Caçador;SC;-26,8194;-50,9856;0,6;0,0;0,0;0,0
+A812;automática;Caçapava do Sul;RS;-30,5478;-53,4675;23,9;45,6;0,25;0,51
+A941;automática;Cáceres;MT;-16,0744;-57,6928;272,5;267,0;22,95;14,95
+A939;automática;Cacoal;RO;-11,4458;-61,4342;309,2;312,6;4,84;3,9
+A023;automática;Caiapônia;GO;-16,9667;-51,8175;142,5;116,1;0,0;0,07
+A316;automática;Caicó;RN;-6,4597;-37,0889;359,9;363,3;31,03;26,71
+A344;automática;Touros;RN;-5,16;-35,4542;365,1;365,2;108,0;40,53
+A530;automática;Caldas;MG;-21,9181;-46,3831;0,1;0,2;0,0;0,0
+A838;automática;Camaquã;RS;-30,8106;-51,8347;44,1;42,7;0,0;0,07
+A352;automática;Mamanguape;PB;-6,5608;-35,1347;338,6;356,4;0,1;0,21
+A897;automática;Cambará do Sul;RS;-29,0492;-50,1497;0,5;0,0;0,0;0,0
+A604;automática;Cambuci;RJ;-21,5667;-41,95;183,1;124,0;0,48;0,0
+A236;automática;Cametá;PA;-2,2486;-49,4931;365,2;365,2;101,96;72,38
+B803;automática;Campina da Lagoa;PR;-24,5708;-52,8003;101,8;123,0;1,15;2,68
+A313;automática;Campina Grande;PB;-7,2425;-35,8889;254,3;278,4;0,0;0,0
+A519;automática;Campina Verde;MG;-19,5392;-49,5181;156,9;170,1;0,2;0,39
+A620;automática;Campos dos Goytacazes;RJ;-22,0417;-41,0517;271,6;241,7;13,76;4,12
+A607;automática;Campos dos Goytacazes;RJ;-21,7147;-41,3439;198,4;236,0;0,86;8,69
+A043;automática;Campos Lindos;TO;-8,1547;-46,6394;267,2;277,0;0,0;0,28
+A898;automática;Campos Novos;SC;-27,3886;-51,2158;2,5;4,1;0,0;0,0
+A347;automática;Campos Sales;CE;-7,0781;-40,3631;247,1;236,2;0,0;0,1
+A884;automática;Campo Bom;RS;-29,6743;-51,064;73,7;63,3;0,38;0,38
+A702;automática;Campo Grande;MS;-20,45;-54,6;191,9;188,7;4,34;3,15
+A376;automática;Campo Maior;PI;-4,8642;-42,1456;354,4;353,7;11,59;3,51
+A905;automática;Campo Novo do Parecis;MT;-13,7833;-57,8333;226,9;211,2;0,0;0,22
+A912;automática;Campo Verde;MT;-15,5275;-55,1356;178,5;175,8;0,0;0,61
+A879;automática;Canela;RS;-29,3689;-50,8275;3,9;7,1;0,0;0,0
+A811;automática;Canguçu;RS;-31,4058;-52,7011;17,0;37,5;0,0;0,0
+A365;automática;Nova Santa Rita;PI;-8,1178;-42,0089;308,3;348,6;12,33;25,16
+A887;automática;Capão do Leão;RS;-31,8025;-52,4072;59,6;52,3;0,17;0,34
+A541;automática;Capelinha;MG;-17,7053;-42,3892;2,0;2,4;0,0;0,0
+A248;automática;Capitão Poço;PA;-1,7347;-47,0575;362,9;365,1;0,0;0,44
+A337;automática;Caracol;PI;-9,2861;-43,3244;183,8;105,6;1,82;0,0
+A554;automática;Caratinga;MG;-19,7358;-42,1536;175,3;51,5;1,15;0,06
+A405;automática;Caravelas;BA;-17,7333;-39,2667;272,6;269,5;4,49;1,64
+A420;automática;Carira;SE;-10,3994;-37,7472;232,4;221,6;0,18;0,0
+A926;automática;Carlinda;MT;-10,0053;-55,7906;281,7;273,3;0,0;0,41
+A629;automática;Carmo;RJ;-21,9387;-42,6009;131,7;132,1;0,0;0,17
+A205;automática;Carolina;MA;-7,3372;-47,4597;338,7;353,9;15,0;18,53
+A341;automática;Caruaru;PE;-8,2361;-35,9858;96,1;225,3;0,0;0,0
+A742;automática;Cassilândia;MS;-19,1225;-51,7208;166,6;161,7;0,16;0,24
+A202;automática;Castanhal;PA;-1,3008;-47,9308;365,2;365,2;3,29;5,06
+A361;automática;Castelo do Piauí;PI;-5,3492;-41,5122;292,2;346,1;11,87;9,55
+A819;automática;Castro;PR;-24,7894;-49,9997;0,9;2,0;0,0;0,0
+A034;automática;Catalão;GO;-18,1578;-47,9264;102,3;156,3;0,62;0,5
+A237;automática;Caxias;MA;-4,8214;-43,3436;324,4;363,7;3,56;39,67
+A730;automática;Chapadão do Sul;MS;-18,8022;-52,6028;91,8;110,6;0,17;0,34
+A548;automática;Chapada Gaúcha;MG;-15,31;-45,6167;69,4;92,8;0,0;0,07
+A206;automática;Chapadinha;MA;-3,7428;-43,3519;364,9;365,2;9,77;23,7
+A895;automática;Chapecó;SC;-27,0853;-52,6357;46,5;50,8;0,17;0,17
+A869;automática;Cidade Gaúcha;PR;-23,3758;-52,9319;147,0;151,1;0,46;0,92
+A876;automática;Clevelândia;PR;-26,4172;-52,3489;1,8;2,6;0,0;0,0
+A117;automática;Coari;AM;-4,0975;-63,1453;364,6;365,2;17,68;60,22
+A049;automática;Colinas do Tocantins;TO;-8,0927;-48,4786;269,3;290,8;1,17;0,59
+A222;automática;Colinas;MA;-6,0333;-44,2333;307,9;331,9;7,51;6,66
+B806;automática;Colombo;PR;-25,3225;-49,1577;3,6;5,1;0,0;0,0
+A913;automática;Comodoro;MT;-13,7086;-59,7628;117,8;141,0;0,0;0,08
+A520;automática;Conceição das Alagoas;MG;-19,9858;-48,1514;115,8;111,6;0,0;0,18
+A241;automática;Conceição do Araguaia;PA;-8,2592;-49,2742;286,5;349,8;0,83;2,34
+A431;automática;Conde;BA;-11,8;-37,5997;328,6;348,3;38,7;18,4
+A557;automática;Goianá;MG;-21,5467;-43,2611;174,0;150,4;3,41;2,03
+A374;automática;Corrente;PI;-10,4292;-45,1731;204,7;221,7;10,09;5,13
+A416;automática;Correntina;BA;-13,3322;-44,6172;118,2;73,3;0,07;0,07
+A724;automática;Corumbá;MS;-18,9967;-57,6375;284,0;302,5;71,65;114,2
+A355;automática;Coruripe;AL;-10,1453;-36,2864;349,3;357,5;22,48;7,47
+A760;automática;Costa Rica;MS;-18,4928;-53,1714;108,4;126,6;0,09;0,34
+A919;automática;Cotriguaçu;MT;-9,9061;-58,5719;280,7;278,5;0,0;0,69
+A720;automática;Coxim;MS;-18,5122;-54,7358;204,9;223,8;3,74;2,84
+A342;automática;Crateús;CE;-5,1861;-40,67;350,3;358,2;15,55;16,97
+A056;automática;Cristalina;GO;-16,3994;-47,6258;19,2;28,7;0,0;0,0
+A036;automática;Cristalina;GO;-16,7881;-47,6117;22,1;37,6;0,25;0,06
+A108;automática;Cruzeiro do Sul;AC;-7,6106;-72,6811;344,5;344,7;0,19;1,87
+A853;automática;Cruz Alta;RS;-28,6036;-53,6736;20,8;67,8;0,0;0,43
+A406;automática;Cruz das Almas;BA;-12,65;-39,15;245,3;254,9;0,23;0,39
+A901;automática;Nossa Senhora do Livramento;MT;-15,5592;-56,7294;296,0;239,2;52,86;4,99
+A448;automática;Curaçá;BA;-9,0014;-39,9125;310,7;325,2;17,92;17,32
+A860;automática;Curitibanos;SC;-27,2886;-50,6042;1,2;2,4;0,0;0,0
+A807;automática;Curitiba;PR;-25,4333;-49,2667;13,0;12,7;0,0;0,0
+A538;automática;Curvelo;MG;-18,7644;-44,4536;89,8;79,9;0,0;0,06
+A443;automática;Umburanas;BA;-10,455;-41,2072;115,1;61,9;0,0;0,0
+A849;automática;Diamante do Norte;PR;-22,6339;-52,8589;171,4;176,8;1,33;2,89
+A537;automática;Diamantina;MG;-18,2311;-43,6481;1,8;2,2;0,0;0,0
+A038;automática;Dianópolis;TO;-11,5942;-46,8472;234,7;297,5;1,23;3,36
+A848;automática;Dionísio Cerqueira;SC;-26,2864;-53,6328;49,7;77,6;0,35;0,35
+A564;automática;Divinópolis;MG;-20,1733;-44,875;48,8;57,9;0,0;0,4
+A843;automática;Dois Vizinhos;PR;-25,6947;-53,0944;47,8;69,9;0,0;0,15
+S107;automática;Dom Eliseu;PA;-4,2806;-47,5639;336,5;356,5;0,27;1,92
+A881;automática;Dom Pedrito;RS;-31,0025;-54,6181;40,5;44,9;0,47;0,54
+A536;automática;Dores do Indaiá;MG;-19,4817;-45,5939;64,4;54,9;0,06;0,26
+A721;automática;Dourados;MS;-22,1939;-54,9114;150,9;159,7;0,88;1,36
+A603;automática;Duque de Caxias;RJ;-22,5897;-43,2822;145,0;48,3;0,25;0,0
+A601;automática;Seropédica;RJ;-22,8;-43,6833;179,0;183,1;4,67;5,9
+A631;automática;Ecoporanga;ES;-18,2914;-40,7364;210,1;206,6;0,17;0,51
+A029;automática;Edéia;GO;-17,3369;-49,9147;214,2;219,3;2,17;2,79
+A109;automática;Eirunepé;AM;-6,6503;-69,8686;344,5;343,7;0,0;0,0
+A893;automática;Encruzilhada do Sul;RS;-30,5431;-52,5247;31,1;44,4;0,15;0,15
+A140;automática;Epitaciolândia;AC;-11,0236;-68,735;264,1;277,8;0,0;0,64
+A828;automática;Erechim;RS;-27,6603;-52,3064;12,4;14,0;0,0;0,0
+A338;automática;Esperantina;PI;-3,9008;-42,2369;338,8;364,3;1,72;17,49
+A543;automática;Espinosa;MG;-14,9128;-42,8297;214,2;206,1;1,49;1,57
+A224;automática;Estreito;MA;-6,6533;-47,4183;257,8;281,3;9,36;1,28
+A442;automática;Euclides da Cunha;BA;-10,5372;-38,9967;203,5;228,1;0,22;1,1
+A217;automática;Humberto de Campos;MA;-2,2708;-43,6239;365,2;365,2;278,23;249,35
+A138;automática;Feijó;AC;-8,2419;-70,5753;318,8;329,0;0,0;1,28
+A413;automática;Feira de Santana;BA;-12,1958;-38,9672;227,5;234,6;0,61;0,68
+A535;automática;Florestal;MG;-19,8853;-44,4169;18,9;4,5;0,0;0,0
+A351;automática;Floresta;PE;-8,5936;-38,5839;310,6;314,6;20,59;13,66
+A806;automática;São José;SC;-27,6025;-48,62;131,5;125,5;3,21;2,89
+A311;automática;Floriano;PI;-6,7667;-43,0167;358,8;363,7;67,01;64,93
+A524;automática;Formiga;MG;-20,4547;-45,4539;33,9;32,2;0,0;0,06
+A452;automática;Formosa do Rio Preto;BA;-11,0522;-45,2008;155,1;183,6;0,47;0,16
+A039;automática;Formoso do Araguaia;TO;-11,9872;-49,6083;293,5;309,4;6,3;6,93
+A305;automática;Fortaleza;CE;-3,8322;-38,5378;365,2;365,2;96,24;92,6
+A652;automática;Rio de Janeiro;RJ;-22,9883;-43,1903;254,0;169,3;18,3;1,81
+A846;automática;Foz do Iguaçu;PR;-25,6019;-54,4831;107,4;123,8;0,08;1,13
+A854;automática;Frederico Westphalen;RS;-27,3956;-53,4128;48,6;52,3;0,0;0,06
+A046;automática;Brasília;DF;-15,9353;-48,1375;18,6;25,8;0,0;0,09
+A322;automática;Garanhuns;PE;-8,9069;-36,4947;25,3;38,8;0,0;0,0
+A930;automática;Gaúcha do Norte;MT;-13,1847;-53,2575;263,6;267,5;0,9;0,41
+A875;automática;General Carneiro;PR;-26,3986;-51,3544;0,6;0,0;0,0;0,0
+A364;automática;Gilbués;PI;-9,8747;-45,3464;331,6;324,3;36,78;19,66
+A022;automática;Goianésia;GO;-15,2203;-48,9903;176,9;210,4;0,22;0,45
+A002;automática;Goiânia;GO;-16,6428;-49,22;130,4;197,4;0,0;0,67
+A014;automática;Goiás;GO;-15,9392;-50,1414;251,3;271,9;4,8;4,8
+A825;automática;Goioerê;PR;-24,1839;-53,0489;124,1;121,7;1,87;2,94
+A532;automática;Governador Valadares;MG;-18,8303;-41,9767;190,5;189,1;1,1;0,91
+A207;automática;Grajaú;MA;-5,8247;-46,1594;337,2;352,1;17,88;16,63
+A426;automática;Guanambi;BA;-14,2081;-42,7494;273,1;262,3;3,3;3,17
+A533;automática;Guanhães;MG;-18,7867;-42,9431;18,3;14,4;0,0;0,0
+A314;automática;Beberibe;CE;-4,2611;-38,1975;20,3;365,2;0,0;16,85
+A906;automática;Guarantã do Norte;MT;-9,95;-54,8833;287,0;283,3;0,26;0,09
+A546;automática;Guarda-Mor;MG;-17,5617;-47,1994;17,0;22,9;0,0;0,07
+A932;automática;Guiratinga;MT;-16,3417;-53,7661;252,8;250,1;2,17;1,82
+A019;automática;Gurupi;TO;-11,7458;-49,0497;246,0;258,3;2,3;2,5
+A112;automática;Humaitá;AM;-7,9228;-63,1214;335,2;354,5;1,68;1,78
+A349;automática;Ibimirim;PE;-8,5094;-37,7114;221,5;214,6;0,69;0,21
+A555;automática;Belo Horizonte;MG;-20,0311;-44,0111;10,2;28,8;0,06;0,0
+A883;automática;Ibirubá;RS;-28,6533;-53,1119;27,7;42,0;0,0;0,09
+A439;automática;Ibotirama;BA;-12,1925;-43,2125;254,6;257,5;10,33;9,22
+A824;automática;Icaraíma;PR;-23,3903;-53,6347;177,6;183,2;2,23;0,78
+S709;automática;Iguatemi;MS;-23,6445;-54,5703;121,9;145,3;0,36;0,36
+A319;automática;Iguatu;CE;-6,3967;-39,2703;349,1;352,5;19,52;9,41
+A847;automática;Paranaguá;PR;-25,4944;-48,3258;162,7;160,4;4,58;3,77
+A410;automática;Ilhéus;BA;-14,6594;-39,1811;218,9;251,2;0,25;0,66
+A225;automática;Imperatriz;MA;-5,5556;-47,4597;328,0;349,4;10,8;7,51
+A823;automática;Inácio Martins;PR;-25,5658;-51,0894;1,0;1,3;0,0;0,0
+A817;automática;Indaial;SC;-26,9136;-49,2675;116,4;89,4;0,8;0,15
+A372;automática;Ipanguaçu;RN;-5,535;-36,8722;296,2;362,7;7,13;26,23
+A445;automática;Ipiaú;BA;-14,1714;-39,6925;166,2;182,8;0,4;0,0
+A028;automática;Iporá;GO;-16,4231;-51,1488;190,8;214,2;0,68;1,17
+A424;automática;Irecê;BA;-11,3289;-41,8644;85,3;80,3;0,0;0,2
+A451;automática;Itabaiana;SE;-10,6717;-37,4714;252,5;310,7;1,76;1,41
+A417;automática;Itabaianinha;SE;-11,2725;-37,7947;282,5;301,8;0,65;1,37
+A408;automática;Itaberaba;BA;-12,5167;-40,3;270,3;206,5;3,05;0,64
+A121;automática;Itacoatiara;AM;-3,1331;-58,4828;365,2;365,2;64,75;92,21
+A231;automática;Itaituba;PA;-4,2764;-55,9931;365,2;365,2;54,01;78,67
+A868;automática;Itajaí;SC;-26,9508;-48,7619;108,2;101,7;0,37;0,22
+A455;automática;Itamaraju;BA;-17,0069;-39,5581;227,1;254,3;0,4;0,6
+A550;automática;Itaobim;MG;-16,5756;-41,4853;232,6;193,1;5,89;1,33
+A015;automática;Itapaci;GO;-14,9803;-49,5394;170,7;136,8;0,0;0,06
+A446;automática;Itapetinga;BA;-15,2447;-40,2294;188,0;192,3;0,22;0,22
+A359;automática;Itapipoca;CE;-3,4839;-39,5883;365,2;365,2;153,02;83,1
+A851;automática;Itapoá;SC;-26,0811;-48,6417;105,9;101,2;0,51;0,29
+A373;automática;Itaporanga;PB;-7,3183;-38,1408;303,0;321,9;23,39;7,55
+S710;automática;Itaporã;MS;-22,0928;-54,7988;158,7;151,1;0,0;0,31
+A752;automática;Itaquiraí;MS;-23,4494;-54,1817;143,2;146,6;0,31;1,24
+A635;automática;Resende;RJ;-22,3739;-44,7031;0,0;0,0;0,0;0,0
+A933;automática;Itiquira;MT;-17,2972;-54,8372;213,7;227,6;0,38;0,0
+A407;automática;Jaguaquara;BA;-13,5283;-40,1197;16,6;19,7;0,0;0,0
+A512;automática;Ituiutaba;MG;-18,9528;-49,525;147,8;137,2;0,0;0,14
+A035;automática;Itumbiara;GO;-18,4097;-49,1919;181,6;177,8;0,27;0,4
+A863;automática;Ituporanga;SC;-27,4183;-49,6467;30,0;37,2;0,0;0,0
+A818;automática;Ivaí;PR;-25,0133;-50,8711;9,1;31,1;0,0;0,0
+A709;automática;Ivinhema;MS;-22,3067;-53,8272;183,6;180,0;3,69;3,37
+A440;automática;Jacobina;BA;-11,205;-40,465;169,1;159,1;0,09;0,0
+A836;automática;Jaguarão;RS;-32,5375;-53,3764;36,1;32,7;0,13;0,06
+A358;automática;Jaguaribe;CE;-5,9053;-38,6278;365,2;365,1;81,53;44,13
+A339;automática;Jaguaruana;CE;-4,8533;-37,7769;361,5;364,6;30,31;28,44
+A563;automática;Nova Porteirinha;MG;-15,8028;-43,2969;190,2;143,5;0,91;0,52
+A559;automática;Cônego Marinho;MG;-15,4481;-44,3664;149,8;168,2;1,37;2,0
+A871;automática;Japira;PR;-23,7731;-50,1806;47,8;84,3;0,0;0,47
+A758;automática;Jardim;MS;-21,4783;-56,1369;202,1;206,8;11,34;10,64
+A016;automática;Jataí;GO;-17,9239;-51,7178;106,4;134,4;0,0;0,13
+A450;automática;Jeremoabo;BA;-10,0808;-38,3458;303,3;277,7;5,99;2,0
+A841;automática;Joaçaba;SC;-27,1694;-51,5756;6,9;11,2;0,0;0,0
+A320;automática;João Pessoa;PB;-7,1658;-34,8153;363,4;365,2;89,27;93,16
+A553;automática;João Pinheiro;MG;-17,7847;-46,1192;80,3;158,7;0,26;0,53
+A821;automática;Joaquim Távora;PR;-23,5053;-49,9464;75,8;59,5;0,0;0,0
+A914;automática;Juara;MT;-11,2803;-57,5267;272,5;278,8;4,0;0,09
+A920;automática;Juína;MT;-11,3669;-58,7331;266,7;265,5;0,0;0,31
+A518;automática;Juiz de Fora;MG;-21,77;-43,3642;15,2;56,9;0,0;0,06
+A749;automática;Juti;MS;-22,8572;-54,6056;158,4;170,3;1,77;2,81
+A111;automática;Lábrea;AM;-7,4353;-64,7886;348,7;350,6;6,03;2,04
+A865;automática;Lages;SC;-27,8022;-50,3356;1,4;0,4;0,0;0,0
+A055;automática;Lagoa da Confusão;TO;-10,8283;-49,8479;245,5;265,4;0,82;2,73
+A844;automática;Lagoa Vermelha;RS;-28,2219;-51,5122;4,6;5,6;0,0;0,0
+A866;automática;Laguna;SC;-28,6042;-48,8133;111,6;107,1;0,45;0,22
+B804;automática;Laranjeiras do Sul;PR;-25,3689;-52,3919;8,5;7,6;0,0;0,0
+A425;automática;Lençóis;BA;-12,5572;-41,3889;233,4;230,5;0,63;0,49
+A614;automática;Linhares;ES;-19,3569;-40,0686;241,4;239,5;3,16;2,51
+A404;automática;Luís Eduardo Magalhães;BA;-12,1522;-45,8297;76,5;64,8;0,0;0,07
+A012;automática;Luziânia;GO;-16,2722;-47,9664;42,5;63,3;0,06;0,13
+A608;automática;Macaé;RJ;-22,3833;-41,8167;193,7;185,5;0,51;0,06
+A412;automática;Macajuba;BA;-12,1167;-40,1833;220,4;226,6;0,18;0,26
+A249;automática;Macapá;AP;0,035;-51,0888;365,2;365,2;48,68;100,67
+A454;automática;Macaúbas;BA;-13,0389;-42,6172;149,8;175,1;1,63;0,0
+A317;automática;Macau;RN;-5,1511;-36,5731;360,3;365,2;30,64;26,42
+A303;automática;Maceió;AL;-9,5511;-35,7703;341,6;361,6;4,78;4,64
+A567;automática;Machado;MG;-21,6807;-45,9444;13,8;7,8;0,0;0,0
+A864;automática;Major Vieira;SC;-26,3936;-50,3633;5,4;1,7;0,0;0,0
+A820;automática;Marechal Cândido Rondon;PR;-24,5358;-54,0197;102,7;102,9;0,07;0,73
+A119;automática;Manacapuru;AM;-3,2947;-60,6283;365,1;365,2;76,47;81,26
+A101;automática;Manaus;AM;-3,1033;-60,0164;365,2;365,2;126,51;254,25
+A556;automática;Manhuaçu;MG;-20,2636;-42,1828;9,1;6,4;0,0;0,0
+A133;automática;Manicoré;AM;-5,8106;-61,2919;360,2;364,7;9,07;5,5
+A540;automática;Mantena;MG;-18,7803;-40,9858;200,2;186,6;0,25;0,37
+A240;automática;Itupiranga;PA;-5,1672;-49,3792;343,7;365,0;2,54;6,32
+A731;automática;Maracaju;MS;-21,6092;-55,1778;117,7;126,3;0,16;0,89
+A602;automática;Rio de Janeiro;RJ;-23,05;-43,6;186,9;182,7;6,53;4,54
+A438;automática;Maraú;BA;-13,9072;-38,9722;337,0;329,7;30,13;26,06
+A137;automática;Marechal Thaumaturgo;AC;-8,95;-72,7867;326,0;329,6;0,0;0,0
+A041;automática;Caseara;TO;-9,5764;-49,7233;265,4;285,4;0,22;1,44
+A531;automática;Maria da Fé;MG;-22,3144;-45,3728;0,0;0,2;0,0;0,0
+A632;automática;Marilândia;ES;-19,4072;-40,5397;206,0;203,4;0,13;1,21
+A835;automática;Maringá;PR;-23,4078;-51,9167;139,7;154,0;2,33;2,68
+A040;automática;Mateiros;TO;-10,4344;-45,9219;98,0;127,3;0,1;0,1
+A122;automática;Maués;AM;-3,3989;-57,6736;365,0;365,2;3,33;4,06
+A209;automática;Medicilândia;PA;-3,5108;-52,9636;364,7;365,2;3,16;1,74
+A246;automática;Itaituba;PA;-6,3197;-55,7872;359,2;363,9;0,28;0,28
+A026;automática;Mineiros;GO;-17,4547;-52,6011;77,9;77,3;0,0;0,0
+A722;automática;Bodoquena;MS;-20,3833;-56,4167;209,8;218,1;6,83;10,98
+A539;automática;Jaíba;MG;-15,0858;-44,0161;155,4;160,4;1,32;0,82
+A526;automática;Jaíba;MG;-15,0858;-44,0158;104,5;154,9;1,15;0,75
+A334;automática;Monteiro;PB;-7,8914;-37,1153;176,1;123,9;0,0;0,36
+A506;automática;Montes Claros;MG;-16,7167;-43,8667;113,9;94,0;0,19;0,19
+A032;automática;Monte Alegre de Goiás;GO;-13,2481;-46,8897;231,3;227,5;3,76;2,6
+A239;automática;Monte Alegre;PA;-2,0;-54,0764;365,1;365,2;52,64;47,74
+A509;automática;Camanducaia;MG;-22,8614;-46,0433;0,0;0,0;0,0;0,0
+A332;automática;Morada Nova;CE;-5,1364;-38,3564;349,2;363,1;18,77;12,25
+A873;automática;Morretes;PR;-25,5128;-48,8086;113,2;79,5;0,33;0,0
+A003;automática;Morrinhos;GO;-17,7167;-49,1;87,0;51,3;0,0;0,13
+A318;automática;Tibau;RN;-4,9039;-37,3669;346,9;364,2;26,13;22,09
+A878;automática;Tavares;RS;-31,2478;-50,9056;108,3;89,4;1,25;1,17
+A517;automática;Muriaé;MG;-21,1047;-42,3758;151,8;154,8;0,13;0,26
+A304;automática;Parnamirim;RN;-5,9;-35,2;365,2;365,2;113,16;104,26
+A717;automática;Corumbá;MS;-18,9889;-56,6231;221,6;242,2;14,55;10,49
+A627;automática;Niterói;RJ;-22,8675;-43,1019;237,3;221,1;34,28;14,73
+A453;automática;Nossa Senhora da Glória;SE;-10,2078;-37,4319;289,4;280,2;0,92;1,07
+S712;automática;Nova Alvorada do Sul;MS;-21,451;-54,342;189,4;131,8;6,75;0,0
+A842;automática;Nova Fátima;PR;-23,4069;-50,5778;54,8;57,4;0,88;0,29
+A624;automática;Nova Friburgo;RJ;-22,3347;-42,6769;0,3;0,1;0,0;0,0
+A928;automática;Nova Maringá;MT;-13,0656;-57,1561;248,2;255,2;4,5;0,63
+A822;automática;Nova Tebas;PR;-24,4372;-51,9631;56,3;74,1;2,28;1,58
+A929;automática;Boa Esperança do Norte;MT;-13,6864;-54,9561;226,3;224,9;0,0;0,0
+A623;automática;Nova Venécia;ES;-18,6953;-40,4075;181,2;174,9;0,0;0,0
+A144;automática;Apuí;AM;-8,0911;-60,3806;364,3;339,4;18,31;4,25
+A816;automática;Novo Horizonte;SC;-26,4069;-52,8506;16,9;50,9;0,0;0,07
+A235;automática;Novo Repartimento;PA;-4,2344;-49,9428;355,8;365,2;3,72;8,49
+A232;automática;Óbidos;PA;-1,8808;-55,5197;365,1;365,2;0,79;4,46
+A354;automática;Oeiras;PI;-6,9742;-42,1469;283,0;328,5;17,97;19,91
+A242;automática;Oiapoque;AP;3,8136;-51,8625;363,1;365,2;0,1;1,75
+A570;automática;Oliveira;MG;-20,715;-44,8644;4,5;10,4;0,0;0,0
+A366;automática;Ouricuri;PE;-7,8847;-40,1011;280,4;281,0;5,29;5,49
+A513;automática;Ouro Branco;MG;-20,5458;-43,7694;4,2;7,5;0,6;0,0
+A210;automática;Pacajá;PA;-3,8436;-50,6381;360,8;365,2;8,75;6,04
+A357;automática;Palmares;PE;-8,6664;-35,5681;298,7;302,5;0,07;0,14
+A009;automática;Palmas;TO;-10,1833;-48,3;335,1;356,4;26,34;33,8
+A856;automática;Palmeira das Missões;RS;-27,9217;-53,3169;29,8;42,6;0,0;0,06
+A327;automática;Palmeira dos Índios;AL;-9,4206;-36,6203;292,9;279,9;2,14;0,83
+A323;automática;Porto da Folha;SE;-9,7658;-37,4478;322,2;323,3;26,16;4,65
+A571;automática;Paracatu;MG;-17,2444;-46,8817;143,4;148,8;0,42;0,71
+A212;automática;Paragominas;PA;-3,0103;-47,3431;351,9;364,8;1,06;0,98
+A710;automática;Paranaíba;MS;-19,6953;-51,1814;181,9;183,2;1,08;1,32
+A850;automática;Mirante do Paranapanema;SP;-22,4917;-52,1344;147,1;152,4;0,23;0,7
+A915;automática;Paranatinga;MT;-14,4214;-54,0353;233,7;252,5;0,0;0,0
+A010;automática;Paranã;TO;-12,615;-47,8719;236,4;255,2;2,16;2,38
+A047;automática;Brasília;DF;-16,0122;-47,5574;17,1;14,5;0,0;0,0
+A619;automática;Paraty;RJ;-23,2233;-44,7267;158,9;106,8;0,32;0,0
+A027;automática;Paraúna;GO;-16,9458;-50,4253;186,5;174,5;0,76;0,3
+A123;automática;Parintins;AM;-2,6406;-56,7547;365,2;365,2;111,28;132,71
+A308;automática;Parnaíba;PI;-3,0864;-41,7833;357,5;365,0;20,11;20,42
+A102;automática;Manoel Urbano;AC;-9,3575;-69,9272;298,0;311,0;0,0;0,0
+A529;automática;Passa Quatro;MG;-22,3961;-44,9617;0,9;0,6;0,0;0,0
+A516;automática;Passos;MG;-20,745;-46,6339;29,2;15,3;0,0;0,06
+A839;automática;Passo Fundo;RS;-28,2294;-52,4039;12,0;22,9;0,0;0,0
+A562;automática;Patos de Minas;MG;-18,5206;-46,4406;34,0;28,2;0,13;0,13
+A321;automática;Patos;PB;-7,0797;-37,2725;348,1;339,0;8,87;2,55
+A523;automática;Patrocínio;MG;-18,9964;-46,9858;2,7;2,8;0,0;0,0
+A637;automática;Paty do Alferes;RJ;-22,3472;-43,4178;57,9;40,0;0,0;0,0
+A330;automática;Paulistana;PI;-8,08;-41,08;357,0;345,1;50,48;30,56
+A020;automática;Tupirama;TO;-8,9686;-48,1942;310,2;323,2;5,39;9,65
+A018;automática;Peixe;TO;-12,0167;-48,55;282,7;288,9;3,71;2,8
+A307;automática;Petrolina;PE;-9,3881;-40,4894;327,1;336,1;20,24;28,93
+A430;automática;Piatã;BA;-13,1558;-41,7742;0,4;1,8;0,0;0,0
+A343;automática;Picos;PI;-7,0708;-41,4042;326,5;350,1;57,38;49,72
+A610;automática;Duque de Caxias;RJ;-22,4817;-43,2914;0,0;0,9;0,0;0,0
+A449;automática;Pilão Arcado;BA;-10,0183;-42,5003;291,9;300,4;6,55;3,93
+A371;automática;Piranhas;AL;-9,6222;-37,7672;323,5;319,9;12,82;8,75
+A545;automática;Pirapora;MG;-17,2578;-44,8356;151,8;142,0;0,2;0,79
+A033;automática;Pires do Rio;GO;-17,3042;-48,2842;99,7;121,0;0,0;0,25
+A335;automática;Piripiri;PI;-4,2639;-41,7781;358,3;359,5;12,53;4,97
+A051;automática;Pium;TO;-10,4769;-49,6294;245,1;289,0;0,0;1,15
+A211;automática;Placas;PA;-3,8811;-54,2461;350,3;364,7;1,52;1,63
+A855;automática;Planalto;PR;-25,7219;-53,7481;99,7;102,3;0,14;0,58
+A419;automática;Poço Verde;SE;-10,7375;-38,1078;218,3;239,6;0,0;0,16
+A560;automática;Pompéu;MG;-19,2325;-44,9642;81,4;69,9;0,0;0,27
+A703;automática;Ponta Porã;MS;-22,5525;-55,7164;114,2;154,9;2,04;1,73
+A937;automática;Pontes e Lacerda;MT;-15,2511;-59,3467;259,4;248,6;1,62;1,43
+A005;automática;Porangatu;GO;-13,3094;-49,1175;295,5;268,3;5,52;1,66
+B807;automática;Porto Alegre;RS;-30,1861;-51,1781;80,5;93,8;0,38;0,76
+A801;automática;Porto Alegre;RS;-30,0536;-51,1747;83,8;80,6;1,39;1,27
+A245;automática;Porto de Moz;PA;-1,8219;-52,1117;365,2;365,2;33,87;92,67
+A935;automática;Porto Estrela;MT;-15,5464;-57,3817;245,0;238,7;7,96;3,39
+A244;automática;Porto Grande;AP;0,6942;-51,4039;365,2;365,2;0,86;4,95
+A723;automática;Porto Murtinho;MS;-21,7058;-57,8867;212,3;243,1;44,66;45,01
+A427;automática;Porto Seguro;BA;-16,3892;-39,1825;174,9;199,2;0,33;0,0
+A925;automática;Candeias do Jamari;RO;-8,7639;-63,475;333,9;344,2;3,85;2,08
+A136;automática;Porto Walter;AC;-8,2669;-72,7478;331,1;335,3;0,0;0,0
+A017;automática;Posse;GO;-14,0892;-46,3664;190,9;201,6;2,46;2,87
+A218;automática;Barreirinhas;MA;-2,5925;-42,7072;365,2;365,2;240,03;229,85
+A622;automática;Presidente Kennedy;ES;-21,1011;-41,0389;204,1;206,2;0,89;1,03
+A126;automática;Presidente Figueiredo;AM;-2,085;-60,0489;364,2;365,2;1,7;2,05
+A923;automática;Primavera do Leste;MT;-15,58;-54,3811;196,8;178,3;0,21;0,42
+A831;automática;Quaraí;RS;-30,3686;-56,4372;44,3;44,1;1,02;0,57
+A436;automática;Queimadas;BA;-10,9847;-39,6169;263,7;265,6;1,33;0,55
+A916;automática;Querência;MT;-12,5986;-52,1944;253,2;272,1;0,09;0,36
+A369;automática;Quixadá;CE;-4,9789;-39,0572;343,5;362,2;8,61;5,06
+A325;automática;Quixeramobim;CE;-5,1731;-39,2872;355,8;361,4;13,83;3,37
+A870;automática;Rancho Queimado;SC;-27,6786;-49,0419;0,6;5,9;0,0;0,0
+A301;automática;Recife;PE;-8,0592;-34,9594;346,9;361,3;13,37;8,06
+A254;automática;Redenção;PA;-8,0433;-50,0069;343,8;321,1;13,88;5,95
+A423;automática;Remanso;BA;-9,6028;-42,1028;350,4;349,2;33,69;27,46
+A609;automática;Resende;RJ;-22,45;-44,45;85,9;84,0;0,0;0,0
+S715;automática;Ribas do Rio Pardo;MS;-20,4667;-53,763;190,0;201,3;0,35;0,0
+A458;automática;Ribeira do Amparo;BA;-11,0586;-38,4442;249,7;247,3;1,4;1,56
+A104;automática;Rio Branco;AC;-9,9578;-68,165;322,2;314,6;1,6;1,7
+A743;automática;Rio Brilhante;MS;-21,7747;-54,5281;137,9;133,9;0,43;0,73
+A626;automática;Rio Claro;RJ;-22,6536;-44,0409;52,0;53,5;0,0;0,0
+A636;automática;Rio de Janeiro;RJ;-22,94;-43,4028;159,0;103,9;0,13;0,38
+A621;automática;Rio de Janeiro;RJ;-22,8614;-43,4114;182,8;211,1;5,62;24,0
+A861;automática;Rio do Campo;SC;-26,9375;-50,1464;19,7;14,1;0,0;0,0
+A802;automática;Rio Grande;RS;-32,0333;-52,1;75,4;61,6;1,49;0,97
+A862;automática;Rio Negrinho;SC;-26,2486;-49,5806;1,6;2,5;0,0;0,0
+A551;automática;Rio Pardo de Minas;MG;-15,7228;-42,4353;15,8;12,1;0,0;0,0
+A813;automática;Rio Pardo;RS;-29,8733;-52,3825;59,6;66,2;0,33;0,4
+A050;automática;Rio Sono;TO;-9,7934;-47,1327;247,2;302,0;0,76;2,29
+A125;automática;Manaus;AM;-2,7211;-59,9433;361,5;365,2;0,22;39,72
+A025;automática;Rio Verde;GO;-17,7858;-50,9814;80,7;101,8;0,0;0,07
+A907;automática;Rondonópolis;MT;-16,45;-54,5667;217,4;236,2;1,61;7,16
+A214;automática;Rondon do Pará;PA;-4,8275;-48,1733;319,7;355,1;0,77;1,07
+A944;automática;Rosário Oeste;MT;-14,8289;-56,4419;216,0;247,4;9,16;15,19
+A903;automática;São José do Rio Claro;MT;-13,45;-56,6667;212,4;221,0;0,0;0,96
+A134;automática;São Gabriel da Cachoeira;AM;-0,125;-67,0611;364,6;365,2;2,25;1,91
+A525;automática;Sacramento;MG;-19,8753;-47,4342;48,0;55,9;0,06;0,19
+A370;automática;Salgueiro;PE;-8,0581;-39,0961;272,0;276,4;33,98;6,56
+A552;automática;Salinas;MG;-16,1603;-42,3103;130,5;85,6;0,87;0,07
+A215;automática;Salinópolis;PA;-0,6186;-47,3567;365,2;365,2;189,39;157,17
+A936;automática;Salto do Céu;MT;-15,1358;-58,115;235,1;227,8;0,18;0,18
+A456;automática;Salvador;BA;-12,8083;-38,4958;354,3;354,1;10,81;12,71
+A401;automática;Salvador;BA;-13,0167;-38,5167;362,0;363,0;37,44;22,79
+A233;automática;Santana do Araguaia;PA;-9,3386;-50,3503;297,3;302,6;1,4;1,16
+A804;automática;Sant'Ana do Livramento;RS;-30,8425;-55,6128;21,8;23,2;0,16;0,0
+A250;automática;Santarém;PA;-2,5026;-54,7203;365,2;365,2;60,69;18,75
+A367;automática;Santa Cruz;RN;-6,2278;-36,0264;316,5;335,8;1,47;0,39
+A048;automática;Santa Fé do Araguaia;TO;-7,1242;-48,7813;290,0;303,2;0,0;2,29
+A256;automática;Santa Maria das Barreiras;PA;-8,7297;-49,8564;299,3;295,5;2,44;4,88
+A630;automática;Santa Maria Madalena;RJ;-21,9506;-42,0103;40,2;54,9;0,0;0,0
+A803;automática;Santa Maria;RS;-29,7083;-53,7036;58,3;58,3;0,81;0,5
+A415;automática;Santa Rita de Cássia;BA;-11,02;-44,525;208,8;114,9;2,37;0,09
+S716;automática;Santa Rita do Pardo;MS;-21,3059;-52,8204;145,8;183,0;0,0;0,0
+A052;automática;Santa Rosa do Tocantins;TO;-11,4289;-48,185;230,6;258,3;1,28;1,97
+A810;automática;Santa Rosa;RS;-27,8931;-54,4806;58,5;51,7;0,22;0,0
+A613;automática;Santa Leopoldina;ES;-19,9883;-40,5794;2,3;20,5;0,0;0,0
+A899;automática;Santa Vitória do Palmar;RS;-33,7417;-53,3714;49,1;31,4;0,07;0,0
+A833;automática;Santiago;RS;-29,1914;-54,8856;43,4;56,5;0,35;0,55
+A931;automática;Santo Antônio do Leste;MT;-14,9278;-53,8836;167,8;177,7;0,0;0,08
+A805;automática;Santo Augusto;RS;-27,8542;-53,7911;46,4;51,8;0,06;0,06
+A830;automática;São Borja;RS;-28,6494;-56,0156;96,1;103,7;3,31;3,72
+A216;automática;São Félix do Xingu;PA;-6,6397;-51,9569;318,8;361,5;0,56;0,93
+A921;automática;São Félix do Araguaia;MT;-11,6189;-50,7278;298,6;308,4;2,06;1,09
+A732;automática;São Gabriel do Oeste;MS;-19,4203;-54,5531;129,3;109,3;1,0;0,77
+A832;automática;São Gabriel;RS;-30,3414;-54,3108;62,2;62,0;0,82;0,76
+A333;automática;Sousa;PB;-6,7567;-38,2275;294,0;327,1;10,1;14,81
+A514;automática;Lavras;MG;-21,2264;-44,9794;3,6;15,0;0,0;0,0
+A331;automática;São João do Piauí;PI;-8,3647;-42,2508;351,5;361,5;49,99;50,16
+A815;automática;São Joaquim;SC;-28,2756;-49,9344;0,0;0,0;0,0;0,0
+A829;automática;São José dos Ausentes;RS;-28,7514;-50,0583;0,0;0,0;0,0;0,0
+A942;automática;São José do Xingu;MT;-10,4842;-52,3725;263,2;265,3;0,0;0,9
+A356;automática;São Luís do Quitunde;AL;-9,2875;-35,5658;303,8;338,5;0,33;0,17
+A203;automática;São Luís;MA;-2,5269;-44,2131;365,2;365,2;109,13;132,5
+A852;automática;São Luiz Gonzaga;RS;-28,4169;-54,9622;87,7;110,2;3,16;5,91
+A874;automática;São Mateus do Sul;PR;-25,835;-50,3686;2,8;1,6;0,0;0,0
+A616;automática;São Mateus;ES;-18,7139;-39,8483;222,6;239,8;0,8;2,34
+A031;automática;São Miguel do Araguaia;GO;-12,8206;-50,3358;262,5;267,0;8,63;2,82
+A857;automática;Descanso;SC;-26,7767;-53,5044;56,4;72,4;0,99;0,76
+A362;automática;São Pedro do Piauí;PI;-5,9111;-42,7186;337,2;343,3;5,62;4,49
+A345;automática;São Raimundo Nonato;PI;-9,0331;-42,7006;229,9;261,0;13,79;9,39
+A547;automática;São Romão;MG;-16,3625;-45,1239;135,8;156,7;0,85;0,57
+A561;automática;São Sebastião do Paraíso;MG;-20,91;-47,1142;18,7;14,7;0,0;0,0
+A011;automática;São Simão;GO;-18,9667;-50,6167;193,7;192,8;0,15;0,23
+A889;automática;São Vicente do Sul;RS;-29,7022;-54,6944;55,5;65,7;0,92;0,69
+A911;automática;Sapezal;MT;-13,3039;-58,7633;211,2;210,0;0,0;0,71
+A667;automática;Saquarema;RJ;-22,8711;-42,6089;168,6;113,8;1,05;0,12
+S717;automática;Selvíria;MS;-20,3514;-51,4302;222,3;202,9;3,0;0,0
+A428;automática;Senhor do Bonfim;BA;-10,4431;-40,1483;173,2;187,7;0,0;0,55
+A894;automática;Serafina Corrêa;RS;-28,7047;-51,8708;14,2;26,8;0,0;0,0
+A522;automática;Serra dos Aimorés;MG;-17,7986;-40,2497;190,7;172,4;0,0;0,19
+A230;automática;Parauapebas;PA;-6,0775;-50,1422;299,7;360,9;0,53;1,07
+A350;automática;Serra Talhada;PE;-7,9536;-38,2947;263,0;262,0;0,37;0,37
+A441;automática;Serrinha;BA;-11,6644;-39,0231;232,6;223,4;0,08;0,08
+A569;automática;Sete Lagoas;MG;-19,4553;-44,1733;36,8;27,0;0,0;0,0
+A751;automática;Sete Quedas;MS;-23,9669;-55,0242;131,5;151,6;0,53;1,35
+A754;automática;Sidrolândia;MS;-20,9817;-54,9719;168,9;173,9;2,7;1,82
+A037;automática;Silvânia;GO;-16,6769;-48,6181;24,5;20,7;0,08;0,0
+A659;automática;Silva Jardim;RJ;-22,6458;-42,4156;157,4;167,4;0,1;0,61
+A917;automática;Sinop;MT;-11,9822;-55,5658;262,9;273,0;0,0;0,86
+A306;automática;Sobral;CE;-3,7317;-40,3456;340,1;361,6;6,81;6,81
+A837;automática;Soledade;RS;-28,8536;-52,5583;14,0;19,3;0,0;0,0
+A761;automática;Sonora;MS;-17,6353;-54,7606;219,5;219,7;2,53;1,8
+A904;automática;Sorriso;MT;-12,55;-55,7167;288,4;278,4;1,44;1,92
+A227;automática;Salvaterra;PA;-0,8111;-48,5158;365,2;365,2;190,42;135,89
+A328;automática;Surubim;PE;-7,8369;-35,7961;235,0;251,6;0,0;0,0
+A902;automática;Tangará da Serra;MT;-14,65;-57,4167;245,0;240,9;0,56;0,8
+A324;automática;Tauá;CE;-6,0167;-40,2817;322,2;335,6;12,7;0,54
+A527;automática;Teófilo Otoni;MG;-17,9;-41,5167;174,0;180,8;0,0;0,48
+A312;automática;Teresina;PI;-5,0739;-42,8069;346,5;360,0;30,76;16,45
+A618;automática;Teresópolis;RJ;-22,4486;-42,9869;5,4;22,1;0,0;0,0
+A882;automática;Teutônia;RS;-29,4503;-51,8242;67,3;65,4;0,91;0,45
+A368;automática;Tianguá;CE;-3,7322;-41,0119;155,8;27,0;0,0;0,2
+A511;automática;Timóteo;MG;-19,5736;-42,6222;142,7;187,5;1,17;4,02
+A213;automática;Tomé-Açu;PA;-2,6;-48,3667;362,8;365,2;0,46;1,16
+A808;automática;Torres;RS;-29,3503;-49,7331;79,0;73,4;0,29;0,07
+A834;automática;Tramandaí;RS;-30,0097;-50,1353;116,0;110,1;1,29;1,29
+A704;automática;Três Lagoas;MS;-20,79;-51,7122;216,1;221,1;9,83;6,77
+A528;automática;São Gonçalo do Abaeté;MG;-18,2006;-45,4597;54,8;115,1;0,19;0,37
+A625;automática;Três Rios;RJ;-22,0983;-43,2083;128,9;114,6;0,0;0,22
+A234;automática;Tucumã;PA;-6,7436;-51,1422;298,7;346,9;0,0;0,87
+A229;automática;Tucuruí;PA;-3,8228;-49,675;365,2;365,2;16,7;23,97
+A886;automática;Tupanciretã;RS;-29,0894;-53,8267;36,3;40,6;0,11;0,23
+A219;automática;Turiaçu;MA;-1,6617;-45,3728;365,2;365,2;113,85;46,53
+A435;automática;Uauá;BA;-9,8336;-39,4956;228,2;236,0;0,7;0,44
+A568;automática;Uberaba;MG;-19,71;-47,9619;89,4;84,4;0,13;0,4
+A507;automática;Uberlândia;MG;-18,9172;-48,2556;143,2;177,2;1,09;1,33
+A542;automática;Unaí;MG;-16,5539;-46,8819;120,2;142,5;0,0;0,25
+A437;automática;Una;BA;-15,28;-39,0911;251,9;241,5;0,98;0,3
+A124;automática;Urucurituba;AM;-2,8964;-57,7583;365,2;365,2;27,61;28,13
+A346;automática;Uruçuí;PI;-7,4747;-44,3447;312,1;321,1;3,17;2,39
+A809;automática;Uruguaiana;RS;-29,8425;-57,0825;68,1;70,5;1,53;1,47
+A814;automática;Urussanga;SC;-28,5325;-49,3156;70,9;54,9;0,0;0,0
+A880;automática;Vacaria;RS;-28,5136;-50,8828;0,1;0,1;0,0;0,0
+A444;automática;Valença;BA;-13,3436;-39,1267;194,4;218,0;0,0;0,08
+A363;automática;Valença do Piauí;PI;-6,3992;-41,74;337,2;347,0;14,63;19,68
+A611;automática;Valença;RJ;-22,35;-43,7;110,3;30,9;0,0;0,0
+A515;automática;Varginha;MG;-21,5664;-45,4042;5,6;4,6;0,0;0,0
+A633;automática;Venda Nova do Imigrante;ES;-20,3856;-41,19;16,1;1,8;0,0;0,0
+A872;automática;Ventania;PR;-24,2383;-50,2456;7,9;7,7;0,0;0,0
+A510;automática;Viçosa;MG;-20,7628;-42,8639;22,8;25,4;0,0;0,06
+A922;automática;Vila Bela da Santíssima Trindade;MT;-15,0628;-59,8728;251,0;256,2;6,49;4,33
+A634;automática;Vila Velha;ES;-20,4669;-40,4039;210,1;236,5;1,77;6,18
+A938;automática;Vilhena;RO;-12,7347;-60,1578;282,1;282,5;0,07;0,34
+A414;automática;Vitória da Conquista;BA;-14,8861;-40,8014;7,0;1,2;0,0;0,0
+A612;automática;Vitória;ES;-20,2667;-40,3;231,2;247,9;6,43;8,97
+A858;automática;Xanxerê;SC;-26,9386;-52,415;23,0;49,6;0,0;0,0
+A247;automática;Xinguara;PA;-7,1105;-49,9261;300,0;338,4;0,0;1,99
+A255;automática;Zé Doca;MA;-3,2692;-45,6511;365,2;365,2;12,69;23,11
+82024;convencional;Boa Vista;RR;2,8294;-60,6619;365,2;365,2;136,91;131,23
+82042;convencional;Caracaraí;RR;1,8325;-61,1208;365,2;365,2;49,31;54,31
+82098;convencional;Macapá;AP;-0,045;-51,11;365,2;365,2;87,94;137,07
+82106;convencional;São Gabriel da Cachoeira;AM;-0,1253;-67,0611;355,3;365,1;0,58;0,23
+82145;convencional;Tracuateua;PA;-1,0636;-46,8653;308,1;365,0;2,27;3,44
+82181;convencional;Monte Alegre;PA;-2,0;-54,0764;364,7;365,2;50,06;38,83
+82184;convencional;Porto de Moz;PA;-1,7511;-52,2362;365,2;365,2;106,02;99,34
+82188;convencional;Breves;PA;-1,6803;-50,4781;365,2;365,2;0,39;1,17
+82191;convencional;Belém;PA;-1,4358;-48,4372;365,2;365,2;6,65;3,13
+82198;convencional;Turiaçu;MA;-1,6614;-45,3719;364,2;365,2;30,5;40,69
+82212;convencional;Fonte Boa;AM;-2,5158;-66,1008;361,6;364,9;2,49;0,27
+82246;convencional;Belterra;PA;-2,6422;-54,9439;364,7;365,2;0,09;1,08
+82263;convencional;Cametá;PA;-2,2397;-49,4997;365,0;365,2;70,57;73,59
+82280;convencional;São Luís;MA;-2,5267;-44,2136;365,2;365,2;154,06;132,22
+82296;convencional;Luzilândia;PI;-3,4697;-42,2681;337,1;365,2;10,09;57,08
+82317;convencional;Tefé;AM;-3,3803;-64,7253;360,2;364,8;20,69;12,13
+82326;convencional;Codajás;AM;-3,8411;-62,0553;363,6;365,2;22,89;19,9
+82331;convencional;Manaus;AM;-3,1033;-60,0164;365,2;365,2;187,84;248,58
+82336;convencional;Itacoatiara;AM;-3,1369;-58,4428;365,2;365,2;78,45;98,7
+82353;convencional;Altamira;PA;-3,2142;-52,2131;363,8;365,2;19,17;1,83
+82361;convencional;Tucuruí;PA;-3,76;-49,6667;355,1;365,2;112,44;52,67
+82376;convencional;Zé Doca;MA;-3,2692;-45,6511;364,6;365,2;27,07;17,5
+82382;convencional;Chapadinha;MA;-3,7428;-43,3522;365,2;365,2;19,19;21,14
+82397;convencional;Fortaleza;CE;-3,8153;-38,5378;365,2;365,2;86,94;90,23
+82445;convencional;Itaituba;PA;-4,2769;-55,9931;364,2;365,2;90,85;77,35
+82460;convencional;Bacabal;MA;-4,2181;-44,7758;359,5;365,1;88,07;61,2
+82562;convencional;Marabá;PA;-5,3661;-49,1253;364,9;365,2;32,57;9,38
+82564;convencional;Imperatriz;MA;-5,5364;-47,4789;336,7;349,1;5,62;7,74
+82586;convencional;Quixeramobim;CE;-5,1731;-39,2872;361,9;361,6;10,74;5,05
+82588;convencional;Morada Nova;CE;-5,1367;-38,3567;337,2;364,7;0,3;10,37
+82590;convencional;Apodi;RN;-5,6267;-37,815;363,9;365,1;39,43;39,5
+82596;convencional;Ceará-Mirim;RN;-5,6533;-35,4258;339,5;364,6;2,28;12,64
+82598;convencional;Natal;RN;-5,8372;-35,2078;363,9;365,2;137,47;119,05
+82610;convencional;Eirunepé;AM;-6,6617;-69,8678;309,9;337,4;0,14;0,07
+82659;convencional;Araguaína;TO;-7,1039;-48,2014;257,4;275,5;0,31;0,56
+82676;convencional;Colinas;MA;-6,0331;-44,2333;301,7;325,7;7,83;5,62
+82678;convencional;Floriano;PI;-6,7617;-43,0033;350,2;363,7;73,25;60,27
+82689;convencional;Sousa;PB;-6,8358;-38,3117;311,1;330,7;21,24;13,2
+82690;convencional;Caicó;RN;-6,4675;-37,085;356,7;363,2;30,57;25,72
+82696;convencional;Areia;PB;-6,9756;-35,7181;216,3;171,4;0,0;0,0
+82723;convencional;Lábrea;AM;-7,2614;-64,79;347,2;352,7;2,43;2,49
+82753;convencional;Ouricuri;PE;-7,8794;-40,0919;301,3;292,3;14,92;8,04
+82765;convencional;Carolina;MA;-7,3372;-47,4597;342,0;356,5;19,7;18,25
+82768;convencional;Balsas;MA;-7,5294;-46,0464;329,1;331,8;15,68;3,92
+82791;convencional;Patos;PB;-7,0536;-37,2739;338,1;341,7;9,99;2,65
+82792;convencional;Monteiro;PB;-7,8944;-37,1247;134,8;120,8;0,0;0,28
+82795;convencional;Campina Grande;PB;-7,2256;-35,9047;208,5;232,3;0,0;0,0
+82797;convencional;Surubim;PE;-7,8396;-35,8011;251,9;233,0;0,0;0,0
+82798;convencional;Cabedelo;PB;-7,0953;-34,8486;354,2;365,2;92,77;95,74
+82807;convencional;Tarauacá;AC;-8,1603;-70,7686;326,2;339,1;2,39;1,61
+82861;convencional;Conceição do Araguaia;PA;-8,2592;-49,2639;355,2;352,1;1,26;1,11
+82863;convencional;Pedro Afonso;TO;-8,9686;-48,1772;315,6;325,9;13,44;7,72
+82879;convencional;São João do Piauí;PI;-8,365;-42,2503;349,8;361,9;57,61;44,77
+82882;convencional;Paulistana;PI;-8,1322;-41,1431;342,7;356,7;44,34;44,9
+82886;convencional;Cabrobó;PE;-8,5039;-39,3153;332,2;329,6;30,05;24,07
+82890;convencional;Arcoverde;PE;-8,4336;-37,0553;98,6;69,7;0,26;0,13
+82983;convencional;Petrolina;PE;-9,3886;-40,5233;343,6;336,4;37,16;26,65
+82990;convencional;Pão de Açúcar;AL;-9,7492;-37,4308;323,4;323,8;12,28;3,85
+82992;convencional;Palmeira dos Índios;AL;-9,4203;-36,6203;250,2;266,8;0,81;0,81
+82996;convencional;Porto de Pedras;AL;-9,162;-35,2999;360,6;365,0;55,75;22,54
+83007;convencional;Rio de Janeiro;RJ;-22,9658;-43,2792;121,0;169,2;0,6;1,74
+83033;convencional;Palmas;TO;-10,1478;-48,3144;337,8;355,2;28,4;33,03
+83064;convencional;Porto Nacional;TO;-10,7108;-48,4064;339,0;338,7;39,92;26,61
+83097;convencional;Propriá;SE;-10,2139;-36,8422;337,8;346,5;31,13;23,83
+83179;convencional;Barra;BA;-11,0847;-43,1389;254,0;272,0;9,78;17,66
+83184;convencional;Morro do Chapéu;BA;-11,5475;-41,1511;15,1;11,2;0,31;0,06
+83192;convencional;Cipó;BA;-11,1014;-38,5242;197,7;167,2;1,2;0,17
+83222;convencional;Cruz das Almas;BA;-12,6753;-39,0897;266,1;267,7;1,38;1,05
+83228;convencional;Peixe;TO;-12,0153;-48,545;276,6;281,6;5,8;3,48
+83229;convencional;Salvador;BA;-13,0058;-38,5058;348,3;362,8;38,53;24,05
+83235;convencional;Taguatinga;TO;-12,4022;-46,4383;324,3;324,3;19,42;20,07
+83236;convencional;Barreiras;BA;-12,1558;-45,0083;191,1;201,9;2,04;1,57
+83242;convencional;Lençóis;BA;-12,5578;-41,3889;104,6;228,1;0,39;0,0
+83270;convencional;Canarana;MT;-13,4708;-52,2711;243,4;256,5;0,27;0,34
+83286;convencional;Correntina;BA;-13,3325;-44,6175;101,6;66,2;0,23;0,08
+83309;convencional;Diamantino;MT;-14,4061;-56,4469;256,9;275,3;5,15;5,22
+83319;convencional;Nova Xavantina;MT;-14,6979;-52,3502;224,8;232,8;0,5;1,01
+83332;convencional;Posse;GO;-14,0892;-46,3667;191,6;206,3;2,75;2,5
+83334;convencional;Formoso;MG;-14,9497;-46,2358;118,8;127,4;0,14;0,0
+83344;convencional;Vitória da Conquista;BA;-14,8864;-40,8014;8,4;1,1;0,16;0,0
+83361;convencional;Várzea Grande;MT;-15,62;-56,1089;271,1;277,1;50,27;39,63
+83363;convencional;Cuiabá;MT;-15,8231;-55,4189;143,0;234,5;2,76;1,49
+83364;convencional;Santo Antônio de Leverger;MT;-15,7761;-56,0719;250,9;271,3;25,9;16,67
+83368;convencional;Aragarças;GO;-15,9025;-52,2453;219,8;233,3;2,37;1,54
+83376;convencional;Pirenópolis;GO;-15,8547;-48,9661;107,6;65,5;0,13;0,13
+83377;convencional;Brasília;DF;-15,7897;-47,9258;25,0;20,3;0,13;0,0
+83379;convencional;Formosa;GO;-15,5492;-47,3389;95,7;130,1;0,38;0,06
+83384;convencional;Arinos;MG;-15,9153;-46,1072;212,1;207,2;1,83;0,38
+83386;convencional;Cônego Marinho;MG;-15,4481;-44,3664;155,0;161,3;1,95;2,02
+83393;convencional;Pedra Azul;MG;-16,0094;-41,2811;112,8;75,6;0,06;0,0
+83423;convencional;Goiânia;GO;-16,6731;-49,2639;172,8;198,2;0,56;0,56
+83428;convencional;Unaí;MG;-16,3664;-46,8894;173,1;173,3;0,5;0,0
+83437;convencional;Montes Claros;MG;-16,6864;-43,8439;145,3;97,2;0,64;0,26
+83441;convencional;Salinas;MG;-16,1549;-42,2849;170,5;116,1;0,56;0,25
+83442;convencional;Araçuaí;MG;-16,8489;-42,0608;219,2;215,9;3,83;2,76
+83446;convencional;Guaratinga;BA;-16,5808;-39,7832;230,7;220,3;0,39;0,33
+83464;convencional;Jataí;GO;-17,9236;-51,7175;135,2;131,8;0,06;0,13
+83470;convencional;Rio Verde;GO;-17,7853;-50,9647;117,3;108,5;0,38;0,13
+83485;convencional;Carbonita;MG;-17,5331;-43,0122;33,6;12,6;0,0;0,0
+83488;convencional;Itamarandiba;MG;-17,8597;-42,8528;14,5;6,6;0,0;0,0
+83498;convencional;Caravelas;BA;-17,7394;-39,2586;286,6;260,6;5,33;0,53
+83522;convencional;Ipameri;GO;-17,7244;-48,1719;123,3;118,9;0,13;0,25
+83526;convencional;Catalão;GO;-18,1703;-47,9581;140,0;157,7;0,7;0,45
+83565;convencional;Paranaíba;MS;-19,6636;-51,1914;167,8;193,0;1,33;0,92
+83579;convencional;Araxá;MG;-19,6056;-46,9497;48,8;21,2;0,06;0,25
+83587;convencional;Belo Horizonte;MG;-19,9344;-43,9522;98,6;71,8;0,5;0,06
+83589;convencional;Conceição do Mato Dentro;MG;-19,0203;-43,4339;47,1;16,1;0,07;0,0
+83630;convencional;Franca;SP;-20,5844;-47,3825;62,7;53,6;0,75;0,38
+83639;convencional;Caparaó;MG;-20,5261;-41,9091;26,7;6,6;0,0;0,06
+83687;convencional;Lavras;MG;-21,2261;-44,9797;20,4;14,3;0,0;0,0
+83692;convencional;Juiz de Fora;MG;-21,77;-43,3644;20,5;57,5;0,0;0,06
+83695;convencional;Itaperuna;RJ;-21,2044;-41,9056;205,0;188,0;3,41;0,72
+83696;convencional;Santa Maria Madalena;RJ;-21,9681;-42,0031;39,0;51,5;0,0;0,0
+83698;convencional;Campos dos Goytacazes;RJ;-21,7425;-41,3328;225,1;232,4;13,65;8,36
+83718;convencional;Cordeiro;RJ;-22,0222;-42,3644;68,1;51,5;0,0;0,0
+83736;convencional;São Lourenço;MG;-22,1264;-45,0433;3,2;1,8;0,0;0,0
+83737;convencional;Passa Quatro;MG;-22,3828;-44,9669;3,7;0,0;0,0;0,0
+83738;convencional;Resende;RJ;-22,4511;-44,4447;105,4;91,3;0,07;0,0
+83744;convencional;Teresópolis;RJ;-22,4172;-42,9722;44,3;24,0;0,0;0,0
+83766;convencional;Londrina;PR;-23,3256;-51,1417;112,4;124,4;1,55;0,88
+83767;convencional;Maringá;PR;-23,4053;-51,9328;138,3;151,7;1,94;2,31
+83781;convencional;São Paulo;SP;-23,4964;-46,62;63,1;45,5;0,28;0,0
+83805;convencional;Santo Antônio de Pádua;RJ;-21,5369;-42,1608;167,5;154,6;0,07;0,14
+83836;convencional;Irati;PR;-25,5028;-50,6375;7,1;5,6;0,0;0,0
+83907;convencional;São Luiz Gonzaga;RS;-28,4172;-54,9625;97,1;103,8;4,88;5,08
+83912;convencional;Cruz Alta;RS;-28,6261;-53,6139;48,5;69,4;0,64;0,43
+83914;convencional;Passo Fundo;RS;-28,2286;-52,4119;14,5;22,2;0,0;0,0
+83916;convencional;Lagoa Vermelha;RS;-28,2225;-51,5128;4,9;4,9;0,0;0,0
+83919;convencional;Bom Jesus;RS;-28,6694;-50,4419;1,4;0,6;0,0;0,0
+83936;convencional;Santa Maria;RS;-29,7247;-53,7206;72,9;56,6;1,5;0,44
+83942;convencional;Caxias do Sul;RS;-29,1961;-51,1864;23,2;18,7;0,06;0,0
+83967;convencional;Porto Alegre;RS;-30,0536;-51,1748;88,2;79,4;2,32;1,26
+83980;convencional;Bagé;RS;-31,3056;-54,1194;37,1;45,5;1,28;0,77
+83985;convencional;Capão do Leão;RS;-31,7833;-52,4167;56,9;47,4;0,2;0,27
+83997;convencional;Santa Vitória do Palmar;RS;-33,5317;-53,3503;44,2;37,1;0,47;0,07
