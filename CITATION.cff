@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Se usar o painel ou os dados, cite como indicado abaixo."
 type: dataset
 title: "Noites quentes nos municípios do Brasil, 1970 a 2050"
-abstract: "Noites com temperatura mínima de 20 °C ou mais e de 25 °C ou mais em cada município brasileiro, com a maior sequência de noites seguidas, observadas de 1970 a 2025 e projetadas para 2030 a 2050 em quatro cenários do IPCC, com o nível de confiança de cada município."
+abstract: "Population-weighted reconstruction of nighttime heat exposure in 5,570 Brazilian municipalities from 1970 to 2025, with projections to 2050 from 12 CMIP6 models under four SSP scenarios. Hot nights have a minimum temperature of 20 °C or more, or 25 °C or more. The archive includes annual hot-night counts, consecutive-night metrics, station-based validation and error margins, permutation tests, a three-factor Shapley decomposition with its bootstrap replicates, an audit of the observational reference and uniform warming experiments. Noites com temperatura mínima de 20 °C ou mais e de 25 °C ou mais em cada município brasileiro, com a maior sequência de noites seguidas, observadas de 1970 a 2025 e projetadas para 2030 a 2050 em quatro cenários do IPCC, com o nível de confiança de cada município."
 authors:
   - family-names: "Queiroz"
     given-names: "Leonardo Rossatto"
@@ -32,3 +32,11 @@ keywords:
   - mudança do clima
   - municípios brasileiros
   - CMIP6
+  - nighttime heat
+  - heatwave persistence
+  - climate extremes
+  - population exposure
+  - Shapley decomposition
+  - ERA5-Land
+  - climate change
+  - Brazil

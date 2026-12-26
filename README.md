@@ -18,6 +18,10 @@ Autor: Leonardo Rossatto Queiroz, doutor em Ciência do Sistema Terrestre (INPE)
 | `codigo/artigo1/` | Programas do teste de permutação, da decomposição, da auditoria e do aquecimento uniforme |
 | `CITATION.cff` | Como citar |
 
+## CSV files (in English)
+
+CSV files use UTF-8 encoding, semicolon delimiters and decimal commas. GitHub's table preview reads the decimal comma as a column separator and can report an error on valid files. In Python, read them with `pandas.read_csv(path, sep=";", decimal=",", encoding="utf-8-sig")`. Field definitions, in Portuguese, are in [`dados/DICIONARIO.md`](dados/DICIONARIO.md) and [`dados/artigo1/DICIONARIO.md`](dados/artigo1/DICIONARIO.md).
+
 ## Método
 
 A referência diária é o ERA5-Land por município, ajustado por quantis ao nível do BR-DWGD, com dados de 2009 a março de 2024. Cada município é dividido em células de 0,1° (cerca de 11 km), com um desvio mensal próprio, e a contagem de cada célula recebe o peso dos seus moradores no Censo 2022.
