@@ -124,7 +124,7 @@ Conferência em 25/12/2026. As 21 tabelas saíram destes programas. As réplicas
 
 ## Versões
 
-**2.2** (25/12/2026). Corrige a referência de Manaus, cujo nível acompanhava um único registro não homogêneo, o da estação 82331. Em 2006–25, a cidade passa de 193 para 53 noites de 25 °C por ano, e a maior sequência, de 46 para 11. Na média do país, 2006–25 passa de 10,4 para 8,9 noites por morador. As noites e as sequências dos outros municípios são as mesmas da 2.1. A margem de confiança foi recalculada sem a 82331, e em 362 municípios além de Manaus o nível de 2006–25 mudou em ao menos uma das quatro medidas. Entram a validação da margem por região, os registros diários de Manaus e os programas da correção. Entram também o código e as tabelas das análises de persistência: permutação, decomposição, auditoria da referência e aquecimento uniforme. O DOI desta versão é criado com a publicação no Zenodo.
+**2.2** (25/12/2026). Corrige a referência de Manaus, cujo nível acompanhava um único registro não homogêneo, o da estação 82331. Em 2006–25, a cidade passa de 193 para 53 noites de 25 °C por ano, e a maior sequência, de 46 para 11. Na média do país, 2006–25 passa de 10,4 para 8,9 noites por morador. As noites e as sequências dos outros municípios são as mesmas da 2.1. A margem de confiança foi recalculada sem a 82331, e em 362 municípios além de Manaus o nível de 2006–25 mudou em ao menos uma das quatro medidas. Entram a validação da margem por região, os registros diários de Manaus e os programas da correção. Entram também o código e as tabelas das análises de persistência: permutação, decomposição, auditoria da referência e aquecimento uniforme. DOI [10.5281/zenodo.25643201](https://doi.org/10.5281/zenodo.25643201).
 
 **2.1** (25/12/2026). Os quantis corrigidos passam a ser postos em ordem crescente, no lugar de um máximo acumulado que empurrava as projeções para cima. Total e sequências usam a mesma máscara diária. As tabelas de sequência ganham o método e a cronologia, e a leitura com a ordem dos modelos entra em arquivo próprio. Código, README e dicionário de dados passam a acompanhar o repositório. DOI [10.5281/zenodo.25638687](https://doi.org/10.5281/zenodo.25638687).
 
@@ -132,8 +132,8 @@ Conferência em 25/12/2026. As 21 tabelas saíram destes programas. As réplicas
 
 ## Como citar
 
-QUEIROZ, Leonardo Rossatto. **Noites quentes nos municípios do Brasil, 1970 a 2050**. Versão 2.2. Zenodo, 2026. DOI: [10.5281/zenodo.25633121](https://doi.org/10.5281/zenodo.25633121).
+QUEIROZ, Leonardo Rossatto. **Noites quentes nos municípios do Brasil, 1970 a 2050**. Versão 2.2. Zenodo, 2026. DOI: [10.5281/zenodo.25643201](https://doi.org/10.5281/zenodo.25643201).
 
-Esse DOI leva sempre à versão arquivada mais recente. Para citar uma versão fixa, use o DOI dela na lista acima.
+Para citar o trabalho sem fixar a versão, use [10.5281/zenodo.25633121](https://doi.org/10.5281/zenodo.25633121), que leva sempre à mais recente.
 
 Licença [CC BY 4.0](LICENSE).
