@@ -1,0 +1,39 @@
+﻿ordem_dos_dias;medida;conjunto;replicas;mudanca_ic95_inf;mudanca_ic95_sup;largura_do_intervalo;frequencia_ic95_inf;frequencia_ic95_sup
+ERA5-Land;maior sequência;versão 2.2;400;0,205;1,326;1,121;0,388;1,254
+ERA5-Land;5 ou mais;versão 2.2;400;1,672;3,177;1,505;1,774;3,689
+ERA5-Land;7 ou mais;versão 2.2;400;1,342;2,921;1,578;1,496;3,392
+ERA5-Land;10 ou mais;versão 2.2;400;0,954;2,605;1,65;1,109;2,895
+ERA5-Land;14 ou mais;versão 2.2;400;0,789;2,074;1,285;0,751;2,198
+ERA5-Land;maior sequência;dados da 2.2, embaralhamentos da 2.3;400;0,477;1,071;0,594;0,513;1,15
+ERA5-Land;5 ou mais;dados da 2.2, embaralhamentos da 2.3;400;1,672;3,177;1,505;1,774;3,689
+ERA5-Land;7 ou mais;dados da 2.2, embaralhamentos da 2.3;400;1,342;2,921;1,578;1,496;3,392
+ERA5-Land;10 ou mais;dados da 2.2, embaralhamentos da 2.3;400;0,954;2,605;1,65;1,109;2,895
+ERA5-Land;14 ou mais;dados da 2.2, embaralhamentos da 2.3;400;0,789;2,074;1,285;0,751;2,198
+ERA5-Land;maior sequência;versão 2.3;400;0,494;1,105;0,611;0,52;1,144
+ERA5-Land;5 ou mais;versão 2.3;400;1,678;3,241;1,563;1,773;3,617
+ERA5-Land;7 ou mais;versão 2.3;400;1,345;3,057;1,712;1,493;3,371
+ERA5-Land;10 ou mais;versão 2.3;400;0,956;2,651;1,695;1,109;2,867
+ERA5-Land;14 ou mais;versão 2.3;400;0,79;2,101;1,311;0,751;2,171
+ERA5-Land;maior sequência;versão 2.3, outro embaralhamento (1);400;0,507;1,1;0,593;0,528;1,152
+ERA5-Land;maior sequência;versão 2.3, outro embaralhamento (2);400;0,512;1,097;0,586;0,509;1,166
+ERA5-Land;maior sequência;versão 2.3, outro embaralhamento (3);400;0,502;1,08;0,578;0,515;1,139
+ERA5-Land;maior sequência;versão 2.3, outro embaralhamento (4);400;0,504;1,08;0,575;0,528;1,139
+BR-DWGD;maior sequência;versão 2.2;1000;-0,102;1,074;1,176;0,038;0,786
+BR-DWGD;5 ou mais;versão 2.2;1000;1,005;2,104;1,1;0,898;1,863
+BR-DWGD;7 ou mais;versão 2.2;1000;0,829;1,621;0,791;0,756;1,531
+BR-DWGD;10 ou mais;versão 2.2;1000;0,597;1,29;0,694;0,563;1,187
+BR-DWGD;14 ou mais;versão 2.2;1000;0,375;1,123;0,748;0,349;0,887
+BR-DWGD;maior sequência;dados da 2.2, embaralhamentos da 2.3;1000;0,323;0,696;0,373;0,264;0,542
+BR-DWGD;5 ou mais;dados da 2.2, embaralhamentos da 2.3;1000;1,005;2,104;1,1;0,898;1,863
+BR-DWGD;7 ou mais;dados da 2.2, embaralhamentos da 2.3;1000;0,829;1,621;0,791;0,756;1,531
+BR-DWGD;10 ou mais;dados da 2.2, embaralhamentos da 2.3;1000;0,597;1,29;0,694;0,563;1,187
+BR-DWGD;14 ou mais;dados da 2.2, embaralhamentos da 2.3;1000;0,375;1,123;0,748;0,349;0,887
+BR-DWGD;maior sequência;versão 2.3;1000;0,324;0,702;0,378;0,268;0,548
+BR-DWGD;5 ou mais;versão 2.3;1000;1,005;2,104;1,099;0,899;1,865
+BR-DWGD;7 ou mais;versão 2.3;1000;0,829;1,62;0,791;0,757;1,532
+BR-DWGD;10 ou mais;versão 2.3;1000;0,596;1,29;0,694;0,564;1,187
+BR-DWGD;14 ou mais;versão 2.3;1000;0,375;1,122;0,748;0,347;0,887
+BR-DWGD;maior sequência;versão 2.3, outro embaralhamento (1);1000;0,32;0,692;0,372;0,268;0,553
+BR-DWGD;maior sequência;versão 2.3, outro embaralhamento (2);1000;0,316;0,691;0,374;0,264;0,547
+BR-DWGD;maior sequência;versão 2.3, outro embaralhamento (3);1000;0,309;0,702;0,393;0,268;0,546
+BR-DWGD;maior sequência;versão 2.3, outro embaralhamento (4);1000;0,321;0,695;0,373;0,269;0,547

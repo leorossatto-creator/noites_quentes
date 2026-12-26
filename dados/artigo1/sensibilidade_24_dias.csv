@@ -1,0 +1,217 @@
+﻿limiar_C;regiao;medida;tratamento;media_1970_1989;media_2006_2025;excesso_1970_1989;excesso_2006_2025;mudanca;frequencia;distribuicao_entre_anos;ordem_dos_dias
+25;Brasil;noites por ano;média dos dias vizinhos;2,3493;8,6873;;;;;;
+25;Brasil;maior sequência;média dos dias vizinhos;0,6043;1,9385;;;;;;
+25;Brasil;5 ou mais;média dos dias vizinhos;0,6797;3,9653;0,422;1,4963;1,0743;1,0731;-0,0015;0,0027
+25;Brasil;7 ou mais;média dos dias vizinhos;0,4147;3,0163;0,2705;1,2477;0,9773;0,9833;0,0004;-0,0064
+25;Brasil;10 ou mais;média dos dias vizinhos;0,2333;2,1557;0,1559;0,956;0,8001;0,8431;-0,0116;-0,0313
+25;Brasil;14 ou mais;média dos dias vizinhos;0,0997;1,4792;0,0552;0,687;0,6318;0,6714;-0,0018;-0,0378
+25;Norte;noites por ano;média dos dias vizinhos;5,8993;22,214;;;;;;
+25;Norte;maior sequência;média dos dias vizinhos;1,3393;4,5956;;;;;;
+25;Norte;5 ou mais;média dos dias vizinhos;2,0055;10,6337;1,2191;3,9618;2,7426;2,9728;-0,169;-0,0612
+25;Norte;7 ou mais;média dos dias vizinhos;1,41;8,2937;0,9508;3,4584;2,5075;2,6974;-0,0707;-0,1191
+25;Norte;10 ou mais;média dos dias vizinhos;0,9202;6,1559;0,657;2,817;2,16;2,2283;0,0378;-0,1061
+25;Norte;14 ou mais;média dos dias vizinhos;0,4293;4,3441;0,267;2,0786;1,8116;1,542;0,243;0,0266
+25;Nordeste;noites por ano;média dos dias vizinhos;5,3359;21,1657;;;;;;
+25;Nordeste;maior sequência;média dos dias vizinhos;1,2672;4,4727;;;;;;
+25;Nordeste;5 ou mais;média dos dias vizinhos;1,5644;10,2419;0,8913;3,5035;2,6123;2,5287;0,0498;0,0337
+25;Nordeste;7 ou mais;média dos dias vizinhos;0,982;7,9704;0,5995;3,1143;2,5148;2,4517;0,0402;0,0229
+25;Nordeste;10 ou mais;média dos dias vizinhos;0,5386;5,7289;0,3351;2,4394;2,1043;2,2206;-0,0446;-0,0718
+25;Nordeste;14 ou mais;média dos dias vizinhos;0,2254;3,9003;0,1116;1,7488;1,6372;1,8903;-0,0836;-0,1695
+25;Centro-Oeste;noites por ano;média dos dias vizinhos;1,0368;4,1665;;;;;;
+25;Centro-Oeste;maior sequência;média dos dias vizinhos;0,271;0,9277;;;;;;
+25;Centro-Oeste;5 ou mais;média dos dias vizinhos;0,1986;1,8231;0,1652;0,9917;0,8265;0,7305;0,0206;0,0755
+25;Centro-Oeste;7 ou mais;média dos dias vizinhos;0,0918;1,2715;0,0833;0,7244;0,6411;0,5583;0,0419;0,0409
+25;Centro-Oeste;10 ou mais;média dos dias vizinhos;0,0466;0,8275;0,0453;0,4722;0,4268;0,3905;0,0304;0,0059
+25;Centro-Oeste;14 ou mais;média dos dias vizinhos;0,0013;0,5942;0,0011;0,3506;0,3495;0,2377;0,0629;0,049
+25;Sudeste;noites por ano;média dos dias vizinhos;0,7492;1,6814;;;;;;
+25;Sudeste;maior sequência;média dos dias vizinhos;0,2795;0,5559;;;;;;
+25;Sudeste;5 ou mais;média dos dias vizinhos;0,1708;0,3568;0,1548;0,3126;0,1578;0,186;-0,0097;-0,0184
+25;Sudeste;7 ou mais;média dos dias vizinhos;0,0539;0,1405;0,0507;0,1298;0,0791;0,1133;-0,0205;-0,0137
+25;Sudeste;10 ou mais;média dos dias vizinhos;0,0144;0,0501;0,0142;0,0489;0,0347;0,0562;-0,0133;-0,0082
+25;Sudeste;14 ou mais;média dos dias vizinhos;0,0054;0,0253;0,0054;0,0253;0,0199;0,0282;-0,0122;0,0039
+25;Sul;noites por ano;média dos dias vizinhos;0,0876;0,3784;;;;;;
+25;Sul;maior sequência;média dos dias vizinhos;0,0695;0,2396;;;;;;
+25;Sul;5 ou mais;média dos dias vizinhos;0,0002;0,032;0,0002;0,0313;0,0311;0,0151;0,0128;0,0032
+25;Sul;7 ou mais;média dos dias vizinhos;0,0;0,0114;-0,0;0,0113;0,0113;0,0051;0,0055;0,0007
+25;Sul;10 ou mais;média dos dias vizinhos;0,0;0,0031;-0,0;0,0031;0,0031;0,0012;0,0015;0,0004
+25;Sul;14 ou mais;média dos dias vizinhos;0,0;0,0;0,0;-0,0;-0,0;-0,0;-0,0;0,0
+20;Brasil;noites por ano;média dos dias vizinhos;146,37;166,5316;;;;;;
+20;Brasil;maior sequência;média dos dias vizinhos;90,0111;105,5469;;;;;;
+20;Brasil;5 ou mais;média dos dias vizinhos;127,6814;146,4943;;;;;;
+20;Brasil;7 ou mais;média dos dias vizinhos;121,5705;139,7923;;;;;;
+20;Brasil;10 ou mais;média dos dias vizinhos;114,7593;131,8854;;;;;;
+20;Brasil;14 ou mais;média dos dias vizinhos;108,3226;124,568;;;;;;
+20;Norte;noites por ano;média dos dias vizinhos;337,4774;348,8806;;;;;;
+20;Norte;maior sequência;média dos dias vizinhos;286,7687;311,5233;;;;;;
+20;Norte;5 ou mais;média dos dias vizinhos;328,6049;343,575;;;;;;
+20;Norte;7 ou mais;média dos dias vizinhos;324,8385;341,1711;;;;;;
+20;Norte;10 ou mais;média dos dias vizinhos;320,4846;337,8912;;;;;;
+20;Norte;14 ou mais;média dos dias vizinhos;315,458;334,1821;;;;;;
+20;Nordeste;noites por ano;média dos dias vizinhos;275,2965;293,4966;;;;;;
+20;Nordeste;maior sequência;média dos dias vizinhos;185,7598;217,1096;;;;;;
+20;Nordeste;5 ou mais;média dos dias vizinhos;253,8068;276,4795;;;;;;
+20;Nordeste;7 ou mais;média dos dias vizinhos;245,9022;269,9001;;;;;;
+20;Nordeste;10 ou mais;média dos dias vizinhos;236,5675;261,8196;;;;;;
+20;Nordeste;14 ou mais;média dos dias vizinhos;227,2498;253,6628;;;;;;
+20;Centro-Oeste;noites por ano;média dos dias vizinhos;99,5299;140,1851;;;;;;
+20;Centro-Oeste;maior sequência;média dos dias vizinhos;36,4223;58,0278;;;;;;
+20;Centro-Oeste;5 ou mais;média dos dias vizinhos;77,0911;114,9791;;;;;;
+20;Centro-Oeste;7 ou mais;média dos dias vizinhos;70,0098;106,7622;;;;;;
+20;Centro-Oeste;10 ou mais;média dos dias vizinhos;62,363;97,1016;;;;;;
+20;Centro-Oeste;14 ou mais;média dos dias vizinhos;54,8139;87,4073;;;;;;
+20;Sudeste;noites por ano;média dos dias vizinhos;67,2963;89,612;;;;;;
+20;Sudeste;maior sequência;média dos dias vizinhos;25,7869;32,4632;;;;;;
+20;Sudeste;5 ou mais;média dos dias vizinhos;48,7402;65,8674;;;;;;
+20;Sudeste;7 ou mais;média dos dias vizinhos;43,4725;58,4513;;;;;;
+20;Sudeste;10 ou mais;média dos dias vizinhos;37,9722;50,0395;;;;;;
+20;Sudeste;14 ou mais;média dos dias vizinhos;33,1569;43,0899;;;;;;
+20;Sul;noites por ano;média dos dias vizinhos;49,7898;61,3515;;;;;;
+20;Sul;maior sequência;média dos dias vizinhos;12,3271;15,4496;;;;;;
+20;Sul;5 ou mais;média dos dias vizinhos;32,1924;40,5816;;;;;;
+20;Sul;7 ou mais;média dos dias vizinhos;26,137;34,0132;;;;;;
+20;Sul;10 ou mais;média dos dias vizinhos;19,2493;26,1271;;;;;;
+20;Sul;14 ou mais;média dos dias vizinhos;13,2661;18,5027;;;;;;
+25;Brasil;noites por ano;dias excluídos, sequência interrompida na lacuna;2,3493;8,646;;;;;;
+25;Brasil;maior sequência;dias excluídos, sequência interrompida na lacuna;0,6043;1,8708;;;;;;
+25;Brasil;5 ou mais;dias excluídos, sequência interrompida na lacuna;0,6797;3,8867;0,422;1,4602;1,0382;1,0628;-0,0205;-0,0041
+25;Brasil;7 ou mais;dias excluídos, sequência interrompida na lacuna;0,4147;2,9264;0,2705;1,1991;0,9286;0,9703;-0,0236;-0,0181
+25;Brasil;10 ou mais;dias excluídos, sequência interrompida na lacuna;0,2333;2,0756;0,1559;0,9147;0,7588;0,8283;-0,0314;-0,038
+25;Brasil;14 ou mais;dias excluídos, sequência interrompida na lacuna;0,0997;1,3849;0,0552;0,6285;0,5733;0,6503;-0,0284;-0,0485
+25;Norte;noites por ano;dias excluídos, sequência interrompida na lacuna;5,8993;22,0927;;;;;;
+25;Norte;maior sequência;dias excluídos, sequência interrompida na lacuna;1,3393;4,467;;;;;;
+25;Norte;5 ou mais;dias excluídos, sequência interrompida na lacuna;2,0055;10,3865;1,2191;3,8751;2,656;2,9442;-0,2141;-0,0741
+25;Norte;7 ou mais;dias excluídos, sequência interrompida na lacuna;1,41;7,9956;0,9508;3,3223;2,3715;2,6554;-0,1318;-0,1521
+25;Norte;10 ou mais;dias excluídos, sequência interrompida na lacuna;0,9202;5,9038;0,657;2,7199;2,0628;2,1873;-0,0054;-0,1191
+25;Norte;14 ou mais;dias excluídos, sequência interrompida na lacuna;0,4293;4,0372;0,267;1,9088;1,6418;1,4742;0,1598;0,0078
+25;Nordeste;noites por ano;dias excluídos, sequência interrompida na lacuna;5,3359;21,0696;;;;;;
+25;Nordeste;maior sequência;dias excluídos, sequência interrompida na lacuna;1,2672;4,2699;;;;;;
+25;Nordeste;5 ou mais;dias excluídos, sequência interrompida na lacuna;1,5644;10,0531;0,8913;3,4149;2,5237;2,5069;0,0066;0,0102
+25;Nordeste;7 ou mais;dias excluídos, sequência interrompida na lacuna;0,982;7,7478;0,5995;2,9883;2,3887;2,4218;-0,0213;-0,0118
+25;Nordeste;10 ou mais;dias excluídos, sequência interrompida na lacuna;0,5386;5,5211;0,3351;2,3226;1,9875;2,1817;-0,0994;-0,0948
+25;Nordeste;14 ou mais;dias excluídos, sequência interrompida na lacuna;0,2254;3,6602;0,1116;1,5956;1,4839;1,8383;-0,1504;-0,204
+25;Centro-Oeste;noites por ano;dias excluídos, sequência interrompida na lacuna;1,0368;4,1419;;;;;;
+25;Centro-Oeste;maior sequência;dias excluídos, sequência interrompida na lacuna;0,271;0,9111;;;;;;
+25;Centro-Oeste;5 ou mais;dias excluídos, sequência interrompida na lacuna;0,1986;1,7623;0,1652;0,9528;0,7876;0,714;0,0071;0,0665
+25;Centro-Oeste;7 ou mais;dias excluídos, sequência interrompida na lacuna;0,0918;1,2341;0,0833;0,705;0,6217;0,5477;0,0321;0,0418
+25;Centro-Oeste;10 ou mais;dias excluídos, sequência interrompida na lacuna;0,0466;0,7944;0,0453;0,4523;0,407;0,3814;0,0179;0,0077
+25;Centro-Oeste;14 ou mais;dias excluídos, sequência interrompida na lacuna;0,0013;0,5511;0,0011;0,3167;0,3156;0,2216;0,0434;0,0506
+25;Sudeste;noites por ano;dias excluídos, sequência interrompida na lacuna;0,7492;1,6739;;;;;;
+25;Sudeste;maior sequência;dias excluídos, sequência interrompida na lacuna;0,2795;0,554;;;;;;
+25;Sudeste;5 ou mais;dias excluídos, sequência interrompida na lacuna;0,1708;0,3527;0,1548;0,3087;0,1538;0,1844;-0,0155;-0,015
+25;Sudeste;7 ou mais;dias excluídos, sequência interrompida na lacuna;0,0539;0,137;0,0507;0,1262;0,0755;0,1122;-0,0238;-0,0128
+25;Sudeste;10 ou mais;dias excluídos, sequência interrompida na lacuna;0,0144;0,0501;0,0142;0,0489;0,0347;0,056;-0,0141;-0,0072
+25;Sudeste;14 ou mais;dias excluídos, sequência interrompida na lacuna;0,0054;0,0253;0,0054;0,0253;0,0199;0,0281;-0,0122;0,004
+25;Sul;noites por ano;dias excluídos, sequência interrompida na lacuna;0,0876;0,3784;;;;;;
+25;Sul;maior sequência;dias excluídos, sequência interrompida na lacuna;0,0695;0,2396;;;;;;
+25;Sul;5 ou mais;dias excluídos, sequência interrompida na lacuna;0,0002;0,032;0,0002;0,0313;0,0311;0,0151;0,0128;0,0032
+25;Sul;7 ou mais;dias excluídos, sequência interrompida na lacuna;0,0;0,0114;-0,0;0,0113;0,0113;0,0051;0,0055;0,0007
+25;Sul;10 ou mais;dias excluídos, sequência interrompida na lacuna;0,0;0,0031;-0,0;0,0031;0,0031;0,0012;0,0015;0,0004
+25;Sul;14 ou mais;dias excluídos, sequência interrompida na lacuna;0,0;0,0;0,0;-0,0;-0,0;-0,0;-0,0;0,0
+20;Brasil;noites por ano;dias excluídos, sequência interrompida na lacuna;146,37;165,9553;;;;;;
+20;Brasil;maior sequência;dias excluídos, sequência interrompida na lacuna;90,0111;99,2991;;;;;;
+20;Brasil;5 ou mais;dias excluídos, sequência interrompida na lacuna;127,6814;145,6279;;;;;;
+20;Brasil;7 ou mais;dias excluídos, sequência interrompida na lacuna;121,5705;138,7128;;;;;;
+20;Brasil;10 ou mais;dias excluídos, sequência interrompida na lacuna;114,7593;130,7475;;;;;;
+20;Brasil;14 ou mais;dias excluídos, sequência interrompida na lacuna;108,3226;123,3203;;;;;;
+20;Norte;noites por ano;dias excluídos, sequência interrompida na lacuna;337,4774;347,7339;;;;;;
+20;Norte;maior sequência;dias excluídos, sequência interrompida na lacuna;286,7687;293,6052;;;;;;
+20;Norte;5 ou mais;dias excluídos, sequência interrompida na lacuna;328,6049;342,3097;;;;;;
+20;Norte;7 ou mais;dias excluídos, sequência interrompida na lacuna;324,8385;339,8089;;;;;;
+20;Norte;10 ou mais;dias excluídos, sequência interrompida na lacuna;320,4846;336,4499;;;;;;
+20;Norte;14 ou mais;dias excluídos, sequência interrompida na lacuna;315,458;332,5705;;;;;;
+20;Nordeste;noites por ano;dias excluídos, sequência interrompida na lacuna;275,2965;292,5157;;;;;;
+20;Nordeste;maior sequência;dias excluídos, sequência interrompida na lacuna;185,7598;203,2784;;;;;;
+20;Nordeste;5 ou mais;dias excluídos, sequência interrompida na lacuna;253,8068;275,2043;;;;;;
+20;Nordeste;7 ou mais;dias excluídos, sequência interrompida na lacuna;245,9022;268,4964;;;;;;
+20;Nordeste;10 ou mais;dias excluídos, sequência interrompida na lacuna;236,5675;260,2039;;;;;;
+20;Nordeste;14 ou mais;dias excluídos, sequência interrompida na lacuna;227,2498;251,7737;;;;;;
+20;Centro-Oeste;noites por ano;dias excluídos, sequência interrompida na lacuna;99,5299;139,6679;;;;;;
+20;Centro-Oeste;maior sequência;dias excluídos, sequência interrompida na lacuna;36,4223;54,5154;;;;;;
+20;Centro-Oeste;5 ou mais;dias excluídos, sequência interrompida na lacuna;77,0911;114,1129;;;;;;
+20;Centro-Oeste;7 ou mais;dias excluídos, sequência interrompida na lacuna;70,0098;105,6543;;;;;;
+20;Centro-Oeste;10 ou mais;dias excluídos, sequência interrompida na lacuna;62,363;95,7741;;;;;;
+20;Centro-Oeste;14 ou mais;dias excluídos, sequência interrompida na lacuna;54,8139;85,8251;;;;;;
+20;Sudeste;noites por ano;dias excluídos, sequência interrompida na lacuna;67,2963;89,289;;;;;;
+20;Sudeste;maior sequência;dias excluídos, sequência interrompida na lacuna;25,7869;30,9882;;;;;;
+20;Sudeste;5 ou mais;dias excluídos, sequência interrompida na lacuna;48,7402;65,2557;;;;;;
+20;Sudeste;7 ou mais;dias excluídos, sequência interrompida na lacuna;43,4725;57,528;;;;;;
+20;Sudeste;10 ou mais;dias excluídos, sequência interrompida na lacuna;37,9722;49,2862;;;;;;
+20;Sudeste;14 ou mais;dias excluídos, sequência interrompida na lacuna;33,1569;42,1928;;;;;;
+20;Sul;noites por ano;dias excluídos, sequência interrompida na lacuna;49,7898;61,095;;;;;;
+20;Sul;maior sequência;dias excluídos, sequência interrompida na lacuna;12,3271;14,7971;;;;;;
+20;Sul;5 ou mais;dias excluídos, sequência interrompida na lacuna;32,1924;39,9708;;;;;;
+20;Sul;7 ou mais;dias excluídos, sequência interrompida na lacuna;26,137;33,2625;;;;;;
+20;Sul;10 ou mais;dias excluídos, sequência interrompida na lacuna;19,2493;25,0504;;;;;;
+20;Sul;14 ou mais;dias excluídos, sequência interrompida na lacuna;13,2661;17,8251;;;;;;
+25;Brasil;noites por ano;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);2,3493;8,6875;;;;;;
+25;Brasil;maior sequência;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);0,6043;1,9364;;;;;;
+25;Brasil;5 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);0,6797;3,9621;0,422;1,4935;1,0715;1,0724;-0,0019;0,001
+25;Brasil;7 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);0,4147;3,0143;0,2705;1,246;0,9756;0,982;0,0005;-0,0069
+25;Brasil;10 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);0,2333;2,1554;0,1559;0,9562;0,8003;0,8423;-0,0112;-0,0309
+25;Brasil;14 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);0,0997;1,4775;0,0552;0,6862;0,631;0,6707;-0,0013;-0,0385
+25;Norte;noites por ano;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);5,8993;22,2217;;;;;;
+25;Norte;maior sequência;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);1,3393;4,5953;;;;;;
+25;Norte;5 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);2,0055;10,6211;1,2191;3,9549;2,7358;2,9724;-0,1694;-0,0672
+25;Norte;7 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);1,41;8,2854;0,9508;3,4557;2,5049;2,6952;-0,0701;-0,1201
+25;Norte;10 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);0,9202;6,1545;0,657;2,8212;2,1642;2,2305;0,0373;-0,1037
+25;Norte;14 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);0,4293;4,3436;0,267;2,0843;1,8173;1,5431;0,245;0,0293
+25;Nordeste;noites por ano;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);5,3359;21,1661;;;;;;
+25;Nordeste;maior sequência;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);1,2672;4,4663;;;;;;
+25;Nordeste;5 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);1,5644;10,2388;0,8913;3,4991;2,6079;2,5285;0,048;0,0313
+25;Nordeste;7 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);0,982;7,97;0,5995;3,1124;2,5128;2,451;0,0397;0,0221
+25;Nordeste;10 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);0,5386;5,7283;0,3351;2,4381;2,103;2,2189;-0,0431;-0,0729
+25;Nordeste;14 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);0,2254;3,8945;0,1116;1,7439;1,6322;1,8878;-0,0829;-0,1727
+25;Centro-Oeste;noites por ano;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);1,0368;4,1653;;;;;;
+25;Centro-Oeste;maior sequência;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);0,271;0,9277;;;;;;
+25;Centro-Oeste;5 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);0,1986;1,8232;0,1652;0,9944;0,8293;0,73;0,0227;0,0765
+25;Centro-Oeste;7 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);0,0918;1,2708;0,0833;0,7265;0,6432;0,5586;0,0424;0,0421
+25;Centro-Oeste;10 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);0,0466;0,8268;0,0453;0,4737;0,4284;0,3908;0,0306;0,0069
+25;Centro-Oeste;14 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);0,0013;0,5934;0,0011;0,3508;0,3497;0,2376;0,0629;0,0492
+25;Sudeste;noites por ano;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);0,7492;1,6801;;;;;;
+25;Sudeste;maior sequência;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);0,2795;0,555;;;;;;
+25;Sudeste;5 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);0,1708;0,3537;0,1548;0,3097;0,1549;0,1845;-0,0098;-0,0199
+25;Sudeste;7 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);0,0539;0,1378;0,0507;0,1271;0,0764;0,1112;-0,0202;-0,0146
+25;Sudeste;10 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);0,0144;0,0501;0,0142;0,0489;0,0347;0,055;-0,013;-0,0073
+25;Sudeste;14 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);0,0054;0,0253;0,0054;0,0253;0,0199;0,028;-0,0118;0,0037
+25;Sul;noites por ano;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);0,0876;0,3785;;;;;;
+25;Sul;maior sequência;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);0,0695;0,2396;;;;;;
+25;Sul;5 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);0,0002;0,032;0,0002;0,0313;0,0311;0,0151;0,0128;0,0032
+25;Sul;7 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);0,0;0,0114;-0,0;0,0113;0,0113;0,0051;0,0055;0,0007
+25;Sul;10 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);0,0;0,0031;-0,0;0,0031;0,0031;0,0012;0,0015;0,0004
+25;Sul;14 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);0,0;0,0;0,0;-0,0;-0,0;-0,0;-0,0;0,0
+20;Brasil;noites por ano;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);146,37;166,5397;;;;;;
+20;Brasil;maior sequência;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);90,0111;105,5355;;;;;;
+20;Brasil;5 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);127,6814;146,4818;;;;;;
+20;Brasil;7 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);121,5705;139,7793;;;;;;
+20;Brasil;10 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);114,7593;131,8636;;;;;;
+20;Brasil;14 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);108,3226;124,5463;;;;;;
+20;Norte;noites por ano;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);337,4774;348,8811;;;;;;
+20;Norte;maior sequência;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);286,7687;311,5233;;;;;;
+20;Norte;5 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);328,6049;343,5728;;;;;;
+20;Norte;7 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);324,8385;341,1681;;;;;;
+20;Norte;10 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);320,4846;337,8788;;;;;;
+20;Norte;14 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);315,458;334,1811;;;;;;
+20;Nordeste;noites por ano;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);275,2965;293,4985;;;;;;
+20;Nordeste;maior sequência;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);185,7598;217,1014;;;;;;
+20;Nordeste;5 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);253,8068;276,4754;;;;;;
+20;Nordeste;7 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);245,9022;269,8947;;;;;;
+20;Nordeste;10 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);236,5675;261,8163;;;;;;
+20;Nordeste;14 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);227,2498;253,6581;;;;;;
+20;Centro-Oeste;noites por ano;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);99,5299;140,1928;;;;;;
+20;Centro-Oeste;maior sequência;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);36,4223;58,0253;;;;;;
+20;Centro-Oeste;5 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);77,0911;114,9642;;;;;;
+20;Centro-Oeste;7 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);70,0098;106,7511;;;;;;
+20;Centro-Oeste;10 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);62,363;97,0701;;;;;;
+20;Centro-Oeste;14 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);54,8139;87,3717;;;;;;
+20;Sudeste;noites por ano;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);67,2963;89,6273;;;;;;
+20;Sudeste;maior sequência;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);25,7869;32,4597;;;;;;
+20;Sudeste;5 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);48,7402;65,8524;;;;;;
+20;Sudeste;7 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);43,4725;58,4378;;;;;;
+20;Sudeste;10 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);37,9722;50,0268;;;;;;
+20;Sudeste;14 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);33,1569;43,0567;;;;;;
+20;Sul;noites por ano;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);49,7898;61,3555;;;;;;
+20;Sul;maior sequência;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);12,3271;15,3987;;;;;;
+20;Sul;5 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);32,1924;40,5565;;;;;;
+20;Sul;7 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);26,137;33,9806;;;;;;
+20;Sul;10 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);19,2493;26,0454;;;;;;
+20;Sul;14 ou mais;reconstrução por estações do INMET (19 dias) e média dos vizinhos (5 dias);13,2661;18,4775;;;;;;

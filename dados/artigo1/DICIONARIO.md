@@ -1,6 +1,6 @@
 # Tabelas do artigo sobre a persistência das noites quentes
 
-Resultados do teste de permutação, da decomposição em três fatores, da auditoria da referência e do aquecimento uniforme, com Manaus corrigida. Os programas estão em [`codigo/artigo1`](../../codigo/artigo1). O formato é o mesmo das outras tabelas: ponto e vírgula, vírgula decimal e UTF-8 com BOM.
+Resultados do teste de permutação, da decomposição em três fatores, da auditoria da referência, do aquecimento uniforme, do tratamento dos 24 dias de 2024 e 2025 e da verificação do bootstrap, com Manaus corrigida. Os programas estão em [`codigo/artigo1`](../../codigo/artigo1). O formato é o mesmo das outras tabelas: ponto e vírgula, vírgula decimal e UTF-8 com BOM.
 
 Todas as médias nacionais e regionais são por morador, com a população do Censo 2022. As noites são contadas por ano.
 
@@ -29,8 +29,11 @@ Todas as médias nacionais e regionais são por morador, com a população do Ce
 | `auditoria_nivel_por_periodo.csv` | 14 | conjunto de estações e período | Diferença entre a referência e as estações longas |
 | `aquecimento_uniforme_regioes.csv` | 162 | aquecimento, limiar e região | De 0 a 2 °C somados a todos os dias de 2006–2025, em passos de 0,25 °C |
 | `aquecimento_uniforme_municipios.csv` | 5.570 | município | Com 0 e com 1 °C |
+| `sensibilidade_24_dias.csv` | 216 | limiar, região, medida e tratamento | Médias, excesso e decomposição com a média dos dias vizinhos, com a exclusão e com a reconstrução dos 24 dias |
+| `validacao_da_reconstrucao.csv` | 6 | região | Erro da média dos vizinhos e da reconstrução nos fins de mês de 2009 a 2023, que têm dado |
+| `verificacao_bootstrap_norte_sem_manaus.csv` | 38 | ordem dos dias, medida e conjunto | Intervalos no Norte sem Manaus a 25 °C, nas versões 2.2 e 2.3 e com outros embaralhamentos |
 
-`replicas/` guarda as réplicas do bootstrap, de onde saem os intervalos da decomposição. O conteúdo de cada arquivo está descrito em `a2_replicas.py` e `a4_estacoes_longas.py`.
+`replicas/` guarda as réplicas do bootstrap, de onde saem os intervalos da decomposição. O conteúdo de cada arquivo está descrito em `a2_replicas.py` e `a4_estacoes_longas.py`. `verificacao_dados_22_ordem_era5land.npz` serve só à verificação do Norte sem Manaus: são as 400 réplicas de `a2_replicas.py` refeitas com os dados da versão 2.2.
 
 ## Campos
 
@@ -47,6 +50,12 @@ Todas as médias nacionais e regionais são por morador, com a população do Ce
 | `frequencia`, `distribuicao_entre_anos`, `ordem_dos_dias` | Parte de cada fator na mudança do excesso, em noites (valor de Shapley). As três somam a mudança |
 | `parte_da_frequencia_pct` | Parte da frequência dividida pela mudança. Passa de 100% quando os outros fatores são negativos |
 | `ordem_em_um_passo` | Parte da ordem dos dias quando ela troca junto com a distribuição entre os anos, como em uma decomposição de dois fatores |
+| `tratamento` | O que os 24 dias recebem. Na exclusão, o dia sem dado corta a sequência. A reconstrução cobre 19 dias, porque os registros das estações vão até 31/08/2025, e os outros cinco ficam com a média dos vizinhos |
+| `erro_media_dos_vizinhos_C`, `erro_reconstrucao_C` | Raiz do erro quadrático médio da mínima do último dia do mês, pesada pelos moradores. Na reconstrução, o peso da anomalia é calculado sem o ano testado |
+| `reducao_do_erro_pct` | Quanto a reconstrução reduz o erro da média dos vizinhos |
+| `peso_da_anomalia` | Fator que multiplica a anomalia das estações em cada região |
+| `conjunto` | De onde sai o intervalo da verificação: a versão 2.2, os dados da 2.2 com os embaralhamentos da 2.3, a versão 2.3 ou a 2.3 com um de outros quatro embaralhamentos |
+| `replicas`, `largura_do_intervalo` | Número de réplicas e distância entre os dois limites da mudança |
 | `*_ic95_inf`, `*_ic95_sup` | Intervalo de 95%. Vazio onde não foi calculado |
 | `ordem_dos_dias_simultaneo_inf`, `ordem_dos_dias_simultaneo_sup` | Intervalo de 95% simultâneo para as quatro durações |
 | `degrau_C`, `data_do_degrau`, `meses_comparados` | Maior mudança de média na diferença mensal entre estação e referência, a data dela e o número de meses usados |
@@ -59,6 +68,19 @@ Todas as médias nacionais e regionais são por morador, com a população do Ce
 
 ## Leitura dos intervalos
 
-Os intervalos vêm de sorteios de blocos de quatro anos. Nas estações e nos aeroportos, os locais também são sorteados, em caixas de 5°. A 25 °C, cada réplica refaz a decomposição inteira. As três partes têm intervalo próprio, e as medidas são correlacionadas entre si.
+Os intervalos vêm de sorteios de blocos de quatro anos. Nas estações e nos aeroportos, os locais também são sorteados, em caixas de 5°. A 25 °C, cada réplica refaz a decomposição inteira. As três partes têm intervalo próprio, e as medidas são correlacionadas entre si. Os intervalos de `decomposicao_tres_fatores.csv` saem das réplicas em `replicas/` com `a3_permutacao_decomposicao.py`. `sensibilidade_24_dias.csv` traz só estimativas pontuais.
+
+### A maior sequência no Norte sem Manaus, da versão 2.2 para a 2.3
+
+A mudança do excesso da maior sequência a 25 °C tem intervalo bem mais estreito na 2.3. A causa está na base ao acaso dessa medida, a única que vem de séries embaralhadas. Na 2.2, a correção de Manaus usou embaralhamentos diferentes dos do resto do país, e a diferença entre eles entrou nos intervalos das médias que incluem o Norte. Na 2.3, os embaralhamentos são os mesmos para todos os municípios.
+
+| Norte sem Manaus | Versão 2.2 | Dados da 2.2 com os embaralhamentos da 2.3 | Versão 2.3 |
+|---|---|---|---|
+| Ordem dos dias do BR-DWGD | 0,51 (−0,10 a 1,07) | 0,32 a 0,70 | 0,51 (0,32 a 0,70) |
+| Ordem dos dias do ERA5-Land | 0,77 (0,21 a 1,33) | 0,48 a 1,07 | 0,79 (0,49 a 1,11) |
+
+Nas réplicas com a ordem do BR-DWGD, a maior sequência observada é a mesma nas duas versões (correlação de 1,000). As sequências de 5, 7, 10 e 14 noites ou mais têm base exata, sem embaralhamento, e com essa ordem os limites da mudança delas variam no máximo 0,001. Na linha do ERA5-Land, as 400 réplicas foram refeitas com os dados da 2.2. Na do BR-DWGD, foi trocada só a base ao acaso.
+
+O intervalo novo depende pouco do embaralhamento. Com outros quatro, refeitos do começo por `a8_verificacao_norte_sem_manaus.py`, o limite inferior fica entre 0,31 e 0,32 e o superior entre 0,69 e 0,70 na ordem do BR-DWGD, e entre 0,50 e 0,51 e entre 1,08 e 1,10 na do ERA5-Land. Todos os números estão em `verificacao_bootstrap_norte_sem_manaus.csv`.
 
 No Centro-Oeste, no Sudeste e no Sul, as estações têm poucas noites em sequências longas a 25 °C, e as razões de `auditoria_razoes_de_duracao.csv` variam muito. A coluna da duração média mostra onde isso acontece.

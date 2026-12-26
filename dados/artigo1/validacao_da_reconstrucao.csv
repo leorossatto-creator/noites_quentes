@@ -1,0 +1,7 @@
+﻿regiao;fins_de_mes;erro_media_dos_vizinhos_C;erro_reconstrucao_C;reducao_do_erro_pct;peso_da_anomalia
+Brasil;180;1,029;0,81;21,275;
+Norte;180;0,663;0,616;7,007;0,325
+Nordeste;180;0,751;0,669;10,95;0,41
+Centro-Oeste;180;0,991;0,851;14,18;0,46
+Sudeste;180;1,033;0,826;20,059;0,61
+Sul;180;1,53;1,044;31,781;0,759
