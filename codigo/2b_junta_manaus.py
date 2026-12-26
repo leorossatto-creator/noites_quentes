@@ -21,7 +21,7 @@ alvo = np.array([a for a, c, t in zip(onde, cel, tem) if t]); fonte = np.array([
 
 
 def troca(v, m, eixo):                             # confere a linha 0 (sem correção) e põe a média das linhas corrigidas
-    v, m = np.moveaxis(v, eixo, -1), np.moveaxis(m, eixo, -1); assert np.nanmax(np.abs(v[..., im] - m[..., 0])) < .05      # um dia no limite do limiar pode cair do outro lado por arredondamento
+    v, m = np.moveaxis(v, eixo, -1), np.moveaxis(m, eixo, -1); assert np.nanmax(np.abs(v[..., im] - m[..., 0])) < .15      # por arredondamento, um dia no limite do limiar pode cair do outro lado em uma célula, e a do SBMN tem 9% dos moradores
     v[..., im] = (m[..., 1:].astype('f8') * W).sum(-1); return np.moveaxis(v, -1, eixo)
 
 
@@ -33,7 +33,7 @@ for nome in ['obs', *MODELOS]:
         elif k == 'CL': a[k][..., alvo] = b[k][..., fonte]
         else: a[k] = troca(a[k], b[k], {'S': 2, 'A1': 3, 'A2': 3}.get(k, 0 if nome == 'obs' else -1))
     np.savez(SAI / f'v21_{nome}.npz', **a)
-for f in ('cel_br.npz', 'RB.npy', 'SS.pkl', 'est_br.npz'):
+for f in ('cel_br.npz', 'RB.npy', 'br_mean.npy', 'SS.pkl', 'est_br.npz'):
     if not (SAI / f).exists(): (SAI / f).symlink_to((ENT / f).resolve())
 est = pd.read_pickle(ENT / 'SS.pkl').reset_index(drop=True); R = np.load(MAN / 'RB.npy'); DEL = np.load(ENT / 'cel_br.npz')['DEL']; mes = (np.datetime64('1970-01-01') + np.arange(R.shape[1])).astype('datetime64[M]').astype(int) % 12
 k = np.flatnonzero(est.m.values == im); loc = [int(c) for c in p['locais']]

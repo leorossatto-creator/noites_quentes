@@ -3,9 +3,9 @@
 Uso: python 4_tabelas.py PASTA PASTA_DADOS_ATUAL PASTA_SAIDA
 
 Lê    saídas de 2_noites_quentes.py e confianca.npz
-Grava as tabelas de noites, sequências e confiança. As colunas que vêm de outra fonte (leitura direta do BR-DWGD e
-      aquecimento global do IPCC) e a conferência com estações de São Paulo são mantidas de PASTA_DADOS_ATUAL. Na conferência
-      do país, os campos do painel são refeitos no lugar de cada estação."""
+Grava as tabelas de noites, sequências e confiança. As colunas do aquecimento global (IPCC) são mantidas de
+      PASTA_DADOS_ATUAL. A leitura direta do BR-DWGD usa a referência ajustada depois de 20/03/2024, quando essa base termina. Nas duas conferências com estações, os campos do painel são
+      refeitos no lugar de cada estação."""
 import numpy as np, pandas as pd, sys, pathlib, shutil
 from comum import *
 
@@ -65,6 +65,19 @@ for g in G:
         L.append(';'.join([str(D.cod[g]), D.nome[g], D.uf[g], nome, *num([valor[j][g], MG[j, 1, g]], 1), NIVEIS[K[j, 1, g]], *f, *num([CF['SN'][j, g]], 1), 'sim' if CF['com_estacao'][g] else 'não']))
 grava('brasil_confianca.csv', L)
 
+# painel de São Paulo: leitura direta do BR-DWGD, sem ajuste, nas mesmas células
+RB = np.load(D.pasta / 'RB.npy', mmap_mode='r'); BR = np.load(D.pasta / 'br_mean.npy', mmap_mode='r'); CEL = np.load(D.pasta / 'cel_br.npz'); DEL, MORA = CEL['DEL'], CEL['wp']
+dia = np.datetime64('1970-01-01') + np.arange(RB.shape[1]); ano = dia.astype('datetime64[Y]').astype(int); mes = dia.astype('datetime64[M]').astype(int) % 12
+
+
+def direto(t):
+    X = np.asarray(RB[D.ref[SP]]).copy(); B = np.asarray(BR[D.ref[SP]]); X[:, :B.shape[1]] = np.where(np.isfinite(B), B, X[:, :B.shape[1]])
+    k = np.flatnonzero((MORA > 0) & np.isin(CEL['ci'], SP)); m = np.searchsorted(SP, CEL['ci'][k]); o = np.zeros((len(SP), 56))
+    for y in range(56):
+        q = np.flatnonzero(ano == y); n = np.concatenate([(X[m[a:a + 4000]][:, q] + DEL[k[a:a + 4000]][:, mes[q]].astype('f4') >= np.float32(t)).sum(1) for a in range(0, len(k), 4000)]); o[:, y] = np.bincount(m, n * MORA[k], len(SP))
+    return o
+
+
 # painel de São Paulo: 645 municípios, com os anos-alvo tirados das 35 janelas anuais
 for i, t in enumerate(LIMIARES):
     casas = i + 1; suf = '' if t == 20 else '_25C'; ob = D.obs[f'ob{t}']; o0, o1 = antes(ob)[SP], hoje(ob)[SP]; W = D.sp[:, i, 0][:, :, [a - 2016 for a in ALVOS]]; q = mediana_faixa(W)
@@ -82,14 +95,20 @@ for i, t in enumerate(LIMIARES):
         d = pd.DataFrame(base(SP, False))
         for z, m in enumerate(MODELOS): d[m] = junta(lambda s, a: W[z, s, a]).round(1)
         d.to_csv(SAI / 'projecoes_por_modelo.csv', **FMT)
-    lo, hi = D.faixa_interna(D.obs[f'cel{t}'].T.astype('f8')); y = ob[SP]; r = lambda x: np.asarray(x, 'f8').ravel().round(casas); nome = f'observado_1970_2025_ponderado{suf}.csv'; velho = le(nome)
+    lo, hi = D.faixa_interna(D.obs[f'cel{t}'].T.astype('f8')); y = ob[SP]; r = lambda x: np.asarray(x, 'f8').ravel().round(casas); nome = f'observado_1970_2025_ponderado{suf}.csv'
     d = pd.DataFrame(dict(cod_ibge=np.repeat(D.cod[SP], 56), municipio=np.repeat(D.nome[SP], 56), ano=np.tile(np.arange(1970, 2026), len(SP)), noites=r(y), parte_habitada_mais_fresca=r(np.fmin(lo, ob.T).T[SP]), parte_habitada_mais_quente=r(np.fmax(hi, ob.T).T[SP])))
     if t == 25: d['moradores_com_ao_menos_uma_pct'] = (D.obs['q25'][SP] * 100).ravel().round(0)
-    d['br_dwgd_direto'] = velho['br_dwgd_direto'].values; d.to_csv(SAI / nome, **FMT)
+    d['br_dwgd_direto'] = direto(t).ravel().round(1); d.to_csv(SAI / nome, **FMT)
 
 # conferência com as estações do INMET, 2009-25; as que ficam fora do cálculo da margem estão marcadas
 d = le('brasil_conferencia_estacoes_2009_2025.csv')
 for j, (nome, casas) in enumerate((('noites_20C', 1), ('noites_25C', 2), ('maior_sequencia_20C', 1), ('maior_sequencia_25C', 1))): d[f'{nome}_painel'] = CF['PAN'][j].round(casas)
 d['usada_na_margem'] = np.where(CF['USA'], 'sim', 'não'); d.to_csv(SAI / 'brasil_conferencia_estacoes_2009_2025.csv', **FMT)
-shutil.copy(ATUAL / 'conferencia_com_estacoes.csv', SAI / 'conferencia_com_estacoes.csv')
+# conferência de São Paulo, ano a ano em 20 °C: noites de cada ano na célula da estação e média do município
+d = le('conferencia_com_estacoes.csv'); est = pd.read_pickle(D.pasta / 'SS.pkl').reset_index(drop=True); est = est[est.uf == 'SP'].drop_duplicates('est').set_index(est.est.astype(str)[est.uf == 'SP'].drop_duplicates())
+LUGAR = {('A713', 'Iperó'): (int(np.flatnonzero(D.cod == 3521002)[0]), 84427), ('A744', 'Bragança Paulista'): (int(est.m['A744']), 82989)}      # a A713 mudou de lugar, e a A744 fica no limite entre duas células
+for (e, nome), k in d.groupby([d.estacao.astype(str), 'municipio']).groups.items():
+    m, c = LUGAR.get((e, nome), (int(est.m[e]), int(est.cel[e]))); n = np.bincount(ano, np.asarray(RB[D.ref[m]]) + DEL[c][mes].astype('f4') >= 20 - 1e-6); j = d.ano[k].values - 1970
+    d.loc[k, 'painel_no_local'] = n[j].round(1); d.loc[k, 'painel_media_ponderada'] = D.obs['ob20'][m][j].astype('f8').round(1)
+d.to_csv(SAI / 'conferencia_com_estacoes.csv', **FMT)
 print('tabelas gravadas em', SAI)

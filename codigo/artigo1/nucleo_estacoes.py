@@ -2,9 +2,11 @@
 
 Um dia sem dado interrompe a sequência. As matrizes são estação x dia, com NaN nas falhas, e os meses de cada ano são numerados em
 sequência (sl). Medidas: noites, maior sequência e noites em sequências de 5, 7, 10 e 14 ou mais."""
-import numpy as np, pandas as pd, pathlib, warnings
+import numpy as np, pandas as pd, pathlib, sys, warnings
 from numba import njit, prange
 from itertools import permutations, product
+sys.path.insert(1, str(pathlib.Path(__file__).resolve().parents[1]))
+from comum import sem_dado, preenche
 
 warnings.filterwarnings('ignore', category=RuntimeWarning)
 LS = np.array([5, 7, 10, 14]); MEDIDAS = ['noites por ano', 'maior sequência', '5 ou mais', '7 ou mais', '10 ou mais', '14 ou mais']; CENARIOS = [(o, a, f) for o in (1, 2) for a in (1, 2) for f in (1, 2)]
@@ -221,8 +223,9 @@ class Dados:
         # Abrolhos e Noronha ficam no mar, e a convencional de Manaus (82331) tem registro não homogêneo
         s.terra = ~s.est.nome.str.contains('ABROLHOS|Abrolhos|NORONHA|Noronha').values; s.usa = s.terra & (s.est.est.values != '82331'); s.completo = np.stack([np.isfinite(s.obs[:, s.ano == y]).sum(1) >= 350 for y in range(56)], 1)
 
-    def grade(s, arquivo, municipio):               # série da grade no município de cada ponto
-        A = np.load(s.pasta / arquivo, mmap_mode='r'); X = np.full((len(municipio), len(s.ano)), np.nan); X[:, :A.shape[1]] = np.asarray(A[s.z['src'][municipio]]); return X
+    def grade(s, arquivo, municipio):               # série da grade no município de cada ponto; os dias sem dado do ERA5-Land recebem a média dos vizinhos
+        A = np.load(s.pasta / arquivo, mmap_mode='r'); X = np.full((len(municipio), len(s.ano)), np.nan); X[:, :A.shape[1]] = np.asarray(A[s.z['src'][municipio]])
+        return preenche(X, sem_dado(np.datetime64('1970-01-01') + np.arange(X.shape[1]))) if arquivo == 'era_mean.npy' else X
 
     def referencia(s, i):                           # referência na célula da estação, sem a correção de Manaus
         A = np.load(s.pasta / 'RB.npy', mmap_mode='r'); return np.asarray(A[s.z['src'][s.est.m.values[i]]]).astype(float) + s.z['DEL'][s.est.cel.values[i].astype(int)][:, s.mes]

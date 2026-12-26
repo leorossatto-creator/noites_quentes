@@ -1,4 +1,4 @@
-"""Constantes e leituras usadas pelos programas 3 e 4."""
+"""Constantes, leituras e o tratamento dos dias sem dado do ERA5-Land, usados pelos outros programas."""
 import numpy as np, pathlib
 
 MODELOS = ['GFDL-ESM4', 'MPI-ESM1-2-HR', 'MRI-ESM2-0', 'MIROC6', 'ACCESS-ESM1-5', 'CNRM-ESM2-1',
@@ -11,6 +11,20 @@ P1, P2 = slice(0, 20), slice(36, 56)                           # 1970-89 e 2006-
 COMBINACOES = [(s, a) for s in range(4) for a in range(5)]     # cenário x ano-alvo, na ordem das tabelas
 NIVEIS = ['muito baixa', 'baixa', 'média', 'alta', 'muito alta']
 SEM_DADO = 2605459                                             # Fernando de Noronha: a grade não cobre a ilha
+
+
+def sem_dado(dia):
+    """Último dia de cada mês de 2024 e de 2025, 24 dias ao todo. Nos arquivos municipais do ERA5-Land desses anos (Zenodo 15748125
+    e 18257037) eles têm uma hora só, a máxima é igual à mínima, e a mínima fica em média 3,4 °C acima da dos dias vizinhos."""
+    m = dia.astype('datetime64[M]'); ultimo = (m + 1).astype('datetime64[D]') - np.timedelta64(1, 'D')
+    return (dia.astype('datetime64[D]') == ultimo) & (m >= np.datetime64('2024-01')) & (m <= np.datetime64('2025-12'))
+
+
+def preenche(X, falta):
+    """Põe em cada dia sem dado a média dos dois dias vizinhos. 31/12/2025, o último da série, recebe o valor da véspera."""
+    k = np.flatnonzero(falta); depois = np.minimum(k + 1, X.shape[1] - 1)
+    X[:, k] = np.where(k + 1 < X.shape[1], (X[:, k - 1] + X[:, depois]) / 2, X[:, k - 1]); return X
+
 
 mediana_faixa = lambda a: np.quantile(a, [.5, .1, .9], 0)      # mediana, 10% e 90% entre os modelos
 

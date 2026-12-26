@@ -1,6 +1,6 @@
 # Dicionário de dados
 
-Tabelas da versão 2.2. Todas usam ponto e vírgula como separador, vírgula como decimal e UTF-8 com BOM, e abrem direto no Excel em português. Em Python: `pd.read_csv(arquivo, sep=';', decimal=',', encoding='utf-8-sig')`. Em R: `read_csv2(arquivo)`.
+Tabelas da versão 2.3. Todas usam ponto e vírgula como separador, vírgula como decimal e UTF-8 com BOM, e abrem direto no Excel em português. Em Python: `pd.read_csv(arquivo, sep=';', decimal=',', encoding='utf-8-sig')`. Em R: `read_csv2(arquivo)`.
 
 **Noite quente** é o dia com temperatura mínima igual ou superior ao limiar, de 20 °C ou de 25 °C, indicado no nome do arquivo. Quando o nome não traz o limiar, vale 20 °C. Os valores de um município são médias dos moradores, com a população do Censo 2022.
 
@@ -21,6 +21,7 @@ Tabelas da versão 2.2. Todas usam ponto e vírgula como separador, vírgula com
 | `projecoes_por_modelo.csv` | 12.900 | município de São Paulo, cenário e ano-alvo | Noites de 20 °C por ano em cada um dos 12 modelos, uma coluna por modelo |
 | `observado_1970_2025_ponderado.csv`, `observado_1970_2025_ponderado_25C.csv` | 36.120 | município de São Paulo e ano | Noites observadas |
 | `conferencia_com_estacoes.csv` | 477 | estação paulista e ano | Noites de 20 °C na estação e no painel |
+| `teste_dias_vizinhos.csv` | 16 | medida e período | Contagens com o dado e com a média dos dias vizinhos no último dia de cada mês |
 
 As tabelas das análises de persistência ficam em `artigo1/`, com [dicionário próprio](artigo1/DICIONARIO.md).
 
@@ -104,6 +105,17 @@ O país é dividido em 39 blocos de 5° por 5°. Cada estação recebe a margem 
 | `margem_media_prevista` | Média da margem que essas estações receberam, em noites |
 | `razao` | Erro medido dividido pela margem prevista. Acima de 1, a margem é menor que o erro |
 | `razao_ic95_inferior`, `razao_ic95_superior` | Intervalo de 95%, com 6.000 sorteios de blocos inteiros |
+
+## Teste da média dos dias vizinhos
+
+O último dia de cada mês de 2024 e de 2025 não tem dado utilizável no ERA5-Land por município. Na referência, ele recebe a média dos dois dias vizinhos. A tabela mostra a mesma troca no último dia de todos os meses de 1970 a 2023, em que o dado existe. São 12 dias trocados por ano, e os valores são médias do país por morador.
+
+| Campo | Significado |
+|---|---|
+| `medida`, `periodo` | Contagem e limiar, ou temperatura, em 1970–1989 e em 2006–2023 |
+| `com_o_dado`, `com_a_media_dos_vizinhos` | Média do período com o dado original e com a troca |
+| `diferenca` | Valor com a troca menos valor com o dado. Na linha do erro típico, é a raiz do erro quadrático médio nos próprios dias, em °C |
+| `menor_diferenca`, `maior_diferenca` | Menor e maior diferença entre os anos ou, na temperatura, entre os dias |
 
 ## Registros diários de Manaus
 

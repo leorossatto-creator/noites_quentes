@@ -1,228 +1,228 @@
 ﻿limiar_C;ordem_dos_dias;regiao;medida;periodo_da_ordem;periodo_da_distribuicao_entre_anos;periodo_da_frequencia;observado;esperado_ao_acaso
-25;ERA5-Land;Brasil;maior sequência;1;1;1;0,6001;0,3954
-25;ERA5-Land;Brasil;maior sequência;1;1;2;2,1818;1,4939
-25;ERA5-Land;Brasil;maior sequência;1;2;1;0,5553;0,3769
-25;ERA5-Land;Brasil;maior sequência;1;2;2;1,889;1,3723
-25;ERA5-Land;Brasil;maior sequência;2;1;1;0,5583;0,3954
-25;ERA5-Land;Brasil;maior sequência;2;1;2;1,9316;1,4939
-25;ERA5-Land;Brasil;maior sequência;2;2;1;0,5666;0,3769
-25;ERA5-Land;Brasil;maior sequência;2;2;2;1,958;1,3723
-25;ERA5-Land;Brasil;5 ou mais;1;1;1;0,6776;0,2575
-25;ERA5-Land;Brasil;5 ou mais;1;1;2;4,0868;2,5242
-25;ERA5-Land;Brasil;5 ou mais;1;2;1;0,5488;0,2442
-25;ERA5-Land;Brasil;5 ou mais;1;2;2;3,7515;2,4807
-25;ERA5-Land;Brasil;5 ou mais;2;1;1;0,5637;0,2575
-25;ERA5-Land;Brasil;5 ou mais;2;1;2;3,7856;2,5242
-25;ERA5-Land;Brasil;5 ou mais;2;2;1;0,5828;0,2442
-25;ERA5-Land;Brasil;5 ou mais;2;2;2;3,9619;2,4807
-25;ERA5-Land;Brasil;7 ou mais;1;1;1;0,414;0,1443
-25;ERA5-Land;Brasil;7 ou mais;1;1;2;3,1744;1,8059
-25;ERA5-Land;Brasil;7 ou mais;1;2;1;0,3456;0,1321
-25;ERA5-Land;Brasil;7 ou mais;1;2;2;2,8482;1,7755
-25;ERA5-Land;Brasil;7 ou mais;2;1;1;0,3449;0,1443
-25;ERA5-Land;Brasil;7 ou mais;2;1;2;2,8626;1,8059
-25;ERA5-Land;Brasil;7 ou mais;2;2;1;0,3592;0,1321
-25;ERA5-Land;Brasil;7 ou mais;2;2;2;3,0096;1,7755
-25;ERA5-Land;Brasil;10 ou mais;1;1;1;0,2338;0,0776
-25;ERA5-Land;Brasil;10 ou mais;1;1;2;2,3982;1,2295
-25;ERA5-Land;Brasil;10 ou mais;1;2;1;0,199;0,0659
-25;ERA5-Land;Brasil;10 ou mais;1;2;2;2,059;1,2041
-25;ERA5-Land;Brasil;10 ou mais;2;1;1;0,1891;0,0776
-25;ERA5-Land;Brasil;10 ou mais;2;1;2;2,0552;1,2295
-25;ERA5-Land;Brasil;10 ou mais;2;2;1;0,2073;0,0659
-25;ERA5-Land;Brasil;10 ou mais;2;2;2;2,1516;1,2041
-25;ERA5-Land;Brasil;14 ou mais;1;1;1;0,0997;0,0446
-25;ERA5-Land;Brasil;14 ou mais;1;1;2;1,7445;0,8296
-25;ERA5-Land;Brasil;14 ou mais;1;2;1;0,1049;0,0323
-25;ERA5-Land;Brasil;14 ou mais;1;2;2;1,4292;0,7963
-25;ERA5-Land;Brasil;14 ou mais;2;1;1;0,1025;0,0446
-25;ERA5-Land;Brasil;14 ou mais;2;1;2;1,4031;0,8296
-25;ERA5-Land;Brasil;14 ou mais;2;2;1;0,0888;0,0323
-25;ERA5-Land;Brasil;14 ou mais;2;2;2;1,4773;0,7963
-25;ERA5-Land;Norte;maior sequência;1;1;1;1,3348;0,8338
-25;ERA5-Land;Norte;maior sequência;1;1;2;4,5171;2,9843
-25;ERA5-Land;Norte;maior sequência;1;2;1;1,1703;0,815
-25;ERA5-Land;Norte;maior sequência;1;2;2;4,3822;3,2685
-25;ERA5-Land;Norte;maior sequência;2;1;1;1,1668;0,8338
-25;ERA5-Land;Norte;maior sequência;2;1;2;4,0123;2,9843
-25;ERA5-Land;Norte;maior sequência;2;2;1;1,2416;0,815
-25;ERA5-Land;Norte;maior sequência;2;2;2;4,6123;3,2685
-25;ERA5-Land;Norte;5 ou mais;1;1;1;2,0036;0,7858
-25;ERA5-Land;Norte;5 ou mais;1;1;2;10,3976;5,8467
-25;ERA5-Land;Norte;5 ou mais;1;2;1;1,7121;0,928
-25;ERA5-Land;Norte;5 ou mais;1;2;2;10,0487;6,7172
-25;ERA5-Land;Norte;5 ou mais;2;1;1;1,5854;0,7858
-25;ERA5-Land;Norte;5 ou mais;2;1;2;9,3486;5,8467
-25;ERA5-Land;Norte;5 ou mais;2;2;1;1,8266;0,928
-25;ERA5-Land;Norte;5 ou mais;2;2;2;10,6369;6,7172
-25;ERA5-Land;Norte;7 ou mais;1;1;1;1,409;0,4589
-25;ERA5-Land;Norte;7 ou mais;1;1;2;8,0579;3,9869
-25;ERA5-Land;Norte;7 ou mais;1;2;1;1,1872;0,5812
-25;ERA5-Land;Norte;7 ou mais;1;2;2;7,7724;4,8685
-25;ERA5-Land;Norte;7 ou mais;2;1;1;0,9899;0,4589
-25;ERA5-Land;Norte;7 ou mais;2;1;2;6,8143;3,9869
-25;ERA5-Land;Norte;7 ou mais;2;2;1;1,2873;0,5812
-25;ERA5-Land;Norte;7 ou mais;2;2;2;8,2727;4,8685
-25;ERA5-Land;Norte;10 ou mais;1;1;1;0,9177;0,263
-25;ERA5-Land;Norte;10 ou mais;1;1;2;5,8878;2,5791
-25;ERA5-Land;Norte;10 ou mais;1;2;1;0,7661;0,3425
-25;ERA5-Land;Norte;10 ou mais;1;2;2;5,6959;3,3712
-25;ERA5-Land;Norte;10 ou mais;2;1;1;0,577;0,263
-25;ERA5-Land;Norte;10 ou mais;2;1;2;4,676;2,5791
-25;ERA5-Land;Norte;10 ou mais;2;2;1;0,8813;0,3425
-25;ERA5-Land;Norte;10 ou mais;2;2;2;6,1181;3,3712
-25;ERA5-Land;Norte;14 ou mais;1;1;1;0,4287;0,1623
-25;ERA5-Land;Norte;14 ou mais;1;1;2;3,6749;1,6668
-25;ERA5-Land;Norte;14 ou mais;1;2;1;0,4504;0,199
-25;ERA5-Land;Norte;14 ou mais;1;2;2;3,9498;2,3089
-25;ERA5-Land;Norte;14 ou mais;2;1;1;0,3183;0,1623
-25;ERA5-Land;Norte;14 ou mais;2;1;2;2,9928;1,6668
-25;ERA5-Land;Norte;14 ou mais;2;2;1;0,5719;0,199
-25;ERA5-Land;Norte;14 ou mais;2;2;2;4,3459;2,3089
-25;ERA5-Land;Nordeste;maior sequência;1;1;1;1,261;0,8628
-25;ERA5-Land;Nordeste;maior sequência;1;1;2;5,2343;3,6672
-25;ERA5-Land;Nordeste;maior sequência;1;2;1;1,1633;0,7955
-25;ERA5-Land;Nordeste;maior sequência;1;2;2;4,3405;3,2024
-25;ERA5-Land;Nordeste;maior sequência;2;1;1;1,2001;0,8628
-25;ERA5-Land;Nordeste;maior sequência;2;1;2;4,5479;3,6672
-25;ERA5-Land;Nordeste;maior sequência;2;2;1;1,1918;0,7955
-25;ERA5-Land;Nordeste;maior sequência;2;2;2;4,4834;3,2024
-25;ERA5-Land;Nordeste;5 ou mais;1;1;1;1,5616;0,673
-25;ERA5-Land;Nordeste;5 ou mais;1;1;2;10,7969;7,2481
-25;ERA5-Land;Nordeste;5 ou mais;1;2;1;1,248;0,5689
-25;ERA5-Land;Nordeste;5 ou mais;1;2;2;9,7347;6,7646
-25;ERA5-Land;Nordeste;5 ou mais;2;1;1;1,3471;0,673
-25;ERA5-Land;Nordeste;5 ou mais;2;1;2;10,1682;7,2481
-25;ERA5-Land;Nordeste;5 ou mais;2;2;1;1,339;0,5689
-25;ERA5-Land;Nordeste;5 ou mais;2;2;2;10,2448;6,7646
-25;ERA5-Land;Nordeste;7 ou mais;1;1;1;0,982;0,3829
-25;ERA5-Land;Nordeste;7 ou mais;1;1;2;8,6281;5,3216
-25;ERA5-Land;Nordeste;7 ou mais;1;2;1;0,7818;0,2889
-25;ERA5-Land;Nordeste;7 ou mais;1;2;2;7,5142;4,8697
-25;ERA5-Land;Nordeste;7 ou mais;2;1;1;0,858;0,3829
-25;ERA5-Land;Nordeste;7 ou mais;2;1;2;7,9286;5,3216
-25;ERA5-Land;Nordeste;7 ou mais;2;2;1;0,8382;0,2889
-25;ERA5-Land;Nordeste;7 ou mais;2;2;2;7,9613;4,8697
-25;ERA5-Land;Nordeste;10 ou mais;1;1;1;0,5411;0,2042
-25;ERA5-Land;Nordeste;10 ou mais;1;1;2;6,709;3,7054
-25;ERA5-Land;Nordeste;10 ou mais;1;2;1;0,4409;0,1302
-25;ERA5-Land;Nordeste;10 ou mais;1;2;2;5,5094;3,295
-25;ERA5-Land;Nordeste;10 ou mais;2;1;1;0,485;0,2042
-25;ERA5-Land;Nordeste;10 ou mais;2;1;2;5,8778;3,7054
-25;ERA5-Land;Nordeste;10 ou mais;2;2;1;0,442;0,1302
-25;ERA5-Land;Nordeste;10 ou mais;2;2;2;5,727;3,295
-25;ERA5-Land;Nordeste;14 ou mais;1;1;1;0,2254;0,1142
-25;ERA5-Land;Nordeste;14 ou mais;1;1;2;5,1593;2,5389
-25;ERA5-Land;Nordeste;14 ou mais;1;2;1;0,2332;0,0551
-25;ERA5-Land;Nordeste;14 ou mais;1;2;2;3,9012;2,1528
-25;ERA5-Land;Nordeste;14 ou mais;2;1;1;0,268;0,1142
-25;ERA5-Land;Nordeste;14 ou mais;2;1;2;4,1294;2,5389
-25;ERA5-Land;Nordeste;14 ou mais;2;2;1;0,1268;0,0551
-25;ERA5-Land;Nordeste;14 ou mais;2;2;2;3,8934;2,1528
-25;ERA5-Land;Centro-Oeste;maior sequência;1;1;1;0,2703;0,1572
-25;ERA5-Land;Centro-Oeste;maior sequência;1;1;2;1,058;0,6881
-25;ERA5-Land;Centro-Oeste;maior sequência;1;2;1;0,2284;0,1532
-25;ERA5-Land;Centro-Oeste;maior sequência;1;2;2;0,9102;0,6472
-25;ERA5-Land;Centro-Oeste;maior sequência;2;1;1;0,2411;0,1572
-25;ERA5-Land;Centro-Oeste;maior sequência;2;1;2;1,0081;0,6881
-25;ERA5-Land;Centro-Oeste;maior sequência;2;2;1;0,2487;0,1532
-25;ERA5-Land;Centro-Oeste;maior sequência;2;2;2;0,9724;0,6472
-25;ERA5-Land;Centro-Oeste;5 ou mais;1;1;1;0,1986;0,0333
-25;ERA5-Land;Centro-Oeste;5 ou mais;1;1;2;1,558;0,6063
-25;ERA5-Land;Centro-Oeste;5 ou mais;1;2;1;0,2534;0,1064
-25;ERA5-Land;Centro-Oeste;5 ou mais;1;2;2;1,5803;0,8413
-25;ERA5-Land;Centro-Oeste;5 ou mais;2;1;1;0,1905;0,0333
-25;ERA5-Land;Centro-Oeste;5 ou mais;2;1;2;1,4532;0,6063
-25;ERA5-Land;Centro-Oeste;5 ou mais;2;2;1;0,2961;0,1064
-25;ERA5-Land;Centro-Oeste;5 ou mais;2;2;2;1,8188;0,8413
-25;ERA5-Land;Centro-Oeste;7 ou mais;1;1;1;0,0918;0,0084
-25;ERA5-Land;Centro-Oeste;7 ou mais;1;1;2;1,0208;0,3094
-25;ERA5-Land;Centro-Oeste;7 ou mais;1;2;1;0,1682;0,0527
-25;ERA5-Land;Centro-Oeste;7 ou mais;1;2;2;1,1155;0,5535
-25;ERA5-Land;Centro-Oeste;7 ou mais;2;1;1;0,074;0,0084
-25;ERA5-Land;Centro-Oeste;7 ou mais;2;1;2;0,9261;0,3094
-25;ERA5-Land;Centro-Oeste;7 ou mais;2;2;1;0,1948;0,0527
-25;ERA5-Land;Centro-Oeste;7 ou mais;2;2;2;1,2708;0,5535
+25;ERA5-Land;Brasil;maior sequência;1;1;1;0,6043;0,3981
+25;ERA5-Land;Brasil;maior sequência;1;1;2;2,1025;1,4308
+25;ERA5-Land;Brasil;maior sequência;1;2;1;0,5699;0,3879
+25;ERA5-Land;Brasil;maior sequência;1;2;2;1,8552;1,3407
+25;ERA5-Land;Brasil;maior sequência;2;1;1;0,5659;0,3981
+25;ERA5-Land;Brasil;maior sequência;2;1;2;1,8655;1,4308
+25;ERA5-Land;Brasil;maior sequência;2;2;1;0,5904;0,3879
+25;ERA5-Land;Brasil;maior sequência;2;2;2;1,9385;1,3407
+25;ERA5-Land;Brasil;5 ou mais;1;1;1;0,6797;0,2577
+25;ERA5-Land;Brasil;5 ou mais;1;1;2;4,0629;2,5113
+25;ERA5-Land;Brasil;5 ou mais;1;2;1;0,5535;0,2463
+25;ERA5-Land;Brasil;5 ou mais;1;2;2;3,7251;2,469
+25;ERA5-Land;Brasil;5 ou mais;2;1;1;0,569;0,2577
+25;ERA5-Land;Brasil;5 ou mais;2;1;2;3,7718;2,5113
+25;ERA5-Land;Brasil;5 ou mais;2;2;1;0,6007;0,2463
+25;ERA5-Land;Brasil;5 ou mais;2;2;2;3,9653;2,469
+25;ERA5-Land;Brasil;7 ou mais;1;1;1;0,4147;0,1442
+25;ERA5-Land;Brasil;7 ou mais;1;1;2;3,1576;1,7985
+25;ERA5-Land;Brasil;7 ou mais;1;2;1;0,3474;0,1326
+25;ERA5-Land;Brasil;7 ou mais;1;2;2;2,83;1,7686
+25;ERA5-Land;Brasil;7 ou mais;2;1;1;0,3478;0,1442
+25;ERA5-Land;Brasil;7 ou mais;2;1;2;2,8567;1,7985
+25;ERA5-Land;Brasil;7 ou mais;2;2;1;0,3693;0,1326
+25;ERA5-Land;Brasil;7 ou mais;2;2;2;3,0163;1,7686
+25;ERA5-Land;Brasil;10 ou mais;1;1;1;0,2333;0,0774
+25;ERA5-Land;Brasil;10 ou mais;1;1;2;2,3883;1,2256
+25;ERA5-Land;Brasil;10 ou mais;1;2;1;0,1996;0,0655
+25;ERA5-Land;Brasil;10 ou mais;1;2;2;2,0481;1,1997
+25;ERA5-Land;Brasil;10 ou mais;2;1;1;0,1919;0,0774
+25;ERA5-Land;Brasil;10 ou mais;2;1;2;2,0531;1,2256
+25;ERA5-Land;Brasil;10 ou mais;2;2;1;0,2126;0,0655
+25;ERA5-Land;Brasil;10 ou mais;2;2;2;2,1557;1,1997
+25;ERA5-Land;Brasil;14 ou mais;1;1;1;0,0997;0,0445
+25;ERA5-Land;Brasil;14 ou mais;1;1;2;1,7329;0,8274
+25;ERA5-Land;Brasil;14 ou mais;1;2;1;0,1048;0,0314
+25;ERA5-Land;Brasil;14 ou mais;1;2;2;1,4219;0,7922
+25;ERA5-Land;Brasil;14 ou mais;2;1;1;0,1033;0,0445
+25;ERA5-Land;Brasil;14 ou mais;2;1;2;1,3999;0,8274
+25;ERA5-Land;Brasil;14 ou mais;2;2;1;0,0897;0,0314
+25;ERA5-Land;Brasil;14 ou mais;2;2;2;1,4792;0,7922
+25;ERA5-Land;Norte;maior sequência;1;1;1;1,3393;0,8367
+25;ERA5-Land;Norte;maior sequência;1;1;2;4,367;2,8794
+25;ERA5-Land;Norte;maior sequência;1;2;1;1,193;0,8287
+25;ERA5-Land;Norte;maior sequência;1;2;2;4,3176;3,1959
+25;ERA5-Land;Norte;maior sequência;2;1;1;1,1774;0,8367
+25;ERA5-Land;Norte;maior sequência;2;1;2;3,8981;2,8794
+25;ERA5-Land;Norte;maior sequência;2;2;1;1,2837;0,8287
+25;ERA5-Land;Norte;maior sequência;2;2;2;4,5956;3,1959
+25;ERA5-Land;Norte;5 ou mais;1;1;1;2,0055;0,7863
+25;ERA5-Land;Norte;5 ou mais;1;1;2;10,3182;5,7881
+25;ERA5-Land;Norte;5 ou mais;1;2;1;1,7325;0,9361
+25;ERA5-Land;Norte;5 ou mais;1;2;2;9,965;6,6719
+25;ERA5-Land;Norte;5 ou mais;2;1;1;1,5974;0,7863
+25;ERA5-Land;Norte;5 ou mais;2;1;2;9,2814;5,7881
+25;ERA5-Land;Norte;5 ou mais;2;2;1;1,8668;0,9361
+25;ERA5-Land;Norte;5 ou mais;2;2;2;10,6337;6,6719
+25;ERA5-Land;Norte;7 ou mais;1;1;1;1,41;0,4592
+25;ERA5-Land;Norte;7 ou mais;1;1;2;7,9987;3,9485
+25;ERA5-Land;Norte;7 ou mais;1;2;1;1,194;0,5821
+25;ERA5-Land;Norte;7 ou mais;1;2;2;7,7007;4,8354
+25;ERA5-Land;Norte;7 ou mais;2;1;1;0,9995;0,4592
+25;ERA5-Land;Norte;7 ou mais;2;1;2;6,7766;3,9485
+25;ERA5-Land;Norte;7 ou mais;2;2;1;1,3137;0,5821
+25;ERA5-Land;Norte;7 ou mais;2;2;2;8,2937;4,8354
+25;ERA5-Land;Norte;10 ou mais;1;1;1;0,9202;0,2632
+25;ERA5-Land;Norte;10 ou mais;1;1;2;5,8253;2,557
+25;ERA5-Land;Norte;10 ou mais;1;2;1;0,7632;0,3369
+25;ERA5-Land;Norte;10 ou mais;1;2;2;5,6388;3,3389
+25;ERA5-Land;Norte;10 ou mais;2;1;1;0,5854;0,2632
+25;ERA5-Land;Norte;10 ou mais;2;1;2;4,6567;2,557
+25;ERA5-Land;Norte;10 ou mais;2;2;1;0,9045;0,3369
+25;ERA5-Land;Norte;10 ou mais;2;2;2;6,1559;3,3389
+25;ERA5-Land;Norte;14 ou mais;1;1;1;0,4293;0,1623
+25;ERA5-Land;Norte;14 ou mais;1;1;2;3,5866;1,6537
+25;ERA5-Land;Norte;14 ou mais;1;2;1;0,4437;0,1888
+25;ERA5-Land;Norte;14 ou mais;1;2;2;3,9089;2,2655
+25;ERA5-Land;Norte;14 ou mais;2;1;1;0,3175;0,1623
+25;ERA5-Land;Norte;14 ou mais;2;1;2;2,9659;1,6537
+25;ERA5-Land;Norte;14 ou mais;2;2;1;0,5822;0,1888
+25;ERA5-Land;Norte;14 ou mais;2;2;2;4,3441;2,2655
+25;ERA5-Land;Nordeste;maior sequência;1;1;1;1,2672;0,8674
+25;ERA5-Land;Nordeste;maior sequência;1;1;2;5,1439;3,5961
+25;ERA5-Land;Nordeste;maior sequência;1;2;1;1,1917;0,82
+25;ERA5-Land;Nordeste;maior sequência;1;2;2;4,3128;3,1792
+25;ERA5-Land;Nordeste;maior sequência;2;1;1;1,2112;0,8674
+25;ERA5-Land;Nordeste;maior sequência;2;1;2;4,4725;3,5961
+25;ERA5-Land;Nordeste;maior sequência;2;2;1;1,2349;0,82
+25;ERA5-Land;Nordeste;maior sequência;2;2;2;4,4727;3,1792
+25;ERA5-Land;Nordeste;5 ou mais;1;1;1;1,5644;0,6732
+25;ERA5-Land;Nordeste;5 ou mais;1;1;2;10,742;7,2209
+25;ERA5-Land;Nordeste;5 ou mais;1;2;1;1,2584;0,5739
+25;ERA5-Land;Nordeste;5 ou mais;1;2;2;9,6805;6,7383
+25;ERA5-Land;Nordeste;5 ou mais;2;1;1;1,3519;0,6732
+25;ERA5-Land;Nordeste;5 ou mais;2;1;2;10,1372;7,2209
+25;ERA5-Land;Nordeste;5 ou mais;2;2;1;1,3687;0,5739
+25;ERA5-Land;Nordeste;5 ou mais;2;2;2;10,2419;6,7383
+25;ERA5-Land;Nordeste;7 ou mais;1;1;1;0,982;0,3825
+25;ERA5-Land;Nordeste;7 ou mais;1;1;2;8,5881;5,3073
+25;ERA5-Land;Nordeste;7 ou mais;1;2;1;0,787;0,2908
+25;ERA5-Land;Nordeste;7 ou mais;1;2;2;7,4782;4,856
+25;ERA5-Land;Nordeste;7 ou mais;2;1;1;0,8622;0,3825
+25;ERA5-Land;Nordeste;7 ou mais;2;1;2;7,9114;5,3073
+25;ERA5-Land;Nordeste;7 ou mais;2;2;1;0,8559;0,2908
+25;ERA5-Land;Nordeste;7 ou mais;2;2;2;7,9704;4,856
+25;ERA5-Land;Nordeste;10 ou mais;1;1;1;0,5386;0,2035
+25;ERA5-Land;Nordeste;10 ou mais;1;1;2;6,6911;3,6981
+25;ERA5-Land;Nordeste;10 ou mais;1;2;1;0,4436;0,1304
+25;ERA5-Land;Nordeste;10 ou mais;1;2;2;5,492;3,2895
+25;ERA5-Land;Nordeste;10 ou mais;2;1;1;0,491;0,2035
+25;ERA5-Land;Nordeste;10 ou mais;2;1;2;5,872;3,6981
+25;ERA5-Land;Nordeste;10 ou mais;2;2;1;0,4532;0,1304
+25;ERA5-Land;Nordeste;10 ou mais;2;2;2;5,7289;3,2895
+25;ERA5-Land;Nordeste;14 ou mais;1;1;1;0,2254;0,1138
+25;ERA5-Land;Nordeste;14 ou mais;1;1;2;5,1454;2,5349
+25;ERA5-Land;Nordeste;14 ou mais;1;2;1;0,2358;0,0551
+25;ERA5-Land;Nordeste;14 ou mais;1;2;2;3,8891;2,1514
+25;ERA5-Land;Nordeste;14 ou mais;2;1;1;0,2702;0,1138
+25;ERA5-Land;Nordeste;14 ou mais;2;1;2;4,1247;2,5349
+25;ERA5-Land;Nordeste;14 ou mais;2;2;1;0,127;0,0551
+25;ERA5-Land;Nordeste;14 ou mais;2;2;2;3,9003;2,1514
+25;ERA5-Land;Centro-Oeste;maior sequência;1;1;1;0,271;0,1587
+25;ERA5-Land;Centro-Oeste;maior sequência;1;1;2;0,9166;0,5687
+25;ERA5-Land;Centro-Oeste;maior sequência;1;2;1;0,2321;0,1561
+25;ERA5-Land;Centro-Oeste;maior sequência;1;2;2;0,8582;0,5998
+25;ERA5-Land;Centro-Oeste;maior sequência;2;1;1;0,2441;0,1587
+25;ERA5-Land;Centro-Oeste;maior sequência;2;1;2;0,8815;0,5687
+25;ERA5-Land;Centro-Oeste;maior sequência;2;2;1;0,2563;0,1561
+25;ERA5-Land;Centro-Oeste;maior sequência;2;2;2;0,9277;0,5998
+25;ERA5-Land;Centro-Oeste;5 ou mais;1;1;1;0,1986;0,0335
+25;ERA5-Land;Centro-Oeste;5 ou mais;1;1;2;1,5432;0,5985
+25;ERA5-Land;Centro-Oeste;5 ou mais;1;2;1;0,2596;0,1053
+25;ERA5-Land;Centro-Oeste;5 ou mais;1;2;2;1,5663;0,8314
+25;ERA5-Land;Centro-Oeste;5 ou mais;2;1;1;0,1925;0,0335
+25;ERA5-Land;Centro-Oeste;5 ou mais;2;1;2;1,4385;0,5985
+25;ERA5-Land;Centro-Oeste;5 ou mais;2;2;1;0,3159;0,1053
+25;ERA5-Land;Centro-Oeste;5 ou mais;2;2;2;1,8231;0,8314
+25;ERA5-Land;Centro-Oeste;7 ou mais;1;1;1;0,0918;0,0085
+25;ERA5-Land;Centro-Oeste;7 ou mais;1;1;2;1,0043;0,3051
+25;ERA5-Land;Centro-Oeste;7 ou mais;1;2;1;0,1712;0,051
+25;ERA5-Land;Centro-Oeste;7 ou mais;1;2;2;1,1053;0,5471
+25;ERA5-Land;Centro-Oeste;7 ou mais;2;1;1;0,075;0,0085
+25;ERA5-Land;Centro-Oeste;7 ou mais;2;1;2;0,9149;0,3051
+25;ERA5-Land;Centro-Oeste;7 ou mais;2;2;1;0,2069;0,051
+25;ERA5-Land;Centro-Oeste;7 ou mais;2;2;2;1,2715;0,5471
 25;ERA5-Land;Centro-Oeste;10 ou mais;1;1;1;0,0466;0,0013
-25;ERA5-Land;Centro-Oeste;10 ou mais;1;1;2;0,6545;0,1284
-25;ERA5-Land;Centro-Oeste;10 ou mais;1;2;1;0,102;0,0201
-25;ERA5-Land;Centro-Oeste;10 ou mais;1;2;2;0,7728;0,3582
-25;ERA5-Land;Centro-Oeste;10 ou mais;2;1;1;0,0272;0,0013
-25;ERA5-Land;Centro-Oeste;10 ou mais;2;1;2;0,5538;0,1284
-25;ERA5-Land;Centro-Oeste;10 ou mais;2;2;1;0,1429;0,0201
-25;ERA5-Land;Centro-Oeste;10 ou mais;2;2;2;0,8275;0,3582
+25;ERA5-Land;Centro-Oeste;10 ou mais;1;1;2;0,6396;0,1269
+25;ERA5-Land;Centro-Oeste;10 ou mais;1;2;1;0,1005;0,0193
+25;ERA5-Land;Centro-Oeste;10 ou mais;1;2;2;0,7667;0,3553
+25;ERA5-Land;Centro-Oeste;10 ou mais;2;1;1;0,0291;0,0013
+25;ERA5-Land;Centro-Oeste;10 ou mais;2;1;2;0,5427;0,1269
+25;ERA5-Land;Centro-Oeste;10 ou mais;2;2;1;0,1464;0,0193
+25;ERA5-Land;Centro-Oeste;10 ou mais;2;2;2;0,8275;0,3553
 25;ERA5-Land;Centro-Oeste;14 ou mais;1;1;1;0,0013;0,0002
-25;ERA5-Land;Centro-Oeste;14 ou mais;1;1;2;0,2747;0,0464
-25;ERA5-Land;Centro-Oeste;14 ou mais;1;2;1;0,0437;0,0057
-25;ERA5-Land;Centro-Oeste;14 ou mais;1;2;2;0,4774;0,2442
-25;ERA5-Land;Centro-Oeste;14 ou mais;2;1;1;0,0097;0,0002
-25;ERA5-Land;Centro-Oeste;14 ou mais;2;1;2;0,2836;0,0464
-25;ERA5-Land;Centro-Oeste;14 ou mais;2;2;1;0,0724;0,0057
-25;ERA5-Land;Centro-Oeste;14 ou mais;2;2;2;0,5942;0,2442
-25;ERA5-Land;Sudeste;maior sequência;1;1;1;0,2752;0,1705
-25;ERA5-Land;Sudeste;maior sequência;1;1;2;0,6216;0,3901
-25;ERA5-Land;Sudeste;maior sequência;1;2;1;0,2737;0,1738
-25;ERA5-Land;Sudeste;maior sequência;1;2;2;0,5673;0,3624
-25;ERA5-Land;Sudeste;maior sequência;2;1;1;0,2561;0,1705
-25;ERA5-Land;Sudeste;maior sequência;2;1;2;0,5848;0,3901
-25;ERA5-Land;Sudeste;maior sequência;2;2;1;0,2633;0,1738
-25;ERA5-Land;Sudeste;maior sequência;2;2;2;0,5766;0,3624
-25;ERA5-Land;Sudeste;5 ou mais;1;1;1;0,1681;0,0156
-25;ERA5-Land;Sudeste;5 ou mais;1;1;2;0,3977;0,0601
-25;ERA5-Land;Sudeste;5 ou mais;1;2;1;0,1097;0,0077
-25;ERA5-Land;Sudeste;5 ou mais;1;2;2;0,3421;0,044
-25;ERA5-Land;Sudeste;5 ou mais;2;1;1;0,1205;0,0156
-25;ERA5-Land;Sudeste;5 ou mais;2;1;2;0,3179;0,0601
-25;ERA5-Land;Sudeste;5 ou mais;2;2;1;0,1001;0,0077
-25;ERA5-Land;Sudeste;5 ou mais;2;2;2;0,3473;0,044
-25;ERA5-Land;Sudeste;7 ou mais;1;1;1;0,0525;0,0031
-25;ERA5-Land;Sudeste;7 ou mais;1;1;2;0,1955;0,0194
-25;ERA5-Land;Sudeste;7 ou mais;1;2;1;0,0481;0,001
-25;ERA5-Land;Sudeste;7 ou mais;1;2;2;0,1693;0,0105
-25;ERA5-Land;Sudeste;7 ou mais;2;1;1;0,0562;0,0031
-25;ERA5-Land;Sudeste;7 ou mais;2;1;2;0,1721;0,0194
-25;ERA5-Land;Sudeste;7 ou mais;2;2;1;0,0188;0,001
-25;ERA5-Land;Sudeste;7 ou mais;2;2;2;0,1349;0,0105
+25;ERA5-Land;Centro-Oeste;14 ou mais;1;1;2;0,2713;0,0461
+25;ERA5-Land;Centro-Oeste;14 ou mais;1;2;1;0,0409;0,0056
+25;ERA5-Land;Centro-Oeste;14 ou mais;1;2;2;0,472;0,2436
+25;ERA5-Land;Centro-Oeste;14 ou mais;2;1;1;0,0098;0,0002
+25;ERA5-Land;Centro-Oeste;14 ou mais;2;1;2;0,2725;0,0461
+25;ERA5-Land;Centro-Oeste;14 ou mais;2;2;1;0,0722;0,0056
+25;ERA5-Land;Centro-Oeste;14 ou mais;2;2;2;0,5942;0,2436
+25;ERA5-Land;Sudeste;maior sequência;1;1;1;0,2795;0,1728
+25;ERA5-Land;Sudeste;maior sequência;1;1;2;0,5619;0,3407
+25;ERA5-Land;Sudeste;maior sequência;1;2;1;0,285;0,1819
+25;ERA5-Land;Sudeste;maior sequência;1;2;2;0,5354;0,3331
+25;ERA5-Land;Sudeste;maior sequência;2;1;1;0,2639;0,1728
+25;ERA5-Land;Sudeste;maior sequência;2;1;2;0,5358;0,3407
+25;ERA5-Land;Sudeste;maior sequência;2;2;1;0,282;0,1819
+25;ERA5-Land;Sudeste;maior sequência;2;2;2;0,5559;0,3331
+25;ERA5-Land;Sudeste;5 ou mais;1;1;1;0,1708;0,0159
+25;ERA5-Land;Sudeste;5 ou mais;1;1;2;0,3947;0,0602
+25;ERA5-Land;Sudeste;5 ou mais;1;2;1;0,1088;0,008
+25;ERA5-Land;Sudeste;5 ou mais;1;2;2;0,3334;0,0442
+25;ERA5-Land;Sudeste;5 ou mais;2;1;1;0,1273;0,0159
+25;ERA5-Land;Sudeste;5 ou mais;2;1;2;0,3213;0,0602
+25;ERA5-Land;Sudeste;5 ou mais;2;2;1;0,1116;0,008
+25;ERA5-Land;Sudeste;5 ou mais;2;2;2;0,3568;0,0442
+25;ERA5-Land;Sudeste;7 ou mais;1;1;1;0,0539;0,0032
+25;ERA5-Land;Sudeste;7 ou mais;1;1;2;0,1965;0,0195
+25;ERA5-Land;Sudeste;7 ou mais;1;2;1;0,0471;0,0011
+25;ERA5-Land;Sudeste;7 ou mais;1;2;2;0,1656;0,0108
+25;ERA5-Land;Sudeste;7 ou mais;2;1;1;0,0582;0,0032
+25;ERA5-Land;Sudeste;7 ou mais;2;1;2;0,179;0,0195
+25;ERA5-Land;Sudeste;7 ou mais;2;2;1;0,0239;0,0011
+25;ERA5-Land;Sudeste;7 ou mais;2;2;2;0,1405;0,0108
 25;ERA5-Land;Sudeste;10 ou mais;1;1;1;0,0144;0,0002
-25;ERA5-Land;Sudeste;10 ou mais;1;1;2;0,0882;0,0036
-25;ERA5-Land;Sudeste;10 ou mais;1;2;1;0,0161;0,0
-25;ERA5-Land;Sudeste;10 ou mais;1;2;2;0,065;0,0011
-25;ERA5-Land;Sudeste;10 ou mais;2;1;1;0,017;0,0002
-25;ERA5-Land;Sudeste;10 ou mais;2;1;2;0,0698;0,0036
-25;ERA5-Land;Sudeste;10 ou mais;2;2;1;0,0036;0,0
-25;ERA5-Land;Sudeste;10 ou mais;2;2;2;0,0493;0,0011
+25;ERA5-Land;Sudeste;10 ou mais;1;1;2;0,0916;0,0036
+25;ERA5-Land;Sudeste;10 ou mais;1;2;1;0,0165;0,0001
+25;ERA5-Land;Sudeste;10 ou mais;1;2;2;0,0631;0,0012
+25;ERA5-Land;Sudeste;10 ou mais;2;1;1;0,0177;0,0002
+25;ERA5-Land;Sudeste;10 ou mais;2;1;2;0,0746;0,0036
+25;ERA5-Land;Sudeste;10 ou mais;2;2;1;0,0036;0,0001
+25;ERA5-Land;Sudeste;10 ou mais;2;2;2;0,0501;0,0012
 25;ERA5-Land;Sudeste;14 ou mais;1;1;1;0,0054;0,0
 25;ERA5-Land;Sudeste;14 ou mais;1;1;2;0,0474;0,0003
 25;ERA5-Land;Sudeste;14 ou mais;1;2;1;0,0004;0,0
-25;ERA5-Land;Sudeste;14 ou mais;1;2;2;0,008;0,0
-25;ERA5-Land;Sudeste;14 ou mais;2;1;1;0,0058;0,0
-25;ERA5-Land;Sudeste;14 ou mais;2;1;2;0,0314;0,0003
+25;ERA5-Land;Sudeste;14 ou mais;1;2;2;0,0078;0,0
+25;ERA5-Land;Sudeste;14 ou mais;2;1;1;0,0064;0,0
+25;ERA5-Land;Sudeste;14 ou mais;2;1;2;0,0344;0,0003
 25;ERA5-Land;Sudeste;14 ou mais;2;2;1;0,0;0,0
-25;ERA5-Land;Sudeste;14 ou mais;2;2;2;0,0249;0,0
-25;ERA5-Land;Sul;maior sequência;1;1;1;0,068;0,055
-25;ERA5-Land;Sul;maior sequência;1;1;2;0,2879;0,2284
-25;ERA5-Land;Sul;maior sequência;1;2;1;0,0645;0,0556
-25;ERA5-Land;Sul;maior sequência;1;2;2;0,2463;0,1881
-25;ERA5-Land;Sul;maior sequência;2;1;1;0,0625;0,055
-25;ERA5-Land;Sul;maior sequência;2;1;2;0,268;0,2284
-25;ERA5-Land;Sul;maior sequência;2;2;1;0,0665;0,0556
-25;ERA5-Land;Sul;maior sequência;2;2;2;0,2594;0,1881
-25;ERA5-Land;Sul;5 ou mais;1;1;1;0,0001;0,0
-25;ERA5-Land;Sul;5 ou mais;1;1;2;0,0084;0,0001
+25;ERA5-Land;Sudeste;14 ou mais;2;2;2;0,0253;0,0
+25;ERA5-Land;Sul;maior sequência;1;1;1;0,0695;0,0561
+25;ERA5-Land;Sul;maior sequência;1;1;2;0,2486;0,1957
+25;ERA5-Land;Sul;maior sequência;1;2;1;0,0645;0,053
+25;ERA5-Land;Sul;maior sequência;1;2;2;0,2233;0,1671
+25;ERA5-Land;Sul;maior sequência;2;1;1;0,0643;0,0561
+25;ERA5-Land;Sul;maior sequência;2;1;2;0,2311;0,1957
+25;ERA5-Land;Sul;maior sequência;2;2;1;0,0675;0,053
+25;ERA5-Land;Sul;maior sequência;2;2;2;0,2396;0,1671
+25;ERA5-Land;Sul;5 ou mais;1;1;1;0,0002;0,0
+25;ERA5-Land;Sul;5 ou mais;1;1;2;0,0088;0,0001
 25;ERA5-Land;Sul;5 ou mais;1;2;1;0,0029;0,0
-25;ERA5-Land;Sul;5 ou mais;1;2;2;0,021;0,0006
+25;ERA5-Land;Sul;5 ou mais;1;2;2;0,0215;0,0006
 25;ERA5-Land;Sul;5 ou mais;2;1;1;0,0003;0,0
 25;ERA5-Land;Sul;5 ou mais;2;1;2;0,0044;0,0001
-25;ERA5-Land;Sul;5 ou mais;2;2;1;0,0053;0,0
-25;ERA5-Land;Sul;5 ou mais;2;2;2;0,0315;0,0006
+25;ERA5-Land;Sul;5 ou mais;2;2;1;0,0054;0,0
+25;ERA5-Land;Sul;5 ou mais;2;2;2;0,032;0,0006
 25;ERA5-Land;Sul;7 ou mais;1;1;1;0,0;0,0
 25;ERA5-Land;Sul;7 ou mais;1;1;2;0,0;0,0
-25;ERA5-Land;Sul;7 ou mais;1;2;1;0,0009;0,0
-25;ERA5-Land;Sul;7 ou mais;1;2;2;0,0092;0,0
+25;ERA5-Land;Sul;7 ou mais;1;2;1;0,001;0,0
+25;ERA5-Land;Sul;7 ou mais;1;2;2;0,0095;0,0
 25;ERA5-Land;Sul;7 ou mais;2;1;1;0,0;0,0
 25;ERA5-Land;Sul;7 ou mais;2;1;2;0,0008;0,0
 25;ERA5-Land;Sul;7 ou mais;2;2;1;0,0006;0,0
-25;ERA5-Land;Sul;7 ou mais;2;2;2;0,011;0,0
+25;ERA5-Land;Sul;7 ou mais;2;2;2;0,0114;0,0
 25;ERA5-Land;Sul;10 ou mais;1;1;1;0,0;0,0
 25;ERA5-Land;Sul;10 ou mais;1;1;2;0,0;0,0
 25;ERA5-Land;Sul;10 ou mais;1;2;1;0,0;0,0
@@ -230,7 +230,7 @@
 25;ERA5-Land;Sul;10 ou mais;2;1;1;0,0;0,0
 25;ERA5-Land;Sul;10 ou mais;2;1;2;0,0;0,0
 25;ERA5-Land;Sul;10 ou mais;2;2;1;0,0004;0,0
-25;ERA5-Land;Sul;10 ou mais;2;2;2;0,003;0,0
+25;ERA5-Land;Sul;10 ou mais;2;2;2;0,0031;0,0
 25;ERA5-Land;Sul;14 ou mais;1;1;1;0,0;0,0
 25;ERA5-Land;Sul;14 ou mais;1;1;2;0,0;0,0
 25;ERA5-Land;Sul;14 ou mais;1;2;1;0,0;0,0
@@ -239,678 +239,678 @@
 25;ERA5-Land;Sul;14 ou mais;2;1;2;0,0;0,0
 25;ERA5-Land;Sul;14 ou mais;2;2;1;0,0;0,0
 25;ERA5-Land;Sul;14 ou mais;2;2;2;0,0;0,0
-25;ERA5-Land;Brasil sem Manaus;maior sequência;1;1;1;0,5531;0,366
-25;ERA5-Land;Brasil sem Manaus;maior sequência;1;1;2;2,1106;1,453
-25;ERA5-Land;Brasil sem Manaus;maior sequência;1;2;1;0,5153;0,3491
-25;ERA5-Land;Brasil sem Manaus;maior sequência;1;2;2;1,8097;1,3097
-25;ERA5-Land;Brasil sem Manaus;maior sequência;2;1;1;0,5177;0,366
-25;ERA5-Land;Brasil sem Manaus;maior sequência;2;1;2;1,8695;1,453
-25;ERA5-Land;Brasil sem Manaus;maior sequência;2;2;1;0,5223;0,3491
-25;ERA5-Land;Brasil sem Manaus;maior sequência;2;2;2;1,8671;1,3097
-25;ERA5-Land;Brasil sem Manaus;5 ou mais;1;1;1;0,5885;0,2192
-25;ERA5-Land;Brasil sem Manaus;5 ou mais;1;1;2;3,8895;2,4284
-25;ERA5-Land;Brasil sem Manaus;5 ou mais;1;2;1;0,4636;0,1928
-25;ERA5-Land;Brasil sem Manaus;5 ou mais;1;2;2;3,5436;2,3361
-25;ERA5-Land;Brasil sem Manaus;5 ou mais;2;1;1;0,493;0,2192
-25;ERA5-Land;Brasil sem Manaus;5 ou mais;2;1;2;3,6077;2,4284
-25;ERA5-Land;Brasil sem Manaus;5 ou mais;2;2;1;0,4869;0,1928
-25;ERA5-Land;Brasil sem Manaus;5 ou mais;2;2;2;3,7288;2,3361
-25;ERA5-Land;Brasil sem Manaus;7 ou mais;1;1;1;0,3482;0,1204
-25;ERA5-Land;Brasil sem Manaus;7 ou mais;1;1;2;3,0235;1,7471
-25;ERA5-Land;Brasil sem Manaus;7 ou mais;1;2;1;0,2838;0,0992
-25;ERA5-Land;Brasil sem Manaus;7 ou mais;1;2;2;2,684;1,6689
-25;ERA5-Land;Brasil sem Manaus;7 ou mais;2;1;1;0,2989;0,1204
-25;ERA5-Land;Brasil sem Manaus;7 ou mais;2;1;2;2,7399;1,7471
-25;ERA5-Land;Brasil sem Manaus;7 ou mais;2;2;1;0,2862;0,0992
-25;ERA5-Land;Brasil sem Manaus;7 ou mais;2;2;2;2,8235;1,6689
-25;ERA5-Land;Brasil sem Manaus;10 ou mais;1;1;1;0,1896;0,0628
-25;ERA5-Land;Brasil sem Manaus;10 ou mais;1;1;2;2,2946;1,1966
-25;ERA5-Land;Brasil sem Manaus;10 ou mais;1;2;1;0,1586;0,047
-25;ERA5-Land;Brasil sem Manaus;10 ou mais;1;2;2;1,9356;1,1298
-25;ERA5-Land;Brasil sem Manaus;10 ou mais;2;1;1;0,1614;0,0628
-25;ERA5-Land;Brasil sem Manaus;10 ou mais;2;1;2;1,9771;1,1966
-25;ERA5-Land;Brasil sem Manaus;10 ou mais;2;2;1;0,1578;0,047
-25;ERA5-Land;Brasil sem Manaus;10 ou mais;2;2;2;2,0086;1,1298
-25;ERA5-Land;Brasil sem Manaus;14 ou mais;1;1;1;0,0798;0,0347
-25;ERA5-Land;Brasil sem Manaus;14 ou mais;1;1;2;1,696;0,8119
-25;ERA5-Land;Brasil sem Manaus;14 ou mais;1;2;1;0,0817;0,0222
-25;ERA5-Land;Brasil sem Manaus;14 ou mais;1;2;2;1,3502;0,746
-25;ERA5-Land;Brasil sem Manaus;14 ou mais;2;1;1;0,0863;0,0347
-25;ERA5-Land;Brasil sem Manaus;14 ou mais;2;1;2;1,3593;0,8119
-25;ERA5-Land;Brasil sem Manaus;14 ou mais;2;2;1;0,0576;0,0222
-25;ERA5-Land;Brasil sem Manaus;14 ou mais;2;2;2;1,3765;0,746
-25;ERA5-Land;Norte sem Manaus;maior sequência;1;1;1;0,815;0,5057
-25;ERA5-Land;Norte sem Manaus;maior sequência;1;1;2;3,8958;2,6476
-25;ERA5-Land;Norte sem Manaus;maior sequência;1;2;1;0,7273;0,5095
-25;ERA5-Land;Norte sem Manaus;maior sequência;1;2;2;3,6757;2,7012
-25;ERA5-Land;Norte sem Manaus;maior sequência;2;1;1;0,7154;0,5057
-25;ERA5-Land;Norte sem Manaus;maior sequência;2;1;2;3,4769;2,6476
-25;ERA5-Land;Norte sem Manaus;maior sequência;2;2;1;0,75;0,5095
-25;ERA5-Land;Norte sem Manaus;maior sequência;2;2;2;3,7763;2,7012
-25;ERA5-Land;Norte sem Manaus;5 ou mais;1;1;1;1,0106;0,3533
-25;ERA5-Land;Norte sem Manaus;5 ou mais;1;1;2;8,6554;5,0357
-25;ERA5-Land;Norte sem Manaus;5 ou mais;1;2;1;0,7495;0,3447
-25;ERA5-Land;Norte sem Manaus;5 ou mais;1;2;2;8,1643;5,3889
-25;ERA5-Land;Norte sem Manaus;5 ou mais;2;1;1;0,7935;0,3533
-25;ERA5-Land;Norte sem Manaus;5 ou mais;2;1;2;7,7599;5,0357
-25;ERA5-Land;Norte sem Manaus;5 ou mais;2;2;1;0,7335;0,3447
-25;ERA5-Land;Norte sem Manaus;5 ou mais;2;2;2;8,4725;5,3889
-25;ERA5-Land;Norte sem Manaus;7 ou mais;1;1;1;0,6783;0,1874
-25;ERA5-Land;Norte sem Manaus;7 ou mais;1;1;2;6,7326;3,5079
-25;ERA5-Land;Norte sem Manaus;7 ou mais;1;2;1;0,4891;0,2092
-25;ERA5-Land;Norte sem Manaus;7 ou mais;1;2;2;6,2788;3,8848
-25;ERA5-Land;Norte sem Manaus;7 ou mais;2;1;1;0,4713;0,1874
-25;ERA5-Land;Norte sem Manaus;7 ou mais;2;1;2;5,7343;3,5079
-25;ERA5-Land;Norte sem Manaus;7 ou mais;2;2;1;0,4532;0,2092
-25;ERA5-Land;Norte sem Manaus;7 ou mais;2;2;2;6,5367;3,8848
-25;ERA5-Land;Norte sem Manaus;10 ou mais;1;1;1;0,4296;0,0931
-25;ERA5-Land;Norte sem Manaus;10 ou mais;1;1;2;4,9967;2,3283
-25;ERA5-Land;Norte sem Manaus;10 ou mais;1;2;1;0,3104;0,1303
-25;ERA5-Land;Norte sem Manaus;10 ou mais;1;2;2;4,5646;2,6861
-25;ERA5-Land;Norte sem Manaus;10 ou mais;2;1;1;0,2648;0,0931
-25;ERA5-Land;Norte sem Manaus;10 ou mais;2;1;2;4,0028;2,3283
-25;ERA5-Land;Norte sem Manaus;10 ou mais;2;2;1;0,3215;0,1303
-25;ERA5-Land;Norte sem Manaus;10 ou mais;2;2;2;4,7729;2,6861
-25;ERA5-Land;Norte sem Manaus;14 ou mais;1;1;1;0,2117;0,0478
-25;ERA5-Land;Norte sem Manaus;14 ou mais;1;1;2;3,2982;1,5466
-25;ERA5-Land;Norte sem Manaus;14 ou mais;1;2;1;0,192;0,0886
-25;ERA5-Land;Norte sem Manaus;14 ou mais;1;2;2;3,2515;1,8521
-25;ERA5-Land;Norte sem Manaus;14 ou mais;2;1;1;0,1342;0,0478
-25;ERA5-Land;Norte sem Manaus;14 ou mais;2;1;2;2,6325;1,5466
-25;ERA5-Land;Norte sem Manaus;14 ou mais;2;2;1;0,2267;0,0886
-25;ERA5-Land;Norte sem Manaus;14 ou mais;2;2;2;3,4068;1,8521
+25;ERA5-Land;Brasil sem Manaus;maior sequência;1;1;1;0,5573;0,3687
+25;ERA5-Land;Brasil sem Manaus;maior sequência;1;1;2;2,0328;1,3893
+25;ERA5-Land;Brasil sem Manaus;maior sequência;1;2;1;0,5297;0,3602
+25;ERA5-Land;Brasil sem Manaus;maior sequência;1;2;2;1,7771;1,2802
+25;ERA5-Land;Brasil sem Manaus;maior sequência;2;1;1;0,5251;0,3687
+25;ERA5-Land;Brasil sem Manaus;maior sequência;2;1;2;1,8024;1,3893
+25;ERA5-Land;Brasil sem Manaus;maior sequência;2;2;1;0,5449;0,3602
+25;ERA5-Land;Brasil sem Manaus;maior sequência;2;2;2;1,847;1,2802
+25;ERA5-Land;Brasil sem Manaus;5 ou mais;1;1;1;0,5906;0,2194
+25;ERA5-Land;Brasil sem Manaus;5 ou mais;1;1;2;3,865;2,4163
+25;ERA5-Land;Brasil sem Manaus;5 ou mais;1;2;1;0,4681;0,1945
+25;ERA5-Land;Brasil sem Manaus;5 ou mais;1;2;2;3,5179;2,3244
+25;ERA5-Land;Brasil sem Manaus;5 ou mais;2;1;1;0,4976;0,2194
+25;ERA5-Land;Brasil sem Manaus;5 ou mais;2;1;2;3,5939;2,4163
+25;ERA5-Land;Brasil sem Manaus;5 ou mais;2;2;1;0,5041;0,1945
+25;ERA5-Land;Brasil sem Manaus;5 ou mais;2;2;2;3,7318;2,3244
+25;ERA5-Land;Brasil sem Manaus;7 ou mais;1;1;1;0,3489;0,1203
+25;ERA5-Land;Brasil sem Manaus;7 ou mais;1;1;2;3,006;1,7402
+25;ERA5-Land;Brasil sem Manaus;7 ou mais;1;2;1;0,2857;0,0996
+25;ERA5-Land;Brasil sem Manaus;7 ou mais;1;2;2;2,6671;1,6619
+25;ERA5-Land;Brasil sem Manaus;7 ou mais;2;1;1;0,3011;0,1203
+25;ERA5-Land;Brasil sem Manaus;7 ou mais;2;1;2;2,7334;1,7402
+25;ERA5-Land;Brasil sem Manaus;7 ou mais;2;2;1;0,2949;0,0996
+25;ERA5-Land;Brasil sem Manaus;7 ou mais;2;2;2;2,8286;1,6619
+25;ERA5-Land;Brasil sem Manaus;10 ou mais;1;1;1;0,1892;0,0626
+25;ERA5-Land;Brasil sem Manaus;10 ou mais;1;1;2;2,285;1,1927
+25;ERA5-Land;Brasil sem Manaus;10 ou mais;1;2;1;0,1596;0,0468
+25;ERA5-Land;Brasil sem Manaus;10 ou mais;1;2;2;1,9261;1,1258
+25;ERA5-Land;Brasil sem Manaus;10 ou mais;2;1;1;0,1638;0,0626
+25;ERA5-Land;Brasil sem Manaus;10 ou mais;2;1;2;1,9745;1,1927
+25;ERA5-Land;Brasil sem Manaus;10 ou mais;2;2;1;0,1618;0,0468
+25;ERA5-Land;Brasil sem Manaus;10 ou mais;2;2;2;2,0093;1,1258
+25;ERA5-Land;Brasil sem Manaus;14 ou mais;1;1;1;0,0798;0,0346
+25;ERA5-Land;Brasil sem Manaus;14 ou mais;1;1;2;1,69;0,8095
+25;ERA5-Land;Brasil sem Manaus;14 ou mais;1;2;1;0,0823;0,0221
+25;ERA5-Land;Brasil sem Manaus;14 ou mais;1;2;2;1,3435;0,7436
+25;ERA5-Land;Brasil sem Manaus;14 ou mais;2;1;1;0,0873;0,0346
+25;ERA5-Land;Brasil sem Manaus;14 ou mais;2;1;2;1,356;0,8095
+25;ERA5-Land;Brasil sem Manaus;14 ou mais;2;2;1;0,0578;0,0221
+25;ERA5-Land;Brasil sem Manaus;14 ou mais;2;2;2;1,3777;0,7436
+25;ERA5-Land;Norte sem Manaus;maior sequência;1;1;1;0,8201;0,5089
+25;ERA5-Land;Norte sem Manaus;maior sequência;1;1;2;3,755;2,5303
+25;ERA5-Land;Norte sem Manaus;maior sequência;1;2;1;0,749;0,5241
+25;ERA5-Land;Norte sem Manaus;maior sequência;1;2;2;3,6234;2,6507
+25;ERA5-Land;Norte sem Manaus;maior sequência;2;1;1;0,7232;0,5089
+25;ERA5-Land;Norte sem Manaus;maior sequência;2;1;2;3,3434;2,5303
+25;ERA5-Land;Norte sem Manaus;maior sequência;2;2;1;0,7795;0,5241
+25;ERA5-Land;Norte sem Manaus;maior sequência;2;2;2;3,7508;2,6507
+25;ERA5-Land;Norte sem Manaus;5 ou mais;1;1;1;1,0127;0,3538
+25;ERA5-Land;Norte sem Manaus;5 ou mais;1;1;2;8,5598;4,9816
+25;ERA5-Land;Norte sem Manaus;5 ou mais;1;2;1;0,7687;0,3485
+25;ERA5-Land;Norte sem Manaus;5 ou mais;1;2;2;8,0823;5,3381
+25;ERA5-Land;Norte sem Manaus;5 ou mais;2;1;1;0,7974;0,3538
+25;ERA5-Land;Norte sem Manaus;5 ou mais;2;1;2;7,6853;4,9816
+25;ERA5-Land;Norte sem Manaus;5 ou mais;2;2;1;0,7678;0,3485
+25;ERA5-Land;Norte sem Manaus;5 ou mais;2;2;2;8,4646;5,3381
+25;ERA5-Land;Norte sem Manaus;7 ou mais;1;1;1;0,6794;0,1877
+25;ERA5-Land;Norte sem Manaus;7 ou mais;1;1;2;6,6585;3,4722
+25;ERA5-Land;Norte sem Manaus;7 ou mais;1;2;1;0,4969;0,2091
+25;ERA5-Land;Norte sem Manaus;7 ou mais;1;2;2;6,2162;3,8473
+25;ERA5-Land;Norte sem Manaus;7 ou mais;2;1;1;0,4736;0,1877
+25;ERA5-Land;Norte sem Manaus;7 ou mais;2;1;2;5,6843;3,4722
+25;ERA5-Land;Norte sem Manaus;7 ou mais;2;2;1;0,4636;0,2091
+25;ERA5-Land;Norte sem Manaus;7 ou mais;2;2;2;6,5375;3,8473
+25;ERA5-Land;Norte sem Manaus;10 ou mais;1;1;1;0,4324;0,0932
+25;ERA5-Land;Norte sem Manaus;10 ou mais;1;1;2;4,9316;2,3046
+25;ERA5-Land;Norte sem Manaus;10 ou mais;1;2;1;0,3136;0,1288
+25;ERA5-Land;Norte sem Manaus;10 ou mais;1;2;2;4,5191;2,6568
+25;ERA5-Land;Norte sem Manaus;10 ou mais;2;1;1;0,2687;0,0932
+25;ERA5-Land;Norte sem Manaus;10 ou mais;2;1;2;3,9745;2,3046
+25;ERA5-Land;Norte sem Manaus;10 ou mais;2;2;1;0,3307;0,1288
+25;ERA5-Land;Norte sem Manaus;10 ou mais;2;2;2;4,771;2,6568
+25;ERA5-Land;Norte sem Manaus;14 ou mais;1;1;1;0,2124;0,0478
+25;ERA5-Land;Norte sem Manaus;14 ou mais;1;1;2;3,273;1,5291
+25;ERA5-Land;Norte sem Manaus;14 ou mais;1;2;1;0,193;0,0871
+25;ERA5-Land;Norte sem Manaus;14 ou mais;1;2;2;3,2134;1,8251
+25;ERA5-Land;Norte sem Manaus;14 ou mais;2;1;1;0,1359;0,0478
+25;ERA5-Land;Norte sem Manaus;14 ou mais;2;1;2;2,6006;1,5291
+25;ERA5-Land;Norte sem Manaus;14 ou mais;2;2;1;0,2286;0,0871
+25;ERA5-Land;Norte sem Manaus;14 ou mais;2;2;2;3,3964;1,8251
 25;ERA5-Land;Manaus;maior sequência;1;1;1;5,1833;3,2633
-25;ERA5-Land;Manaus;maior sequência;1;1;2;9,1171;5,477
-25;ERA5-Land;Manaus;maior sequência;1;2;1;4,4497;3,0771
-25;ERA5-Land;Manaus;maior sequência;1;2;2;9,6128;7,4679
-25;ERA5-Land;Manaus;maior sequência;2;1;1;4,5081;3,2633
-25;ERA5-Land;Manaus;maior sequência;2;1;2;7,9759;5,477
-25;ERA5-Land;Manaus;maior sequência;2;2;1;4,8809;3,0771
-25;ERA5-Land;Manaus;maior sequência;2;2;2;10,8013;7,4679
-25;ERA5-Land;Manaus;5 ou mais;1;1;1;9,3549;3,9881
-25;ERA5-Land;Manaus;5 ou mais;1;1;2;23,2952;11,8503
-25;ERA5-Land;Manaus;5 ou mais;1;2;1;8,8382;5,2465
-25;ERA5-Land;Manaus;5 ou mais;1;2;2;23,999;16,5506
-25;ERA5-Land;Manaus;5 ou mais;2;1;1;7,4483;3,9881
-25;ERA5-Land;Manaus;5 ou mais;2;1;2;21,1103;11,8503
-25;ERA5-Land;Manaus;5 ou mais;2;2;1;9,9192;5,2465
-25;ERA5-Land;Manaus;5 ou mais;2;2;2;26,6603;16,5506
-25;ERA5-Land;Manaus;7 ou mais;1;1;1;6,8189;2,469
-25;ERA5-Land;Manaus;7 ou mais;1;1;2;17,8693;7,533
-25;ERA5-Land;Manaus;7 ou mais;1;2;1;6,3553;3,3349
-25;ERA5-Land;Manaus;7 ou mais;1;2;2;18,8299;12,1511
-25;ERA5-Land;Manaus;7 ou mais;2;1;1;4,8284;2,469
-25;ERA5-Land;Manaus;7 ou mais;2;1;2;14,8097;7,533
-25;ERA5-Land;Manaus;7 ou mais;2;2;1;7,4623;3,3349
-25;ERA5-Land;Manaus;7 ou mais;2;2;2;21,1248;12,1511
+25;ERA5-Land;Manaus;maior sequência;1;1;2;8,8976;5,4637
+25;ERA5-Land;Manaus;maior sequência;1;2;1;4,4799;3,0842
+25;ERA5-Land;Manaus;maior sequência;1;2;2;9,457;7,2322
+25;ERA5-Land;Manaus;maior sequência;2;1;1;4,5396;3,2633
+25;ERA5-Land;Manaus;maior sequência;2;1;2;8,0048;5,4637
+25;ERA5-Land;Manaus;maior sequência;2;2;1;5,0164;3,0842
+25;ERA5-Land;Manaus;maior sequência;2;2;2;10,8505;7,2322
+25;ERA5-Land;Manaus;5 ou mais;1;1;1;9,355;3,988
+25;ERA5-Land;Manaus;5 ou mais;1;1;2;23,336;11,7584
+25;ERA5-Land;Manaus;5 ou mais;1;2;1;8,8676;5,2859
+25;ERA5-Land;Manaus;5 ou mais;1;2;2;23,9029;16,5468
+25;ERA5-Land;Manaus;5 ou mais;2;1;1;7,52;3,988
+25;ERA5-Land;Manaus;5 ou mais;2;1;2;21,0978;11,7584
+25;ERA5-Land;Manaus;5 ou mais;2;2;1;10,0028;5,2859
+25;ERA5-Land;Manaus;5 ou mais;2;2;2;26,6915;16,5468
+25;ERA5-Land;Manaus;7 ou mais;1;1;1;6,8189;2,4689
+25;ERA5-Land;Manaus;7 ou mais;1;1;2;17,9208;7,4749
+25;ERA5-Land;Manaus;7 ou mais;1;2;1;6,3545;3,3431
+25;ERA5-Land;Manaus;7 ou mais;1;2;2;18,6903;12,1498
+25;ERA5-Land;Manaus;7 ou mais;2;1;1;4,8927;2,4689
+25;ERA5-Land;Manaus;7 ou mais;2;1;2;14,8628;7,4749
+25;ERA5-Land;Manaus;7 ou mais;2;2;1;7,6075;3,3431
+25;ERA5-Land;Manaus;7 ou mais;2;2;2;21,2954;12,1498
 25;ERA5-Land;Manaus;10 ou mais;1;1;1;4,5315;1,5214
-25;ERA5-Land;Manaus;10 ou mais;1;1;2;12,4843;4,4359
-25;ERA5-Land;Manaus;10 ou mais;1;2;1;4,1402;1,9138
-25;ERA5-Land;Manaus;10 ou mais;1;2;2;14,0711;8,4427
-25;ERA5-Land;Manaus;10 ou mais;2;1;1;2,8881;1,5214
-25;ERA5-Land;Manaus;10 ou mais;2;1;2;9,6597;4,4359
-25;ERA5-Land;Manaus;10 ou mais;2;2;1;5,0253;1,9138
-25;ERA5-Land;Manaus;10 ou mais;2;2;2;16,0766;8,4427
+25;ERA5-Land;Manaus;10 ou mais;1;1;2;12,4412;4,4256
+25;ERA5-Land;Manaus;10 ou mais;1;2;1;4,0921;1,8779
+25;ERA5-Land;Manaus;10 ou mais;1;2;2;13,9276;8,3883
+25;ERA5-Land;Manaus;10 ou mais;2;1;1;2,9301;1,5214
+25;ERA5-Land;Manaus;10 ou mais;2;1;2;9,7065;4,4256
+25;ERA5-Land;Manaus;10 ou mais;2;2;1;5,1526;1,8779
+25;ERA5-Land;Manaus;10 ou mais;2;2;2;16,4083;8,3883
 25;ERA5-Land;Manaus;14 ou mais;1;1;1;2,0349;1,0103
-25;ERA5-Land;Manaus;14 ou mais;1;1;2;6,464;2,5569
-25;ERA5-Land;Manaus;14 ou mais;1;2;1;2,363;1,0165
-25;ERA5-Land;Manaus;14 ou mais;1;2;2;9,1192;5,6903
-25;ERA5-Land;Manaus;14 ou mais;2;1;1;1,6815;1,0103
-25;ERA5-Land;Manaus;14 ou mais;2;1;2;5,6605;2,5569
-25;ERA5-Land;Manaus;14 ou mais;2;2;1;3,1276;1,0165
-25;ERA5-Land;Manaus;14 ou mais;2;2;2;11,2978;5,6903
-20;ERA5-Land;Brasil;maior sequência;1;1;1;90,0022;84,5311
-20;ERA5-Land;Brasil;maior sequência;1;1;2;105,0222;98,9733
-20;ERA5-Land;Brasil;maior sequência;1;2;1;88,5613;84,3912
-20;ERA5-Land;Brasil;maior sequência;1;2;2;104,2738;99,6539
-20;ERA5-Land;Brasil;maior sequência;2;1;1;88,7436;84,5311
-20;ERA5-Land;Brasil;maior sequência;2;1;2;103,7176;98,9733
-20;ERA5-Land;Brasil;maior sequência;2;2;1;89,4683;84,3912
-20;ERA5-Land;Brasil;maior sequência;2;2;2;105,5353;99,6539
-20;ERA5-Land;Brasil;5 ou mais;1;1;1;127,667;115,7078
-20;ERA5-Land;Brasil;5 ou mais;1;1;2;146,3064;132,3371
-20;ERA5-Land;Brasil;5 ou mais;1;2;1;126,2018;115,8867
-20;ERA5-Land;Brasil;5 ou mais;1;2;2;145,1083;133,0137
-20;ERA5-Land;Brasil;5 ou mais;2;1;1;125,8281;115,7078
-20;ERA5-Land;Brasil;5 ou mais;2;1;2;144,4685;132,3371
-20;ERA5-Land;Brasil;5 ou mais;2;2;1;127,3036;115,8867
-20;ERA5-Land;Brasil;5 ou mais;2;2;2;146,5113;133,0137
-20;ERA5-Land;Brasil;7 ou mais;1;1;1;121,5599;109,4452
-20;ERA5-Land;Brasil;7 ou mais;1;1;2;139,4487;125,3454
-20;ERA5-Land;Brasil;7 ou mais;1;2;1;119,9628;109,6882
-20;ERA5-Land;Brasil;7 ou mais;1;2;2;138,1212;126,0919
-20;ERA5-Land;Brasil;7 ou mais;2;1;1;119,5723;109,4452
-20;ERA5-Land;Brasil;7 ou mais;2;1;2;137,394;125,3454
-20;ERA5-Land;Brasil;7 ou mais;2;2;1;121,2477;109,6882
-20;ERA5-Land;Brasil;7 ou mais;2;2;2;139,789;126,0919
-20;ERA5-Land;Brasil;10 ou mais;1;1;1;114,7514;103,3228
-20;ERA5-Land;Brasil;10 ou mais;1;1;2;131,5735;118,5998
-20;ERA5-Land;Brasil;10 ou mais;1;2;1;113,0016;103,626
-20;ERA5-Land;Brasil;10 ou mais;1;2;2;130,2874;119,4045
-20;ERA5-Land;Brasil;10 ou mais;2;1;1;112,4958;103,3228
-20;ERA5-Land;Brasil;10 ou mais;2;1;2;129,3675;118,5998
-20;ERA5-Land;Brasil;10 ou mais;2;2;1;114,2;103,626
-20;ERA5-Land;Brasil;10 ou mais;2;2;2;131,88;119,4045
-20;ERA5-Land;Brasil;14 ou mais;1;1;1;108,3194;98,0848
-20;ERA5-Land;Brasil;14 ou mais;1;1;2;124,3129;112,9255
-20;ERA5-Land;Brasil;14 ou mais;1;2;1;106,6433;98,4017
-20;ERA5-Land;Brasil;14 ou mais;1;2;2;123,0982;113,7507
-20;ERA5-Land;Brasil;14 ou mais;2;1;1;105,9934;98,0848
-20;ERA5-Land;Brasil;14 ou mais;2;1;2;121,9374;112,9255
-20;ERA5-Land;Brasil;14 ou mais;2;2;1;107,7926;98,4017
-20;ERA5-Land;Brasil;14 ou mais;2;2;2;124,5657;113,7507
-20;ERA5-Land;Norte;maior sequência;1;1;1;286,7725;283,3293
-20;ERA5-Land;Norte;maior sequência;1;1;2;311,7575;308,407
-20;ERA5-Land;Norte;maior sequência;1;2;1;281,2619;279,2343
-20;ERA5-Land;Norte;maior sequência;1;2;2;309,9785;307,6975
-20;ERA5-Land;Norte;maior sequência;2;1;1;285,4336;283,3293
-20;ERA5-Land;Norte;maior sequência;2;1;2;310,5261;308,407
-20;ERA5-Land;Norte;maior sequência;2;2;1;282,3158;279,2343
-20;ERA5-Land;Norte;maior sequência;2;2;2;311,5234;307,6975
-20;ERA5-Land;Norte;5 ou mais;1;1;1;328,6038;321,9532
-20;ERA5-Land;Norte;5 ou mais;1;1;2;343,9255;338,8664
-20;ERA5-Land;Norte;5 ou mais;1;2;1;327,3751;321,4248
-20;ERA5-Land;Norte;5 ou mais;1;2;2;342,949;338,4711
-20;ERA5-Land;Norte;5 ou mais;2;1;1;327,6211;321,9532
-20;ERA5-Land;Norte;5 ou mais;2;1;2;343,2022;338,8664
-20;ERA5-Land;Norte;5 ou mais;2;2;1;327,8847;321,4248
-20;ERA5-Land;Norte;5 ou mais;2;2;2;343,5865;338,4711
-20;ERA5-Land;Norte;7 ou mais;1;1;1;324,8373;316,9862
-20;ERA5-Land;Norte;7 ou mais;1;1;2;341,5672;335,3613
-20;ERA5-Land;Norte;7 ou mais;1;2;1;323,1175;316,3703
-20;ERA5-Land;Norte;7 ou mais;1;2;2;340,188;334,9177
-20;ERA5-Land;Norte;7 ou mais;2;1;1;323,5106;316,9862
-20;ERA5-Land;Norte;7 ou mais;2;1;2;340,5909;335,3613
-20;ERA5-Land;Norte;7 ou mais;2;2;1;323,8868;316,3703
-20;ERA5-Land;Norte;7 ou mais;2;2;2;341,1774;334,9177
-20;ERA5-Land;Norte;10 ou mais;1;1;1;320,4827;311,5611
-20;ERA5-Land;Norte;10 ou mais;1;1;2;338,6127;331,3955
-20;ERA5-Land;Norte;10 ou mais;1;2;1;318,1194;310,827
-20;ERA5-Land;Norte;10 ou mais;1;2;2;336,9176;330,9608
-20;ERA5-Land;Norte;10 ou mais;2;1;1;318,4383;311,5611
-20;ERA5-Land;Norte;10 ou mais;2;1;2;337,0899;331,3955
-20;ERA5-Land;Norte;10 ou mais;2;2;1;319,0069;310,827
-20;ERA5-Land;Norte;10 ou mais;2;2;2;337,899;330,9608
-20;ERA5-Land;Norte;14 ou mais;1;1;1;315,4578;306,5039
-20;ERA5-Land;Norte;14 ou mais;1;1;2;335,3857;327,5861
-20;ERA5-Land;Norte;14 ou mais;1;2;1;312,7662;305,5881
-20;ERA5-Land;Norte;14 ou mais;1;2;2;333,186;327,1872
-20;ERA5-Land;Norte;14 ou mais;2;1;1;313,1147;306,5039
-20;ERA5-Land;Norte;14 ou mais;2;1;2;333,091;327,5861
-20;ERA5-Land;Norte;14 ou mais;2;2;1;313,5936;305,5881
-20;ERA5-Land;Norte;14 ou mais;2;2;2;334,185;327,1872
-20;ERA5-Land;Nordeste;maior sequência;1;1;1;185,749;179,0024
-20;ERA5-Land;Nordeste;maior sequência;1;1;2;215,8947;209,4976
-20;ERA5-Land;Nordeste;maior sequência;1;2;1;185,3131;179,7194
-20;ERA5-Land;Nordeste;maior sequência;1;2;2;215,91;210,4929
-20;ERA5-Land;Nordeste;maior sequência;2;1;1;184,6715;179,0024
-20;ERA5-Land;Nordeste;maior sequência;2;1;2;214,9835;209,4976
-20;ERA5-Land;Nordeste;maior sequência;2;2;1;186,7865;179,7194
-20;ERA5-Land;Nordeste;maior sequência;2;2;2;217,1137;210,4929
-20;ERA5-Land;Nordeste;5 ou mais;1;1;1;253,8024;243,9953
-20;ERA5-Land;Nordeste;5 ou mais;1;1;2;276,7102;268,9984
-20;ERA5-Land;Nordeste;5 ou mais;1;2;1;252,2719;243,5112
-20;ERA5-Land;Nordeste;5 ou mais;1;2;2;275,8075;268,9579
-20;ERA5-Land;Nordeste;5 ou mais;2;1;1;252,5677;243,9953
-20;ERA5-Land;Nordeste;5 ou mais;2;1;2;275,8453;268,9984
-20;ERA5-Land;Nordeste;5 ou mais;2;2;1;253,1454;243,5112
-20;ERA5-Land;Nordeste;5 ou mais;2;2;2;276,5048;268,9579
-20;ERA5-Land;Nordeste;7 ou mais;1;1;1;245,8994;234,8039
-20;ERA5-Land;Nordeste;7 ou mais;1;1;2;270,2654;261,3184
-20;ERA5-Land;Nordeste;7 ou mais;1;2;1;244,0669;234,2303
-20;ERA5-Land;Nordeste;7 ou mais;1;2;2;269,1831;261,3756
-20;ERA5-Land;Nordeste;7 ou mais;2;1;1;244,2217;234,8039
-20;ERA5-Land;Nordeste;7 ou mais;2;1;2;269,054;261,3184
-20;ERA5-Land;Nordeste;7 ou mais;2;2;1;244,9399;234,2303
-20;ERA5-Land;Nordeste;7 ou mais;2;2;2;269,9131;261,3756
-20;ERA5-Land;Nordeste;10 ou mais;1;1;1;236,5682;224,8166
-20;ERA5-Land;Nordeste;10 ou mais;1;1;2;262,1076;252,6737
-20;ERA5-Land;Nordeste;10 ou mais;1;2;1;234,1422;224,2335
-20;ERA5-Land;Nordeste;10 ou mais;1;2;2;260,8401;252,8543
-20;ERA5-Land;Nordeste;10 ou mais;2;1;1;234,4392;224,8166
-20;ERA5-Land;Nordeste;10 ou mais;2;1;2;260,7209;252,6737
-20;ERA5-Land;Nordeste;10 ou mais;2;2;1;235,1983;224,2335
-20;ERA5-Land;Nordeste;10 ou mais;2;2;2;261,8261;252,8543
-20;ERA5-Land;Nordeste;14 ou mais;1;1;1;227,2567;215,413
-20;ERA5-Land;Nordeste;14 ou mais;1;1;2;254,1321;244,3065
-20;ERA5-Land;Nordeste;14 ou mais;1;2;1;224,8903;214,9362
-20;ERA5-Land;Nordeste;14 ou mais;1;2;2;252,8414;244,6081
-20;ERA5-Land;Nordeste;14 ou mais;2;1;1;224,9117;215,413
-20;ERA5-Land;Nordeste;14 ou mais;2;1;2;252,393;244,3065
-20;ERA5-Land;Nordeste;14 ou mais;2;2;1;226,1103;214,9362
-20;ERA5-Land;Nordeste;14 ou mais;2;2;2;253,6719;244,6081
-20;ERA5-Land;Centro-Oeste;maior sequência;1;1;1;36,4269;31,3813
-20;ERA5-Land;Centro-Oeste;maior sequência;1;1;2;54,8971;48,1953
-20;ERA5-Land;Centro-Oeste;maior sequência;1;2;1;35,7999;32,5338
-20;ERA5-Land;Centro-Oeste;maior sequência;1;2;2;55,6733;51,2607
-20;ERA5-Land;Centro-Oeste;maior sequência;2;1;1;34,7574;31,3813
-20;ERA5-Land;Centro-Oeste;maior sequência;2;1;2;52,7591;48,1953
-20;ERA5-Land;Centro-Oeste;maior sequência;2;2;1;36,8099;32,5338
-20;ERA5-Land;Centro-Oeste;maior sequência;2;2;2;58,0229;51,2607
-20;ERA5-Land;Centro-Oeste;5 ou mais;1;1;1;77,0874;62,1306
-20;ERA5-Land;Centro-Oeste;5 ou mais;1;1;2;115,058;96,4321
-20;ERA5-Land;Centro-Oeste;5 ou mais;1;2;1;75,5748;63,2891
-20;ERA5-Land;Centro-Oeste;5 ou mais;1;2;2;113,4969;97,6901
-20;ERA5-Land;Centro-Oeste;5 ou mais;2;1;1;74,2193;62,1306
-20;ERA5-Land;Centro-Oeste;5 ou mais;2;1;2;112,2111;96,4321
-20;ERA5-Land;Centro-Oeste;5 ou mais;2;2;1;76,4438;63,2891
-20;ERA5-Land;Centro-Oeste;5 ou mais;2;2;2;115,0267;97,6901
-20;ERA5-Land;Centro-Oeste;7 ou mais;1;1;1;70,004;54,6713
-20;ERA5-Land;Centro-Oeste;7 ou mais;1;1;2;106,3725;85,989
-20;ERA5-Land;Centro-Oeste;7 ou mais;1;2;1;68,6431;56,1384
-20;ERA5-Land;Centro-Oeste;7 ou mais;1;2;2;104,6487;87,7122
-20;ERA5-Land;Centro-Oeste;7 ou mais;2;1;1;67,1558;54,6713
-20;ERA5-Land;Centro-Oeste;7 ou mais;2;1;2;102,8314;85,989
-20;ERA5-Land;Centro-Oeste;7 ou mais;2;2;1;70,0609;56,1384
-20;ERA5-Land;Centro-Oeste;7 ou mais;2;2;2;106,7937;87,7122
-20;ERA5-Land;Centro-Oeste;10 ou mais;1;1;1;62,3619;47,5935
-20;ERA5-Land;Centro-Oeste;10 ou mais;1;1;2;96,1055;75,7017
-20;ERA5-Land;Centro-Oeste;10 ou mais;1;2;1;60,9577;49,2146
-20;ERA5-Land;Centro-Oeste;10 ou mais;1;2;2;94,3739;77,7661
-20;ERA5-Land;Centro-Oeste;10 ou mais;2;1;1;59,2387;47,5935
-20;ERA5-Land;Centro-Oeste;10 ou mais;2;1;2;92,1705;75,7017
-20;ERA5-Land;Centro-Oeste;10 ou mais;2;2;1;62,6052;49,2146
-20;ERA5-Land;Centro-Oeste;10 ou mais;2;2;2;97,1105;77,7661
-20;ERA5-Land;Centro-Oeste;14 ou mais;1;1;1;54,8084;41,7403
-20;ERA5-Land;Centro-Oeste;14 ou mais;1;1;2;85,5352;67,0507
-20;ERA5-Land;Centro-Oeste;14 ou mais;1;2;1;53,8331;43,3553
-20;ERA5-Land;Centro-Oeste;14 ou mais;1;2;2;84,322;69,3021
-20;ERA5-Land;Centro-Oeste;14 ou mais;2;1;1;51,6289;41,7403
-20;ERA5-Land;Centro-Oeste;14 ou mais;2;1;2;81,478;67,0507
-20;ERA5-Land;Centro-Oeste;14 ou mais;2;2;1;55,4227;43,3553
-20;ERA5-Land;Centro-Oeste;14 ou mais;2;2;2;87,4272;69,3021
-20;ERA5-Land;Sudeste;maior sequência;1;1;1;25,7769;20,2954
-20;ERA5-Land;Sudeste;maior sequência;1;1;2;32,9861;26,2453
-20;ERA5-Land;Sudeste;maior sequência;1;2;1;23,8894;19,9434
-20;ERA5-Land;Sudeste;maior sequência;1;2;2;31,3922;26,583
-20;ERA5-Land;Sudeste;maior sequência;2;1;1;24,2438;20,2954
-20;ERA5-Land;Sudeste;maior sequência;2;1;2;31,1562;26,2453
-20;ERA5-Land;Sudeste;maior sequência;2;2;1;24,4749;19,9434
-20;ERA5-Land;Sudeste;maior sequência;2;2;2;32,4412;26,583
-20;ERA5-Land;Sudeste;5 ou mais;1;1;1;48,7229;35,9829
-20;ERA5-Land;Sudeste;5 ou mais;1;1;2;65,0971;47,5478
-20;ERA5-Land;Sudeste;5 ou mais;1;2;1;47,1446;36,3034
-20;ERA5-Land;Sudeste;5 ou mais;1;2;2;63,8655;48,7065
-20;ERA5-Land;Sudeste;5 ou mais;2;1;1;46,6436;35,9829
-20;ERA5-Land;Sudeste;5 ou mais;2;1;2;62,9986;47,5478
-20;ERA5-Land;Sudeste;5 ou mais;2;2;1;48,4723;36,3034
-20;ERA5-Land;Sudeste;5 ou mais;2;2;2;65,8724;48,7065
-20;ERA5-Land;Sudeste;7 ou mais;1;1;1;43,4586;31,2583
-20;ERA5-Land;Sudeste;7 ou mais;1;1;2;57,6241;40,8
-20;ERA5-Land;Sudeste;7 ou mais;1;2;1;41,8419;31,7303
-20;ERA5-Land;Sudeste;7 ou mais;1;2;2;56,2475;41,9596
-20;ERA5-Land;Sudeste;7 ou mais;2;1;1;41,3449;31,2583
-20;ERA5-Land;Sudeste;7 ou mais;2;1;2;55,2585;40,8
-20;ERA5-Land;Sudeste;7 ou mais;2;2;1;43,2951;31,7303
-20;ERA5-Land;Sudeste;7 ou mais;2;2;2;58,4319;41,9596
-20;ERA5-Land;Sudeste;10 ou mais;1;1;1;37,9617;27,0228
-20;ERA5-Land;Sudeste;10 ou mais;1;1;2;49,5272;34,944
-20;ERA5-Land;Sudeste;10 ou mais;1;2;1;36,3565;27,6468
-20;ERA5-Land;Sudeste;10 ou mais;1;2;2;48,2394;36,093
-20;ERA5-Land;Sudeste;10 ou mais;2;1;1;35,6309;27,0228
-20;ERA5-Land;Sudeste;10 ou mais;2;1;2;46,9696;34,944
-20;ERA5-Land;Sudeste;10 ou mais;2;2;1;37,4907;27,6468
-20;ERA5-Land;Sudeste;10 ou mais;2;2;2;50,0277;36,093
-20;ERA5-Land;Sudeste;14 ou mais;1;1;1;33,153;23,6845
-20;ERA5-Land;Sudeste;14 ou mais;1;1;2;42,6311;30,5212
-20;ERA5-Land;Sudeste;14 ou mais;1;2;1;31,7088;24,3599
-20;ERA5-Land;Sudeste;14 ou mais;1;2;2;41,4411;31,6231
-20;ERA5-Land;Sudeste;14 ou mais;2;1;1;30,8193;23,6845
-20;ERA5-Land;Sudeste;14 ou mais;2;1;2;39,9459;30,5212
-20;ERA5-Land;Sudeste;14 ou mais;2;2;1;32,7579;24,3599
-20;ERA5-Land;Sudeste;14 ou mais;2;2;2;43,0805;31,6231
-20;ERA5-Land;Sul;maior sequência;1;1;1;12,31;7,7906
-20;ERA5-Land;Sul;maior sequência;1;1;2;14,1947;9,534
-20;ERA5-Land;Sul;maior sequência;1;2;1;12,215;8,2759
-20;ERA5-Land;Sul;maior sequência;1;2;2;14,2157;10,1196
-20;ERA5-Land;Sul;maior sequência;2;1;1;11,7693;7,7906
-20;ERA5-Land;Sul;maior sequência;2;1;2;14,0714;9,534
-20;ERA5-Land;Sul;maior sequência;2;2;1;12,858;8,2759
-20;ERA5-Land;Sul;maior sequência;2;2;2;15,4284;10,1196
-20;ERA5-Land;Sul;5 ou mais;1;1;1;32,1546;17,0337
-20;ERA5-Land;Sul;5 ou mais;1;1;2;40,8232;22,9436
-20;ERA5-Land;Sul;5 ou mais;1;2;1;31,0178;17,8981
-20;ERA5-Land;Sul;5 ou mais;1;2;2;39,2492;23,8681
-20;ERA5-Land;Sul;5 ou mais;2;1;1;29,9577;17,0337
-20;ERA5-Land;Sul;5 ou mais;2;1;2;37,85;22,9436
-20;ERA5-Land;Sul;5 ou mais;2;2;1;32,3659;17,8981
-20;ERA5-Land;Sul;5 ou mais;2;2;2;40,6041;23,8681
-20;ERA5-Land;Sul;7 ou mais;1;1;1;26,1132;11,6605
-20;ERA5-Land;Sul;7 ou mais;1;1;2;33,3423;16,3748
-20;ERA5-Land;Sul;7 ou mais;1;2;1;24,944;12,5775
-20;ERA5-Land;Sul;7 ou mais;1;2;2;31,9517;17,3677
-20;ERA5-Land;Sul;7 ou mais;2;1;1;24,0022;11,6605
-20;ERA5-Land;Sul;7 ou mais;2;1;2;30,8124;16,3748
-20;ERA5-Land;Sul;7 ou mais;2;2;1;26,7304;12,5775
-20;ERA5-Land;Sul;7 ou mais;2;2;2;34,0011;17,3677
-20;ERA5-Land;Sul;10 ou mais;1;1;1;19,2255;7,3637
-20;ERA5-Land;Sul;10 ou mais;1;1;2;25,061;10,8926
-20;ERA5-Land;Sul;10 ou mais;1;2;1;18,4682;8,2602
-20;ERA5-Land;Sul;10 ou mais;1;2;2;24,2253;11,8938
-20;ERA5-Land;Sul;10 ou mais;2;1;1;17,3016;7,3637
-20;ERA5-Land;Sul;10 ou mais;2;1;2;22,9002;10,8926
-20;ERA5-Land;Sul;10 ou mais;2;2;1;20,0443;8,2602
-20;ERA5-Land;Sul;10 ou mais;2;2;2;26,1028;11,8938
-20;ERA5-Land;Sul;14 ou mais;1;1;1;13,2464;4,5781
-20;ERA5-Land;Sul;14 ou mais;1;1;2;17,5365;7,1278
-20;ERA5-Land;Sul;14 ou mais;1;2;1;12,3806;5,3365
-20;ERA5-Land;Sul;14 ou mais;1;2;2;16,9608;8,0578
-20;ERA5-Land;Sul;14 ou mais;2;1;1;11,4506;4,5781
-20;ERA5-Land;Sul;14 ou mais;2;1;2;15,7451;7,1278
-20;ERA5-Land;Sul;14 ou mais;2;2;1;13,6318;5,3365
-20;ERA5-Land;Sul;14 ou mais;2;2;2;18,4845;8,0578
-20;ERA5-Land;Brasil sem Manaus;maior sequência;1;1;1;87,2562;81,7362
-20;ERA5-Land;Brasil sem Manaus;maior sequência;1;1;2;102,3621;96,2517
-20;ERA5-Land;Brasil sem Manaus;maior sequência;1;2;1;85,8954;81,683
-20;ERA5-Land;Brasil sem Manaus;maior sequência;1;2;2;101,6296;96,9621
-20;ERA5-Land;Brasil sem Manaus;maior sequência;2;1;1;85,9866;81,7362
-20;ERA5-Land;Brasil sem Manaus;maior sequência;2;1;2;101,0443;96,2517
-20;ERA5-Land;Brasil sem Manaus;maior sequência;2;2;1;86,8221;81,683
-20;ERA5-Land;Brasil sem Manaus;maior sequência;2;2;2;102,9004;96,9621
-20;ERA5-Land;Brasil sem Manaus;5 ou mais;1;1;1;125,2435;113,1674
-20;ERA5-Land;Brasil sem Manaus;5 ou mais;1;1;2;144,0605;129,9472
-20;ERA5-Land;Brasil sem Manaus;5 ou mais;1;2;1;123,7658;113,3463
-20;ERA5-Land;Brasil sem Manaus;5 ou mais;1;2;2;142,8494;130,6306
-20;ERA5-Land;Brasil sem Manaus;5 ou mais;2;1;1;123,3901;113,1674
-20;ERA5-Land;Brasil sem Manaus;5 ou mais;2;1;2;142,2031;129,9472
-20;ERA5-Land;Brasil sem Manaus;5 ou mais;2;2;1;124,8781;113,3463
-20;ERA5-Land;Brasil sem Manaus;5 ou mais;2;2;2;144,2667;130,6306
-20;ERA5-Land;Brasil sem Manaus;7 ou mais;1;1;1;119,0765;106,8455
-20;ERA5-Land;Brasil sem Manaus;7 ou mais;1;1;2;137,1324;122,8839
-20;ERA5-Land;Brasil sem Manaus;7 ou mais;1;2;1;117,4665;107,0894
-20;ERA5-Land;Brasil sem Manaus;7 ou mais;1;2;2;135,7906;123,6378
-20;ERA5-Land;Brasil sem Manaus;7 ou mais;2;1;1;117,0733;106,8455
-20;ERA5-Land;Brasil sem Manaus;7 ou mais;2;1;2;135,0562;122,8839
-20;ERA5-Land;Brasil sem Manaus;7 ou mais;2;2;1;118,7633;107,0894
-20;ERA5-Land;Brasil sem Manaus;7 ou mais;2;2;2;137,4755;123,6378
-20;ERA5-Land;Brasil sem Manaus;10 ou mais;1;1;1;112,1999;100,6674
-20;ERA5-Land;Brasil sem Manaus;10 ou mais;1;1;2;129,1764;116,0694
-20;ERA5-Land;Brasil sem Manaus;10 ou mais;1;2;1;110,4379;100,9735
-20;ERA5-Land;Brasil sem Manaus;10 ou mais;1;2;2;127,8765;116,882
-20;ERA5-Land;Brasil sem Manaus;10 ou mais;2;1;1;109,9276;100,6674
-20;ERA5-Land;Brasil sem Manaus;10 ou mais;2;1;2;126,9474;116,0694
-20;ERA5-Land;Brasil sem Manaus;10 ou mais;2;2;1;111,6452;100,9735
-20;ERA5-Land;Brasil sem Manaus;10 ou mais;2;2;2;129,4854;116,882
-20;ERA5-Land;Brasil sem Manaus;14 ou mais;1;1;1;105,7025;95,3835
-20;ERA5-Land;Brasil sem Manaus;14 ou mais;1;1;2;121,8414;110,3374
-20;ERA5-Land;Brasil sem Manaus;14 ou mais;1;2;1;104,0206;95,707
-20;ERA5-Land;Brasil sem Manaus;14 ou mais;1;2;2;120,6137;111,1704
-20;ERA5-Land;Brasil sem Manaus;14 ou mais;2;1;1;103,3617;95,3835
-20;ERA5-Land;Brasil sem Manaus;14 ou mais;2;1;2;119,4419;110,3374
-20;ERA5-Land;Brasil sem Manaus;14 ou mais;2;2;1;105,1799;95,707
-20;ERA5-Land;Brasil sem Manaus;14 ou mais;2;2;2;122,0961;111,1704
-20;ERA5-Land;Norte sem Manaus;maior sequência;1;1;1;277,2371;273,425
-20;ERA5-Land;Norte sem Manaus;maior sequência;1;1;2;304,6968;300,9027
-20;ERA5-Land;Norte sem Manaus;maior sequência;1;2;1;272,2305;269,935
-20;ERA5-Land;Norte sem Manaus;maior sequência;1;2;2;302,9884;300,3973
-20;ERA5-Land;Norte sem Manaus;maior sequência;2;1;1;275,7419;273,425
-20;ERA5-Land;Norte sem Manaus;maior sequência;2;1;2;303,3025;300,9027
-20;ERA5-Land;Norte sem Manaus;maior sequência;2;2;1;273,5621;269,935
-20;ERA5-Land;Norte sem Manaus;maior sequência;2;2;2;304,6938;300,3973
-20;ERA5-Land;Norte sem Manaus;5 ou mais;1;1;1;323,8722;316,4009
-20;ERA5-Land;Norte sem Manaus;5 ou mais;1;1;2;341,0815;335,3319
-20;ERA5-Land;Norte sem Manaus;5 ou mais;1;2;1;322,5114;315,7773
-20;ERA5-Land;Norte sem Manaus;5 ou mais;1;2;2;339,9638;334,8817
-20;ERA5-Land;Norte sem Manaus;5 ou mais;2;1;1;322,8145;316,4009
-20;ERA5-Land;Norte sem Manaus;5 ou mais;2;1;2;340,2519;335,3319
-20;ERA5-Land;Norte sem Manaus;5 ou mais;2;2;1;323,0793;315,7773
-20;ERA5-Land;Norte sem Manaus;5 ou mais;2;2;2;340,6867;334,8817
-20;ERA5-Land;Norte sem Manaus;7 ou mais;1;1;1;319,6341;310,8304
-20;ERA5-Land;Norte sem Manaus;7 ou mais;1;1;2;338,4055;331,3564
-20;ERA5-Land;Norte sem Manaus;7 ou mais;1;2;1;317,7279;310,1084
-20;ERA5-Land;Norte sem Manaus;7 ou mais;1;2;2;336,8309;330,8502
-20;ERA5-Land;Norte sem Manaus;7 ou mais;2;1;1;318,1914;310,8304
-20;ERA5-Land;Norte sem Manaus;7 ou mais;2;1;2;337,292;331,3564
-20;ERA5-Land;Norte sem Manaus;7 ou mais;2;2;1;318,5845;310,1084
-20;ERA5-Land;Norte sem Manaus;7 ou mais;2;2;2;337,9535;330,8502
-20;ERA5-Land;Norte sem Manaus;10 ou mais;1;1;1;314,7157;304,7655
-20;ERA5-Land;Norte sem Manaus;10 ou mais;1;1;2;335,0533;326,8603
-20;ERA5-Land;Norte sem Manaus;10 ou mais;1;2;1;312,1085;303,9301
-20;ERA5-Land;Norte sem Manaus;10 ou mais;1;2;2;333,1212;326,3617
-20;ERA5-Land;Norte sem Manaus;10 ou mais;2;1;1;312,4805;304,7655
-20;ERA5-Land;Norte sem Manaus;10 ou mais;2;1;2;333,3197;326,8603
-20;ERA5-Land;Norte sem Manaus;10 ou mais;2;2;1;313,0712;303,9301
-20;ERA5-Land;Norte sem Manaus;10 ou mais;2;2;2;334,2338;326,3617
-20;ERA5-Land;Norte sem Manaus;14 ou mais;1;1;1;309,02;299,1297
-20;ERA5-Land;Norte sem Manaus;14 ou mais;1;1;2;331,3918;322,5438
-20;ERA5-Land;Norte sem Manaus;14 ou mais;1;2;1;306,1152;298,1335
-20;ERA5-Land;Norte sem Manaus;14 ou mais;1;2;2;328,8876;322,0824
-20;ERA5-Land;Norte sem Manaus;14 ou mais;2;1;1;306,4811;299,1297
-20;ERA5-Land;Norte sem Manaus;14 ou mais;2;1;2;328,7931;322,5438
-20;ERA5-Land;Norte sem Manaus;14 ou mais;2;2;1;307,0306;298,1335
-20;ERA5-Land;Norte sem Manaus;14 ou mais;2;2;2;330,0201;322,0824
-20;ERA5-Land;Manaus;maior sequência;1;1;1;357,3645;356,6517
-20;ERA5-Land;Manaus;maior sequência;1;1;2;364,0286;363,9621
-20;ERA5-Land;Manaus;maior sequência;1;2;1;348,1217;348,0778
-20;ERA5-Land;Manaus;maior sequência;1;2;2;361,7265;361,7415
-20;ERA5-Land;Manaus;maior sequência;2;1;1;357,1818;356,6517
+25;ERA5-Land;Manaus;14 ou mais;1;1;2;5,908;2,5762
+25;ERA5-Land;Manaus;14 ou mais;1;2;1;2,2997;0,9418
+25;ERA5-Land;Manaus;14 ou mais;1;2;2;9,0582;5,5256
+25;ERA5-Land;Manaus;14 ou mais;2;1;1;1,6616;1,0103
+25;ERA5-Land;Manaus;14 ou mais;2;1;2;5,6708;2,5762
+25;ERA5-Land;Manaus;14 ou mais;2;2;1;3,1999;0,9418
+25;ERA5-Land;Manaus;14 ou mais;2;2;2;11,3599;5,5256
+20;ERA5-Land;Brasil;maior sequência;1;1;1;90,0111;84,5373
+20;ERA5-Land;Brasil;maior sequência;1;1;2;104,9819;98,9403
+20;ERA5-Land;Brasil;maior sequência;1;2;1;88,5752;84,4052
+20;ERA5-Land;Brasil;maior sequência;1;2;2;104,2448;99,6282
+20;ERA5-Land;Brasil;maior sequência;2;1;1;88,7692;84,5373
+20;ERA5-Land;Brasil;maior sequência;2;1;2;103,6945;98,9403
+20;ERA5-Land;Brasil;maior sequência;2;2;1;89,5127;84,4052
+20;ERA5-Land;Brasil;maior sequência;2;2;2;105,5469;99,6282
+20;ERA5-Land;Brasil;5 ou mais;1;1;1;127,6814;115,7174
+20;ERA5-Land;Brasil;5 ou mais;1;1;2;146,1901;132,26
+20;ERA5-Land;Brasil;5 ou mais;1;2;1;126,2114;115,8907
+20;ERA5-Land;Brasil;5 ou mais;1;2;2;144,9739;132,9234
+20;ERA5-Land;Brasil;5 ou mais;2;1;1;125,905;115,7174
+20;ERA5-Land;Brasil;5 ou mais;2;1;2;144,4185;132,26
+20;ERA5-Land;Brasil;5 ou mais;2;2;1;127,4121;115,8907
+20;ERA5-Land;Brasil;5 ou mais;2;2;2;146,4943;132,9234
+20;ERA5-Land;Brasil;7 ou mais;1;1;1;121,5705;109,4522
+20;ERA5-Land;Brasil;7 ou mais;1;1;2;139,3555;125,2836
+20;ERA5-Land;Brasil;7 ou mais;1;2;1;119,9633;109,6891
+20;ERA5-Land;Brasil;7 ou mais;1;2;2;138,0106;126,0198
+20;ERA5-Land;Brasil;7 ou mais;2;1;1;119,6504;109,4522
+20;ERA5-Land;Brasil;7 ou mais;2;1;2;137,3727;125,2836
+20;ERA5-Land;Brasil;7 ou mais;2;2;1;121,3459;109,6891
+20;ERA5-Land;Brasil;7 ou mais;2;2;2;139,7923;126,0198
+20;ERA5-Land;Brasil;10 ou mais;1;1;1;114,7593;103,3277
+20;ERA5-Land;Brasil;10 ou mais;1;1;2;131,4979;118,5499
+20;ERA5-Land;Brasil;10 ou mais;1;2;1;113,0058;103,6234
+20;ERA5-Land;Brasil;10 ou mais;1;2;2;130,2062;119,3462
+20;ERA5-Land;Brasil;10 ou mais;2;1;1;112,5519;103,3277
+20;ERA5-Land;Brasil;10 ou mais;2;1;2;129,3498;118,5499
+20;ERA5-Land;Brasil;10 ou mais;2;2;1;114,2746;103,6234
+20;ERA5-Land;Brasil;10 ou mais;2;2;2;131,8854;119,3462
+20;ERA5-Land;Brasil;14 ou mais;1;1;1;108,3226;98,0883
+20;ERA5-Land;Brasil;14 ou mais;1;1;2;124,2559;112,8848
+20;ERA5-Land;Brasil;14 ou mais;1;2;1;106,6441;98,3975
+20;ERA5-Land;Brasil;14 ou mais;1;2;2;123,0333;113,7001
+20;ERA5-Land;Brasil;14 ou mais;2;1;1;106,0372;98,0883
+20;ERA5-Land;Brasil;14 ou mais;2;1;2;121,9236;112,8848
+20;ERA5-Land;Brasil;14 ou mais;2;2;1;107,8651;98,3975
+20;ERA5-Land;Brasil;14 ou mais;2;2;2;124,568;113,7001
+20;ERA5-Land;Norte;maior sequência;1;1;1;286,7687;283,3255
+20;ERA5-Land;Norte;maior sequência;1;1;2;311,7244;308,3903
+20;ERA5-Land;Norte;maior sequência;1;2;1;281,2733;279,237
+20;ERA5-Land;Norte;maior sequência;1;2;2;309,9619;307,6715
+20;ERA5-Land;Norte;maior sequência;2;1;1;285,4339;283,3255
+20;ERA5-Land;Norte;maior sequência;2;1;2;310,5264;308,3903
+20;ERA5-Land;Norte;maior sequência;2;2;1;282,3479;279,237
+20;ERA5-Land;Norte;maior sequência;2;2;2;311,5233;307,6715
+20;ERA5-Land;Norte;5 ou mais;1;1;1;328,6049;321,9539
+20;ERA5-Land;Norte;5 ou mais;1;1;2;343,8724;338,8038
+20;ERA5-Land;Norte;5 ou mais;1;2;1;327,3754;321,4188
+20;ERA5-Land;Norte;5 ou mais;1;2;2;342,9005;338,4104
+20;ERA5-Land;Norte;5 ou mais;2;1;1;327,6649;321,9539
+20;ERA5-Land;Norte;5 ou mais;2;1;2;343,1732;338,8038
+20;ERA5-Land;Norte;5 ou mais;2;2;1;327,9343;321,4188
+20;ERA5-Land;Norte;5 ou mais;2;2;2;343,575;338,4104
+20;ERA5-Land;Norte;7 ou mais;1;1;1;324,8385;316,9871
+20;ERA5-Land;Norte;7 ou mais;1;1;2;341,508;335,2972
+20;ERA5-Land;Norte;7 ou mais;1;2;1;323,1186;316,3594
+20;ERA5-Land;Norte;7 ou mais;1;2;2;340,137;334,8508
+20;ERA5-Land;Norte;7 ou mais;2;1;1;323,5611;316,9871
+20;ERA5-Land;Norte;7 ou mais;2;1;2;340,5626;335,2972
+20;ERA5-Land;Norte;7 ou mais;2;2;1;323,9473;316,3594
+20;ERA5-Land;Norte;7 ou mais;2;2;2;341,1711;334,8508
+20;ERA5-Land;Norte;10 ou mais;1;1;1;320,4846;311,5622
+20;ERA5-Land;Norte;10 ou mais;1;1;2;338,5625;331,3321
+20;ERA5-Land;Norte;10 ou mais;1;2;1;318,1164;310,8127
+20;ERA5-Land;Norte;10 ou mais;1;2;2;336,866;330,8878
+20;ERA5-Land;Norte;10 ou mais;2;1;1;318,4682;311,5622
+20;ERA5-Land;Norte;10 ou mais;2;1;2;337,0602;331,3321
+20;ERA5-Land;Norte;10 ou mais;2;2;1;319,0488;310,8127
+20;ERA5-Land;Norte;10 ou mais;2;2;2;337,8912;330,8878
+20;ERA5-Land;Norte;14 ou mais;1;1;1;315,458;306,5052
+20;ERA5-Land;Norte;14 ou mais;1;1;2;335,3228;327,5265
+20;ERA5-Land;Norte;14 ou mais;1;2;1;312,7648;305,5733
+20;ERA5-Land;Norte;14 ou mais;1;2;2;333,1363;327,1119
+20;ERA5-Land;Norte;14 ou mais;2;1;1;313,1449;306,5052
+20;ERA5-Land;Norte;14 ou mais;2;1;2;333,0731;327,5265
+20;ERA5-Land;Norte;14 ou mais;2;2;1;313,6448;305,5733
+20;ERA5-Land;Norte;14 ou mais;2;2;2;334,1821;327,1119
+20;ERA5-Land;Nordeste;maior sequência;1;1;1;185,7598;179,0113
+20;ERA5-Land;Nordeste;maior sequência;1;1;2;215,823;209,4383
+20;ERA5-Land;Nordeste;maior sequência;1;2;1;185,3207;179,7315
+20;ERA5-Land;Nordeste;maior sequência;1;2;2;215,8561;210,4459
+20;ERA5-Land;Nordeste;maior sequência;2;1;1;184,6967;179,0113
+20;ERA5-Land;Nordeste;maior sequência;2;1;2;214,9208;209,4383
+20;ERA5-Land;Nordeste;maior sequência;2;2;1;186,8265;179,7315
+20;ERA5-Land;Nordeste;maior sequência;2;2;2;217,1096;210,4459
+20;ERA5-Land;Nordeste;5 ou mais;1;1;1;253,8068;243,9971
+20;ERA5-Land;Nordeste;5 ou mais;1;1;2;276,5979;268,9047
+20;ERA5-Land;Nordeste;5 ou mais;1;2;1;252,2808;243,517
+20;ERA5-Land;Nordeste;5 ou mais;1;2;2;275,7017;268,8693
+20;ERA5-Land;Nordeste;5 ou mais;2;1;1;252,6524;243,9971
+20;ERA5-Land;Nordeste;5 ou mais;2;1;2;275,8017;268,9047
+20;ERA5-Land;Nordeste;5 ou mais;2;2;1;253,2515;243,517
+20;ERA5-Land;Nordeste;5 ou mais;2;2;2;276,4795;268,8693
+20;ERA5-Land;Nordeste;7 ou mais;1;1;1;245,9022;234,8047
+20;ERA5-Land;Nordeste;7 ou mais;1;1;2;270,1727;261,2321
+20;ERA5-Land;Nordeste;7 ou mais;1;2;1;244,077;234,2286
+20;ERA5-Land;Nordeste;7 ou mais;1;2;2;269,0898;261,292
+20;ERA5-Land;Nordeste;7 ou mais;2;1;1;244,3033;234,8047
+20;ERA5-Land;Nordeste;7 ou mais;2;1;2;269,0178;261,2321
+20;ERA5-Land;Nordeste;7 ou mais;2;2;1;245,0312;234,2286
+20;ERA5-Land;Nordeste;7 ou mais;2;2;2;269,9001;261,292
+20;ERA5-Land;Nordeste;10 ou mais;1;1;1;236,5675;224,817
+20;ERA5-Land;Nordeste;10 ou mais;1;1;2;262,0231;252,5926
+20;ERA5-Land;Nordeste;10 ou mais;1;2;1;234,1475;224,2228
+20;ERA5-Land;Nordeste;10 ou mais;1;2;2;260,7511;252,7729
+20;ERA5-Land;Nordeste;10 ou mais;2;1;1;234,5051;224,817
+20;ERA5-Land;Nordeste;10 ou mais;2;1;2;260,687;252,5926
+20;ERA5-Land;Nordeste;10 ou mais;2;2;1;235,2919;224,2228
+20;ERA5-Land;Nordeste;10 ou mais;2;2;2;261,8196;252,7729
+20;ERA5-Land;Nordeste;14 ou mais;1;1;1;227,2498;215,4142
+20;ERA5-Land;Nordeste;14 ou mais;1;1;2;254,0399;244,2298
+20;ERA5-Land;Nordeste;14 ou mais;1;2;1;224,8956;214,9189
+20;ERA5-Land;Nordeste;14 ou mais;1;2;2;252,7536;244,5236
+20;ERA5-Land;Nordeste;14 ou mais;2;1;1;224,961;215,4142
+20;ERA5-Land;Nordeste;14 ou mais;2;1;2;252,3513;244,2298
+20;ERA5-Land;Nordeste;14 ou mais;2;2;1;226,1959;214,9189
+20;ERA5-Land;Nordeste;14 ou mais;2;2;2;253,6628;244,5236
+20;ERA5-Land;Centro-Oeste;maior sequência;1;1;1;36,4223;31,3796
+20;ERA5-Land;Centro-Oeste;maior sequência;1;1;2;54,8456;48,1535
+20;ERA5-Land;Centro-Oeste;maior sequência;1;2;1;35,7941;32,5197
+20;ERA5-Land;Centro-Oeste;maior sequência;1;2;2;55,6287;51,201
+20;ERA5-Land;Centro-Oeste;maior sequência;2;1;1;34,7662;31,3796
+20;ERA5-Land;Centro-Oeste;maior sequência;2;1;2;52,7179;48,1535
+20;ERA5-Land;Centro-Oeste;maior sequência;2;2;1;36,8309;32,5197
+20;ERA5-Land;Centro-Oeste;maior sequência;2;2;2;58,0278;51,201
+20;ERA5-Land;Centro-Oeste;5 ou mais;1;1;1;77,0911;62,1403
+20;ERA5-Land;Centro-Oeste;5 ou mais;1;1;2;114,8901;96,3198
+20;ERA5-Land;Centro-Oeste;5 ou mais;1;2;1;75,5596;63,2695
+20;ERA5-Land;Centro-Oeste;5 ou mais;1;2;2;113,3114;97,5377
+20;ERA5-Land;Centro-Oeste;5 ou mais;2;1;1;74,2861;62,1403
+20;ERA5-Land;Centro-Oeste;5 ou mais;2;1;2;112,1442;96,3198
+20;ERA5-Land;Centro-Oeste;5 ou mais;2;2;1;76,5014;63,2695
+20;ERA5-Land;Centro-Oeste;5 ou mais;2;2;2;114,9791;97,5377
+20;ERA5-Land;Centro-Oeste;7 ou mais;1;1;1;70,0098;54,6792
+20;ERA5-Land;Centro-Oeste;7 ou mais;1;1;2;106,248;85,8974
+20;ERA5-Land;Centro-Oeste;7 ou mais;1;2;1;68,6054;56,1184
+20;ERA5-Land;Centro-Oeste;7 ou mais;1;2;2;104,4709;87,5741
+20;ERA5-Land;Centro-Oeste;7 ou mais;2;1;1;67,2375;54,6792
+20;ERA5-Land;Centro-Oeste;7 ou mais;2;1;2;102,8066;85,8974
+20;ERA5-Land;Centro-Oeste;7 ou mais;2;2;1;70,1298;56,1184
+20;ERA5-Land;Centro-Oeste;7 ou mais;2;2;2;106,7622;87,5741
+20;ERA5-Land;Centro-Oeste;10 ou mais;1;1;1;62,363;47,5993
+20;ERA5-Land;Centro-Oeste;10 ou mais;1;1;2;95,9753;75,6295
+20;ERA5-Land;Centro-Oeste;10 ou mais;1;2;1;60,9373;49,1961
+20;ERA5-Land;Centro-Oeste;10 ou mais;1;2;2;94,2134;77,6469
+20;ERA5-Land;Centro-Oeste;10 ou mais;2;1;1;59,3218;47,5993
+20;ERA5-Land;Centro-Oeste;10 ou mais;2;1;2;92,1713;75,6295
+20;ERA5-Land;Centro-Oeste;10 ou mais;2;2;1;62,6466;49,1961
+20;ERA5-Land;Centro-Oeste;10 ou mais;2;2;2;97,1016;77,6469
+20;ERA5-Land;Centro-Oeste;14 ou mais;1;1;1;54,8139;41,7443
+20;ERA5-Land;Centro-Oeste;14 ou mais;1;1;2;85,4629;66,9961
+20;ERA5-Land;Centro-Oeste;14 ou mais;1;2;1;53,8011;43,3426
+20;ERA5-Land;Centro-Oeste;14 ou mais;1;2;2;84,1924;69,2038
+20;ERA5-Land;Centro-Oeste;14 ou mais;2;1;1;51,7083;41,7443
+20;ERA5-Land;Centro-Oeste;14 ou mais;2;1;2;81,4596;66,9961
+20;ERA5-Land;Centro-Oeste;14 ou mais;2;2;1;55,5006;43,3426
+20;ERA5-Land;Centro-Oeste;14 ou mais;2;2;2;87,4073;69,2038
+20;ERA5-Land;Sudeste;maior sequência;1;1;1;25,7869;20,3013
+20;ERA5-Land;Sudeste;maior sequência;1;1;2;32,9602;26,2205
+20;ERA5-Land;Sudeste;maior sequência;1;2;1;23,9054;19,961
+20;ERA5-Land;Sudeste;maior sequência;1;2;2;31,3688;26,5656
+20;ERA5-Land;Sudeste;maior sequência;2;1;1;24,2733;20,3013
+20;ERA5-Land;Sudeste;maior sequência;2;1;2;31,1496;26,2205
+20;ERA5-Land;Sudeste;maior sequência;2;2;1;24,525;19,961
+20;ERA5-Land;Sudeste;maior sequência;2;2;2;32,4632;26,5656
+20;ERA5-Land;Sudeste;5 ou mais;1;1;1;48,7402;35,9933
+20;ERA5-Land;Sudeste;5 ou mais;1;1;2;64,9689;47,4707
+20;ERA5-Land;Sudeste;5 ou mais;1;2;1;47,155;36,3029
+20;ERA5-Land;Sudeste;5 ou mais;1;2;2;63,6954;48,6
+20;ERA5-Land;Sudeste;5 ou mais;2;1;1;46,7222;35,9933
+20;ERA5-Land;Sudeste;5 ou mais;2;1;2;62,9362;47,4707
+20;ERA5-Land;Sudeste;5 ou mais;2;2;1;48,605;36,3029
+20;ERA5-Land;Sudeste;5 ou mais;2;2;2;65,8674;48,6
+20;ERA5-Land;Sudeste;7 ou mais;1;1;1;43,4725;31,2654
+20;ERA5-Land;Sudeste;7 ou mais;1;1;2;57,5196;40,746
+20;ERA5-Land;Sudeste;7 ou mais;1;2;1;41,8341;31,7274
+20;ERA5-Land;Sudeste;7 ou mais;1;2;2;56,105;41,8834
+20;ERA5-Land;Sudeste;7 ou mais;2;1;1;41,4174;31,2654
+20;ERA5-Land;Sudeste;7 ou mais;2;1;2;55,238;40,746
+20;ERA5-Land;Sudeste;7 ou mais;2;2;1;43,404;31,7274
+20;ERA5-Land;Sudeste;7 ou mais;2;2;2;58,4513;41,8834
+20;ERA5-Land;Sudeste;10 ou mais;1;1;1;37,9722;27,0277
+20;ERA5-Land;Sudeste;10 ou mais;1;1;2;49,4502;34,908
+20;ERA5-Land;Sudeste;10 ou mais;1;2;1;36,3646;27,6428
+20;ERA5-Land;Sudeste;10 ou mais;1;2;2;48,1548;36,0412
+20;ERA5-Land;Sudeste;10 ou mais;2;1;1;35,671;27,0277
+20;ERA5-Land;Sudeste;10 ou mais;2;1;2;46,9444;34,908
+20;ERA5-Land;Sudeste;10 ou mais;2;2;1;37,5594;27,6428
+20;ERA5-Land;Sudeste;10 ou mais;2;2;2;50,0395;36,0412
+20;ERA5-Land;Sudeste;14 ou mais;1;1;1;33,1569;23,6879
+20;ERA5-Land;Sudeste;14 ou mais;1;1;2;42,5877;30,4985
+20;ERA5-Land;Sudeste;14 ou mais;1;2;1;31,7049;24,3574
+20;ERA5-Land;Sudeste;14 ou mais;1;2;2;41,381;31,5865
+20;ERA5-Land;Sudeste;14 ou mais;2;1;1;30,8526;23,6879
+20;ERA5-Land;Sudeste;14 ou mais;2;1;2;39,9394;30,4985
+20;ERA5-Land;Sudeste;14 ou mais;2;2;1;32,8234;24,3574
+20;ERA5-Land;Sudeste;14 ou mais;2;2;2;43,0899;31,5865
+20;ERA5-Land;Sul;maior sequência;1;1;1;12,3271;7,8033
+20;ERA5-Land;Sul;maior sequência;1;1;2;14,1728;9,5209
+20;ERA5-Land;Sul;maior sequência;1;2;1;12,2472;8,3056
+20;ERA5-Land;Sul;maior sequência;1;2;2;14,2173;10,1281
+20;ERA5-Land;Sul;maior sequência;2;1;1;11,8082;7,8033
+20;ERA5-Land;Sul;maior sequência;2;1;2;14,0704;9,5209
+20;ERA5-Land;Sul;maior sequência;2;2;1;12,9141;8,3056
+20;ERA5-Land;Sul;maior sequência;2;2;2;15,4496;10,1281
+20;ERA5-Land;Sul;5 ou mais;1;1;1;32,1924;17,0604
+20;ERA5-Land;Sul;5 ou mais;1;1;2;40,7243;22,9072
+20;ERA5-Land;Sul;5 ou mais;1;2;1;31,0457;17,9307
+20;ERA5-Land;Sul;5 ou mais;1;2;2;39,1418;23,8375
+20;ERA5-Land;Sul;5 ou mais;2;1;1;30,0401;17,0604
+20;ERA5-Land;Sul;5 ou mais;2;1;2;37,8201;22,9072
+20;ERA5-Land;Sul;5 ou mais;2;2;1;32,4728;17,9307
+20;ERA5-Land;Sul;5 ou mais;2;2;2;40,5816;23,8375
+20;ERA5-Land;Sul;7 ou mais;1;1;1;26,137;11,6813
+20;ERA5-Land;Sul;7 ou mais;1;1;2;33,2769;16,3535
+20;ERA5-Land;Sul;7 ou mais;1;2;1;24,9712;12,612
+20;ERA5-Land;Sul;7 ou mais;1;2;2;31,902;17,3613
+20;ERA5-Land;Sul;7 ou mais;2;1;1;24,1043;11,6813
+20;ERA5-Land;Sul;7 ou mais;2;1;2;30,8221;16,3535
+20;ERA5-Land;Sul;7 ou mais;2;2;1;26,8486;12,612
+20;ERA5-Land;Sul;7 ou mais;2;2;2;34,0132;17,3613
+20;ERA5-Land;Sul;10 ou mais;1;1;1;19,2493;7,3784
+20;ERA5-Land;Sul;10 ou mais;1;1;2;25,0207;10,8799
+20;ERA5-Land;Sul;10 ou mais;1;2;1;18,4767;8,2916
+20;ERA5-Land;Sul;10 ou mais;1;2;2;24,194;11,901
+20;ERA5-Land;Sul;10 ou mais;2;1;1;17,3855;7,3784
+20;ERA5-Land;Sul;10 ou mais;2;1;2;22,9307;10,8799
+20;ERA5-Land;Sul;10 ou mais;2;2;1;20,138;8,2916
+20;ERA5-Land;Sul;10 ou mais;2;2;2;26,1271;11,901
+20;ERA5-Land;Sul;14 ou mais;1;1;1;13,2661;4,5872
+20;ERA5-Land;Sul;14 ou mais;1;1;2;17,5173;7,1203
+20;ERA5-Land;Sul;14 ou mais;1;2;1;12,4049;5,3618
+20;ERA5-Land;Sul;14 ou mais;1;2;2;16,9499;8,0697
+20;ERA5-Land;Sul;14 ou mais;2;1;1;11,5028;4,5872
+20;ERA5-Land;Sul;14 ou mais;2;1;2;15,7665;7,1203
+20;ERA5-Land;Sul;14 ou mais;2;2;1;13,7093;5,3618
+20;ERA5-Land;Sul;14 ou mais;2;2;2;18,5027;8,0697
+20;ERA5-Land;Brasil sem Manaus;maior sequência;1;1;1;87,2652;81,7425
+20;ERA5-Land;Brasil sem Manaus;maior sequência;1;1;2;102,3213;96,2183
+20;ERA5-Land;Brasil sem Manaus;maior sequência;1;2;1;85,9095;81,6972
+20;ERA5-Land;Brasil sem Manaus;maior sequência;1;2;2;101,6003;96,9362
+20;ERA5-Land;Brasil sem Manaus;maior sequência;2;1;1;86,0125;81,7425
+20;ERA5-Land;Brasil sem Manaus;maior sequência;2;1;2;101,0209;96,2183
+20;ERA5-Land;Brasil sem Manaus;maior sequência;2;2;1;86,8669;81,6972
+20;ERA5-Land;Brasil sem Manaus;maior sequência;2;2;2;102,9121;96,9362
+20;ERA5-Land;Brasil sem Manaus;5 ou mais;1;1;1;125,258;113,1771
+20;ERA5-Land;Brasil sem Manaus;5 ou mais;1;1;2;143,943;129,8692
+20;ERA5-Land;Brasil sem Manaus;5 ou mais;1;2;1;123,7755;113,3503
+20;ERA5-Land;Brasil sem Manaus;5 ou mais;1;2;2;142,7136;130,5394
+20;ERA5-Land;Brasil sem Manaus;5 ou mais;2;1;1;123,4678;113,1771
+20;ERA5-Land;Brasil sem Manaus;5 ou mais;2;1;2;142,1525;129,8692
+20;ERA5-Land;Brasil sem Manaus;5 ou mais;2;2;1;124,9878;113,3503
+20;ERA5-Land;Brasil sem Manaus;5 ou mais;2;2;2;144,2496;130,5394
+20;ERA5-Land;Brasil sem Manaus;7 ou mais;1;1;1;119,0872;106,8526
+20;ERA5-Land;Brasil sem Manaus;7 ou mais;1;1;2;137,0382;122,8214
+20;ERA5-Land;Brasil sem Manaus;7 ou mais;1;2;1;117,467;107,0902
+20;ERA5-Land;Brasil sem Manaus;7 ou mais;1;2;2;135,6789;123,565
+20;ERA5-Land;Brasil sem Manaus;7 ou mais;2;1;1;117,1522;106,8526
+20;ERA5-Land;Brasil sem Manaus;7 ou mais;2;1;2;135,0347;122,8214
+20;ERA5-Land;Brasil sem Manaus;7 ou mais;2;2;1;118,8625;107,0902
+20;ERA5-Land;Brasil sem Manaus;7 ou mais;2;2;2;137,4788;123,565
+20;ERA5-Land;Brasil sem Manaus;10 ou mais;1;1;1;112,2079;100,6723
+20;ERA5-Land;Brasil sem Manaus;10 ou mais;1;1;2;129,1001;116,019
+20;ERA5-Land;Brasil sem Manaus;10 ou mais;1;2;1;110,4421;100,9709
+20;ERA5-Land;Brasil sem Manaus;10 ou mais;1;2;2;127,7945;116,8231
+20;ERA5-Land;Brasil sem Manaus;10 ou mais;2;1;1;109,9843;100,6723
+20;ERA5-Land;Brasil sem Manaus;10 ou mais;2;1;2;126,9295;116,019
+20;ERA5-Land;Brasil sem Manaus;10 ou mais;2;2;1;111,7206;100,9709
+20;ERA5-Land;Brasil sem Manaus;10 ou mais;2;2;2;129,4908;116,8231
+20;ERA5-Land;Brasil sem Manaus;14 ou mais;1;1;1;105,7057;95,387
+20;ERA5-Land;Brasil sem Manaus;14 ou mais;1;1;2;121,7838;110,2963
+20;ERA5-Land;Brasil sem Manaus;14 ou mais;1;2;1;104,0214;95,7027
+20;ERA5-Land;Brasil sem Manaus;14 ou mais;1;2;2;120,548;111,1193
+20;ERA5-Land;Brasil sem Manaus;14 ou mais;2;1;1;103,406;95,387
+20;ERA5-Land;Brasil sem Manaus;14 ou mais;2;1;2;119,428;110,2963
+20;ERA5-Land;Brasil sem Manaus;14 ou mais;2;2;1;105,2531;95,7027
+20;ERA5-Land;Brasil sem Manaus;14 ou mais;2;2;2;122,0985;111,1193
+20;ERA5-Land;Norte sem Manaus;maior sequência;1;1;1;277,2327;273,4207
+20;ERA5-Land;Norte sem Manaus;maior sequência;1;1;2;304,6592;300,8837
+20;ERA5-Land;Norte sem Manaus;maior sequência;1;2;1;272,2436;269,9382
+20;ERA5-Land;Norte sem Manaus;maior sequência;1;2;2;302,9695;300,3678
+20;ERA5-Land;Norte sem Manaus;maior sequência;2;1;1;275,7433;273,4207
+20;ERA5-Land;Norte sem Manaus;maior sequência;2;1;2;303,3028;300,8837
+20;ERA5-Land;Norte sem Manaus;maior sequência;2;2;1;273,5987;269,9382
+20;ERA5-Land;Norte sem Manaus;maior sequência;2;2;2;304,6937;300,3678
+20;ERA5-Land;Norte sem Manaus;5 ou mais;1;1;1;323,8735;316,4016
+20;ERA5-Land;Norte sem Manaus;5 ou mais;1;1;2;341,0212;335,2608
+20;ERA5-Land;Norte sem Manaus;5 ou mais;1;2;1;322,5117;315,7705
+20;ERA5-Land;Norte sem Manaus;5 ou mais;1;2;2;339,9088;334,8128
+20;ERA5-Land;Norte sem Manaus;5 ou mais;2;1;1;322,8643;316,4016
+20;ERA5-Land;Norte sem Manaus;5 ou mais;2;1;2;340,2189;335,2608
+20;ERA5-Land;Norte sem Manaus;5 ou mais;2;2;1;323,1356;315,7705
+20;ERA5-Land;Norte sem Manaus;5 ou mais;2;2;2;340,6736;334,8128
+20;ERA5-Land;Norte sem Manaus;7 ou mais;1;1;1;319,6354;310,8314
+20;ERA5-Land;Norte sem Manaus;7 ou mais;1;1;2;338,3384;331,2836
+20;ERA5-Land;Norte sem Manaus;7 ou mais;1;2;1;317,7292;310,0961
+20;ERA5-Land;Norte sem Manaus;7 ou mais;1;2;2;336,773;330,7742
+20;ERA5-Land;Norte sem Manaus;7 ou mais;2;1;1;318,2487;310,8314
+20;ERA5-Land;Norte sem Manaus;7 ou mais;2;1;2;337,2598;331,2836
+20;ERA5-Land;Norte sem Manaus;7 ou mais;2;2;1;318,6531;310,0961
+20;ERA5-Land;Norte sem Manaus;7 ou mais;2;2;2;337,9464;330,7742
+20;ERA5-Land;Norte sem Manaus;10 ou mais;1;1;1;314,7178;304,7668
+20;ERA5-Land;Norte sem Manaus;10 ou mais;1;1;2;334,9963;326,7882
+20;ERA5-Land;Norte sem Manaus;10 ou mais;1;2;1;312,1051;303,9139
+20;ERA5-Land;Norte sem Manaus;10 ou mais;1;2;2;333,0626;326,2789
+20;ERA5-Land;Norte sem Manaus;10 ou mais;2;1;1;312,5146;304,7668
+20;ERA5-Land;Norte sem Manaus;10 ou mais;2;1;2;333,286;326,7882
+20;ERA5-Land;Norte sem Manaus;10 ou mais;2;2;1;313,1187;303,9139
+20;ERA5-Land;Norte sem Manaus;10 ou mais;2;2;2;334,2249;326,2789
+20;ERA5-Land;Norte sem Manaus;14 ou mais;1;1;1;309,0203;299,1312
+20;ERA5-Land;Norte sem Manaus;14 ou mais;1;1;2;331,3204;322,4761
+20;ERA5-Land;Norte sem Manaus;14 ou mais;1;2;1;306,1136;298,1167
+20;ERA5-Land;Norte sem Manaus;14 ou mais;1;2;2;328,8313;321,997
+20;ERA5-Land;Norte sem Manaus;14 ou mais;2;1;1;306,5154;299,1312
+20;ERA5-Land;Norte sem Manaus;14 ou mais;2;1;2;328,7728;322,4761
+20;ERA5-Land;Norte sem Manaus;14 ou mais;2;2;1;307,0888;298,1167
+20;ERA5-Land;Norte sem Manaus;14 ou mais;2;2;2;330,0169;321,997
+20;ERA5-Land;Manaus;maior sequência;1;1;1;357,3646;356,6517
+20;ERA5-Land;Manaus;maior sequência;1;1;2;364,0287;363,9621
+20;ERA5-Land;Manaus;maior sequência;1;2;1;348,1208;348,0769
+20;ERA5-Land;Manaus;maior sequência;1;2;2;361,7268;361,7418
+20;ERA5-Land;Manaus;maior sequência;2;1;1;357,1743;356,6517
 20;ERA5-Land;Manaus;maior sequência;2;1;2;364,0032;363,9621
-20;ERA5-Land;Manaus;maior sequência;2;2;1;347,1203;348,0778
-20;ERA5-Land;Manaus;maior sequência;2;2;2;362,0829;361,7415
+20;ERA5-Land;Manaus;maior sequência;2;2;1;347,1195;348,0769
+20;ERA5-Land;Manaus;maior sequência;2;2;2;362,083;361,7418
 20;ERA5-Land;Manaus;5 ou mais;1;1;1;363,6322;363,0575
-20;ERA5-Land;Manaus;5 ou mais;1;1;2;364,9802;365,0331
+20;ERA5-Land;Manaus;5 ou mais;1;1;2;364,9802;365,0333
 20;ERA5-Land;Manaus;5 ou mais;1;2;1;363,3819;363,2339
-20;ERA5-Land;Manaus;5 ou mais;1;2;2;365,0484;365,0439
-20;ERA5-Land;Manaus;5 ou mais;2;1;1;363,2046;363,0575
-20;ERA5-Land;Manaus;5 ou mais;2;1;2;365,0439;365,0331
-20;ERA5-Land;Manaus;5 ou mais;2;2;1;363,4597;363,2339
-20;ERA5-Land;Manaus;5 ou mais;2;2;2;365,0536;365,0439
+20;ERA5-Land;Manaus;5 ou mais;1;2;2;365,0485;365,044
+20;ERA5-Land;Manaus;5 ou mais;2;1;1;363,2044;363,0575
+20;ERA5-Land;Manaus;5 ou mais;2;1;2;365,0441;365,0333
+20;ERA5-Land;Manaus;5 ou mais;2;2;1;363,4596;363,2339
+20;ERA5-Land;Manaus;5 ou mais;2;2;2;365,0538;365,044
 20;ERA5-Land;Manaus;7 ou mais;1;1;1;363,3572;362,5582
-20;ERA5-Land;Manaus;7 ou mais;1;1;2;364,9734;365,0095
-20;ERA5-Land;Manaus;7 ou mais;1;2;1;363,0167;362,7272
-20;ERA5-Land;Manaus;7 ou mais;1;2;2;365,0405;365,0299
-20;ERA5-Land;Manaus;7 ou mais;2;1;1;362,8894;362,5582
-20;ERA5-Land;Manaus;7 ou mais;2;1;2;365,0136;365,0095
+20;ERA5-Land;Manaus;7 ou mais;1;1;2;364,9734;365,0098
+20;ERA5-Land;Manaus;7 ou mais;1;2;1;363,0166;362,7272
+20;ERA5-Land;Manaus;7 ou mais;1;2;2;365,0406;365,0301
+20;ERA5-Land;Manaus;7 ou mais;2;1;1;362,8892;362,5582
+20;ERA5-Land;Manaus;7 ou mais;2;1;2;365,0139;365,0098
 20;ERA5-Land;Manaus;7 ou mais;2;2;1;363,1407;362,7272
-20;ERA5-Land;Manaus;7 ou mais;2;2;2;365,0442;365,0299
+20;ERA5-Land;Manaus;7 ou mais;2;2;2;365,0445;365,0301
 20;ERA5-Land;Manaus;10 ou mais;1;1;1;363,1766;361,8696
-20;ERA5-Land;Manaus;10 ou mais;1;1;2;364,9629;364,9701
-20;ERA5-Land;Manaus;10 ou mais;1;2;1;362,6188;361,8855
-20;ERA5-Land;Manaus;10 ou mais;1;2;2;365,0228;365,0078
-20;ERA5-Land;Manaus;10 ou mais;2;1;1;362,5438;361,8696
-20;ERA5-Land;Manaus;10 ou mais;2;1;2;365,0013;364,9701
-20;ERA5-Land;Manaus;10 ou mais;2;2;1;362,9497;361,8855
-20;ERA5-Land;Manaus;10 ou mais;2;2;2;365,0329;365,0078
+20;ERA5-Land;Manaus;10 ou mais;1;1;2;364,963;364,9704
+20;ERA5-Land;Manaus;10 ou mais;1;2;1;362,6187;361,8855
+20;ERA5-Land;Manaus;10 ou mais;1;2;2;365,023;365,008
+20;ERA5-Land;Manaus;10 ou mais;2;1;1;362,5436;361,8696
+20;ERA5-Land;Manaus;10 ou mais;2;1;2;365,0016;364,9704
+20;ERA5-Land;Manaus;10 ou mais;2;2;1;362,9495;361,8855
+20;ERA5-Land;Manaus;10 ou mais;2;2;2;365,0331;365,008
 20;ERA5-Land;Manaus;14 ou mais;1;1;1;363,1175;361,0957
-20;ERA5-Land;Manaus;14 ou mais;1;1;2;364,953;364,9148
-20;ERA5-Land;Manaus;14 ou mais;1;2;1;362,0042;360,7752
-20;ERA5-Land;Manaus;14 ou mais;1;2;2;365,0069;364,9779
-20;ERA5-Land;Manaus;14 ou mais;2;1;1;362,2239;361,0957
-20;ERA5-Land;Manaus;14 ou mais;2;1;2;364,9083;364,9148
-20;ERA5-Land;Manaus;14 ou mais;2;2;1;362,1797;360,7752
-20;ERA5-Land;Manaus;14 ou mais;2;2;2;365,0177;364,9779
-25;BR-DWGD;Brasil;maior sequência;1;1;1;0,5491;0,3951
-25;BR-DWGD;Brasil;maior sequência;1;1;2;1,7406;1,3496
-25;BR-DWGD;Brasil;maior sequência;1;2;1;0,5045;0,3882
-25;BR-DWGD;Brasil;maior sequência;1;2;2;1,5611;1,2552
-25;BR-DWGD;Brasil;maior sequência;2;1;1;0,4994;0,3951
-25;BR-DWGD;Brasil;maior sequência;2;1;2;1,5804;1,3496
-25;BR-DWGD;Brasil;maior sequência;2;2;1;0,5146;0,3882
-25;BR-DWGD;Brasil;maior sequência;2;2;2;1,5879;1,2552
-25;BR-DWGD;Brasil;5 ou mais;1;1;1;0,5057;0,2575
-25;BR-DWGD;Brasil;5 ou mais;1;1;2;3,1187;2,2755
-25;BR-DWGD;Brasil;5 ou mais;1;2;1;0,4303;0,2342
-25;BR-DWGD;Brasil;5 ou mais;1;2;2;2,9948;2,2169
-25;BR-DWGD;Brasil;5 ou mais;2;1;1;0,4843;0,2575
-25;BR-DWGD;Brasil;5 ou mais;2;1;2;3,139;2,2755
-25;BR-DWGD;Brasil;5 ou mais;2;2;1;0,4721;0,2342
-25;BR-DWGD;Brasil;5 ou mais;2;2;2;3,1415;2,2169
-25;BR-DWGD;Brasil;7 ou mais;1;1;1;0,2919;0,1443
-25;BR-DWGD;Brasil;7 ou mais;1;1;2;2,3566;1,6167
-25;BR-DWGD;Brasil;7 ou mais;1;2;1;0,2577;0,1238
-25;BR-DWGD;Brasil;7 ou mais;1;2;2;2,2125;1,5767
-25;BR-DWGD;Brasil;7 ou mais;2;1;1;0,2686;0,1443
-25;BR-DWGD;Brasil;7 ou mais;2;1;2;2,2573;1,6167
-25;BR-DWGD;Brasil;7 ou mais;2;2;1;0,2635;0,1238
-25;BR-DWGD;Brasil;7 ou mais;2;2;2;2,2634;1,5767
-25;BR-DWGD;Brasil;10 ou mais;1;1;1;0,1684;0,0776
-25;BR-DWGD;Brasil;10 ou mais;1;1;2;1,6835;1,091
-25;BR-DWGD;Brasil;10 ou mais;1;2;1;0,1269;0,0596
-25;BR-DWGD;Brasil;10 ou mais;1;2;2;1,5576;1,0569
-25;BR-DWGD;Brasil;10 ou mais;2;1;1;0,1305;0,0776
-25;BR-DWGD;Brasil;10 ou mais;2;1;2;1,5435;1,091
-25;BR-DWGD;Brasil;10 ou mais;2;2;1;0,126;0,0596
-25;BR-DWGD;Brasil;10 ou mais;2;2;2;1,5618;1,0569
-25;BR-DWGD;Brasil;14 ou mais;1;1;1;0,0847;0,0446
-25;BR-DWGD;Brasil;14 ou mais;1;1;2;1,1052;0,7305
-25;BR-DWGD;Brasil;14 ou mais;1;2;1;0,0517;0,0273
-25;BR-DWGD;Brasil;14 ou mais;1;2;2;1,0089;0,6849
-25;BR-DWGD;Brasil;14 ou mais;2;1;1;0,064;0,0446
-25;BR-DWGD;Brasil;14 ou mais;2;1;2;1,0249;0,7305
-25;BR-DWGD;Brasil;14 ou mais;2;2;1;0,0703;0,0273
-25;BR-DWGD;Brasil;14 ou mais;2;2;2;1,0079;0,6849
-25;BR-DWGD;Norte;maior sequência;1;1;1;1,0653;0,8365
-25;BR-DWGD;Norte;maior sequência;1;1;2;3,3086;2,5877
-25;BR-DWGD;Norte;maior sequência;1;2;1;1,0151;0,8255
-25;BR-DWGD;Norte;maior sequência;1;2;2;3,4349;2,858
-25;BR-DWGD;Norte;maior sequência;2;1;1;1,092;0,8365
-25;BR-DWGD;Norte;maior sequência;2;1;2;3,2051;2,5877
-25;BR-DWGD;Norte;maior sequência;2;2;1;1,2286;0,8255
-25;BR-DWGD;Norte;maior sequência;2;2;2;3,8383;2,858
-25;BR-DWGD;Norte;5 ou mais;1;1;1;1,2952;0,7858
-25;BR-DWGD;Norte;5 ou mais;1;1;2;6,9775;4,8943
-25;BR-DWGD;Norte;5 ou mais;1;2;1;1,2974;0,8628
-25;BR-DWGD;Norte;5 ou mais;1;2;2;7,0649;5,4184
-25;BR-DWGD;Norte;5 ou mais;2;1;1;1,4925;0,7858
-25;BR-DWGD;Norte;5 ou mais;2;1;2;7,2252;4,8943
-25;BR-DWGD;Norte;5 ou mais;2;2;1;1,643;0,8628
-25;BR-DWGD;Norte;5 ou mais;2;2;2;7,7841;5,4184
-25;BR-DWGD;Norte;7 ou mais;1;1;1;0,8083;0,4589
-25;BR-DWGD;Norte;7 ou mais;1;1;2;4,9863;3,2948
-25;BR-DWGD;Norte;7 ou mais;1;2;1;0,8796;0,5156
-25;BR-DWGD;Norte;7 ou mais;1;2;2;5,2774;3,8551
-25;BR-DWGD;Norte;7 ou mais;2;1;1;0,917;0,4589
-25;BR-DWGD;Norte;7 ou mais;2;1;2;5,003;3,2948
-25;BR-DWGD;Norte;7 ou mais;2;2;1;1,0691;0,5156
-25;BR-DWGD;Norte;7 ou mais;2;2;2;5,7862;3,8551
-25;BR-DWGD;Norte;10 ou mais;1;1;1;0,511;0,263
-25;BR-DWGD;Norte;10 ou mais;1;1;2;3,3941;2,0835
-25;BR-DWGD;Norte;10 ou mais;1;2;1;0,4904;0,2732
-25;BR-DWGD;Norte;10 ou mais;1;2;2;3,7013;2,6045
-25;BR-DWGD;Norte;10 ou mais;2;1;1;0,5429;0,263
-25;BR-DWGD;Norte;10 ou mais;2;1;2;3,3129;2,0835
-25;BR-DWGD;Norte;10 ou mais;2;2;1;0,6902;0,2732
-25;BR-DWGD;Norte;10 ou mais;2;2;2;4,2168;2,6045
+20;ERA5-Land;Manaus;14 ou mais;1;1;2;364,953;364,9153
+20;ERA5-Land;Manaus;14 ou mais;1;2;1;362,004;360,775
+20;ERA5-Land;Manaus;14 ou mais;1;2;2;365,0071;364,9783
+20;ERA5-Land;Manaus;14 ou mais;2;1;1;362,2237;361,0957
+20;ERA5-Land;Manaus;14 ou mais;2;1;2;364,9088;364,9153
+20;ERA5-Land;Manaus;14 ou mais;2;2;1;362,1796;360,775
+20;ERA5-Land;Manaus;14 ou mais;2;2;2;365,018;364,9783
+25;BR-DWGD;Brasil;maior sequência;1;1;1;0,5536;0,3979
+25;BR-DWGD;Brasil;maior sequência;1;1;2;1,7489;1,355
+25;BR-DWGD;Brasil;maior sequência;1;2;1;0,5085;0,3912
+25;BR-DWGD;Brasil;maior sequência;1;2;2;1,5692;1,2614
+25;BR-DWGD;Brasil;maior sequência;2;1;1;0,5035;0,3979
+25;BR-DWGD;Brasil;maior sequência;2;1;2;1,5871;1,355
+25;BR-DWGD;Brasil;maior sequência;2;2;1;0,5182;0,3912
+25;BR-DWGD;Brasil;maior sequência;2;2;2;1,5965;1,2614
+25;BR-DWGD;Brasil;5 ou mais;1;1;1;0,508;0,2577
+25;BR-DWGD;Brasil;5 ou mais;1;1;2;3,1268;2,2819
+25;BR-DWGD;Brasil;5 ou mais;1;2;1;0,431;0,2339
+25;BR-DWGD;Brasil;5 ou mais;1;2;2;3,005;2,2228
+25;BR-DWGD;Brasil;5 ou mais;2;1;1;0,486;0,2577
+25;BR-DWGD;Brasil;5 ou mais;2;1;2;3,1472;2,2819
+25;BR-DWGD;Brasil;5 ou mais;2;2;1;0,4743;0,2339
+25;BR-DWGD;Brasil;5 ou mais;2;2;2;3,154;2,2228
+25;BR-DWGD;Brasil;7 ou mais;1;1;1;0,2922;0,1442
+25;BR-DWGD;Brasil;7 ou mais;1;1;2;2,3631;1,621
+25;BR-DWGD;Brasil;7 ou mais;1;2;1;0,2568;0,1232
+25;BR-DWGD;Brasil;7 ou mais;1;2;2;2,2193;1,5804
+25;BR-DWGD;Brasil;7 ou mais;2;1;1;0,2683;0,1442
+25;BR-DWGD;Brasil;7 ou mais;2;1;2;2,2652;1,621
+25;BR-DWGD;Brasil;7 ou mais;2;2;1;0,2639;0,1232
+25;BR-DWGD;Brasil;7 ou mais;2;2;2;2,2664;1,5804
+25;BR-DWGD;Brasil;10 ou mais;1;1;1;0,1685;0,0774
+25;BR-DWGD;Brasil;10 ou mais;1;1;2;1,6936;1,0935
+25;BR-DWGD;Brasil;10 ou mais;1;2;1;0,1268;0,0589
+25;BR-DWGD;Brasil;10 ou mais;1;2;2;1,5602;1,0592
+25;BR-DWGD;Brasil;10 ou mais;2;1;1;0,1305;0,0774
+25;BR-DWGD;Brasil;10 ou mais;2;1;2;1,5484;1,0935
+25;BR-DWGD;Brasil;10 ou mais;2;2;1;0,1265;0,0589
+25;BR-DWGD;Brasil;10 ou mais;2;2;2;1,5685;1,0592
+25;BR-DWGD;Brasil;14 ou mais;1;1;1;0,0847;0,0445
+25;BR-DWGD;Brasil;14 ou mais;1;1;2;1,1077;0,7317
+25;BR-DWGD;Brasil;14 ou mais;1;2;1;0,0525;0,0267
+25;BR-DWGD;Brasil;14 ou mais;1;2;2;1,0109;0,6862
+25;BR-DWGD;Brasil;14 ou mais;2;1;1;0,064;0,0445
+25;BR-DWGD;Brasil;14 ou mais;2;1;2;1,0252;0,7317
+25;BR-DWGD;Brasil;14 ou mais;2;2;1;0,069;0,0267
+25;BR-DWGD;Brasil;14 ou mais;2;2;2;1,0101;0,6862
+25;BR-DWGD;Norte;maior sequência;1;1;1;1,0685;0,8394
+25;BR-DWGD;Norte;maior sequência;1;1;2;3,319;2,5934
+25;BR-DWGD;Norte;maior sequência;1;2;1;1,0146;0,8236
+25;BR-DWGD;Norte;maior sequência;1;2;2;3,4424;2,8681
+25;BR-DWGD;Norte;maior sequência;2;1;1;1,095;0,8394
+25;BR-DWGD;Norte;maior sequência;2;1;2;3,2141;2,5934
+25;BR-DWGD;Norte;maior sequência;2;2;1;1,2225;0,8236
+25;BR-DWGD;Norte;maior sequência;2;2;2;3,8468;2,8681
+25;BR-DWGD;Norte;5 ou mais;1;1;1;1,2965;0,7863
+25;BR-DWGD;Norte;5 ou mais;1;1;2;7,0018;4,9124
+25;BR-DWGD;Norte;5 ou mais;1;2;1;1,2857;0,8536
+25;BR-DWGD;Norte;5 ou mais;1;2;2;7,0892;5,4321
+25;BR-DWGD;Norte;5 ou mais;2;1;1;1,4936;0,7863
+25;BR-DWGD;Norte;5 ou mais;2;1;2;7,2426;4,9124
+25;BR-DWGD;Norte;5 ou mais;2;2;1;1,6414;0,8536
+25;BR-DWGD;Norte;5 ou mais;2;2;2;7,8173;5,4321
+25;BR-DWGD;Norte;7 ou mais;1;1;1;0,808;0,4592
+25;BR-DWGD;Norte;7 ou mais;1;1;2;5,009;3,3054
+25;BR-DWGD;Norte;7 ou mais;1;2;1;0,8634;0,5058
+25;BR-DWGD;Norte;7 ou mais;1;2;2;5,2973;3,8646
+25;BR-DWGD;Norte;7 ou mais;2;1;1;0,9179;0,4592
+25;BR-DWGD;Norte;7 ou mais;2;1;2;5,0273;3,3054
+25;BR-DWGD;Norte;7 ou mais;2;2;1;1,0662;0,5058
+25;BR-DWGD;Norte;7 ou mais;2;2;2;5,7877;3,8646
+25;BR-DWGD;Norte;10 ou mais;1;1;1;0,5112;0,2632
+25;BR-DWGD;Norte;10 ou mais;1;1;2;3,42;2,0881
+25;BR-DWGD;Norte;10 ou mais;1;2;1;0,4841;0,2644
+25;BR-DWGD;Norte;10 ou mais;1;2;2;3,7023;2,61
+25;BR-DWGD;Norte;10 ou mais;2;1;1;0,5428;0,2632
+25;BR-DWGD;Norte;10 ou mais;2;1;2;3,3203;2,0881
+25;BR-DWGD;Norte;10 ou mais;2;2;1;0,6949;0,2644
+25;BR-DWGD;Norte;10 ou mais;2;2;2;4,2181;2,61
 25;BR-DWGD;Norte;14 ou mais;1;1;1;0,2944;0,1623
-25;BR-DWGD;Norte;14 ou mais;1;1;2;2,0281;1,3046
-25;BR-DWGD;Norte;14 ou mais;1;2;1;0,1796;0,1305
-25;BR-DWGD;Norte;14 ou mais;1;2;2;2,3365;1,7198
+25;BR-DWGD;Norte;14 ou mais;1;1;2;2,0325;1,306
+25;BR-DWGD;Norte;14 ou mais;1;2;1;0,182;0,1241
+25;BR-DWGD;Norte;14 ou mais;1;2;2;2,3366;1,7218
 25;BR-DWGD;Norte;14 ou mais;2;1;1;0,2727;0,1623
-25;BR-DWGD;Norte;14 ou mais;2;1;2;2,0598;1,3046
-25;BR-DWGD;Norte;14 ou mais;2;2;1;0,4452;0,1305
-25;BR-DWGD;Norte;14 ou mais;2;2;2;2,9551;1,7198
-25;BR-DWGD;Nordeste;maior sequência;1;1;1;1,2143;0,8596
-25;BR-DWGD;Nordeste;maior sequência;1;1;2;4,3205;3,4332
-25;BR-DWGD;Nordeste;maior sequência;1;2;1;1,055;0,8257
-25;BR-DWGD;Nordeste;maior sequência;1;2;2;3,6654;3,0161
-25;BR-DWGD;Nordeste;maior sequência;2;1;1;1,0372;0,8596
-25;BR-DWGD;Nordeste;maior sequência;2;1;2;3,809;3,4332
-25;BR-DWGD;Nordeste;maior sequência;2;2;1;1,0377;0,8257
-25;BR-DWGD;Nordeste;maior sequência;2;2;2;3,6345;3,0161
-25;BR-DWGD;Nordeste;5 ou mais;1;1;1;1,2584;0,673
-25;BR-DWGD;Nordeste;5 ou mais;1;1;2;8,677;6,6762
-25;BR-DWGD;Nordeste;5 ou mais;1;2;1;0,9907;0,5451
-25;BR-DWGD;Nordeste;5 ou mais;1;2;2;8,2069;6,2473
-25;BR-DWGD;Nordeste;5 ou mais;2;1;1;1,1315;0,673
-25;BR-DWGD;Nordeste;5 ou mais;2;1;2;8,7212;6,6762
-25;BR-DWGD;Nordeste;5 ou mais;2;2;1;1,0666;0,5451
-25;BR-DWGD;Nordeste;5 ou mais;2;2;2;8,5242;6,2473
-25;BR-DWGD;Nordeste;7 ou mais;1;1;1;0,7306;0,3829
-25;BR-DWGD;Nordeste;7 ou mais;1;1;2;6,7718;4,8664
-25;BR-DWGD;Nordeste;7 ou mais;1;2;1;0,5939;0,2731
-25;BR-DWGD;Nordeste;7 ou mais;1;2;2;6,1822;4,4812
-25;BR-DWGD;Nordeste;7 ou mais;2;1;1;0,6344;0,3829
-25;BR-DWGD;Nordeste;7 ou mais;2;1;2;6,468;4,8664
-25;BR-DWGD;Nordeste;7 ou mais;2;2;1;0,5586;0,2731
-25;BR-DWGD;Nordeste;7 ou mais;2;2;2;6,1957;4,4812
-25;BR-DWGD;Nordeste;10 ou mais;1;1;1;0,423;0,2042
-25;BR-DWGD;Nordeste;10 ou mais;1;1;2;4,9813;3,3614
-25;BR-DWGD;Nordeste;10 ou mais;1;2;1;0,279;0,1233
-25;BR-DWGD;Nordeste;10 ou mais;1;2;2;4,4243;3,0047
-25;BR-DWGD;Nordeste;10 ou mais;2;1;1;0,3004;0,2042
-25;BR-DWGD;Nordeste;10 ou mais;2;1;2;4,5303;3,3614
-25;BR-DWGD;Nordeste;10 ou mais;2;2;1;0,2207;0,1233
-25;BR-DWGD;Nordeste;10 ou mais;2;2;2;4,2499;3,0047
-25;BR-DWGD;Nordeste;14 ou mais;1;1;1;0,2208;0,1142
-25;BR-DWGD;Nordeste;14 ou mais;1;1;2;3,3876;2,291
-25;BR-DWGD;Nordeste;14 ou mais;1;2;1;0,1256;0,0547
-25;BR-DWGD;Nordeste;14 ou mais;1;2;2;2,9139;1,9312
-25;BR-DWGD;Nordeste;14 ou mais;2;1;1;0,1511;0,1142
-25;BR-DWGD;Nordeste;14 ou mais;2;1;2;3,1265;2,291
-25;BR-DWGD;Nordeste;14 ou mais;2;2;1;0,1105;0,0547
-25;BR-DWGD;Nordeste;14 ou mais;2;2;2;2,7091;1,9312
-25;BR-DWGD;Centro-Oeste;maior sequência;1;1;1;0,2179;0,1569
-25;BR-DWGD;Centro-Oeste;maior sequência;1;1;2;0,7071;0,5242
-25;BR-DWGD;Centro-Oeste;maior sequência;1;2;1;0,2103;0,1626
-25;BR-DWGD;Centro-Oeste;maior sequência;1;2;2;0,707;0,544
-25;BR-DWGD;Centro-Oeste;maior sequência;2;1;1;0,2316;0,1569
-25;BR-DWGD;Centro-Oeste;maior sequência;2;1;2;0,7472;0,5242
-25;BR-DWGD;Centro-Oeste;maior sequência;2;2;1;0,2201;0,1626
-25;BR-DWGD;Centro-Oeste;maior sequência;2;2;2;0,7196;0,544
-25;BR-DWGD;Centro-Oeste;5 ou mais;1;1;1;0,1064;0,0333
-25;BR-DWGD;Centro-Oeste;5 ou mais;1;1;2;0,921;0,4863
-25;BR-DWGD;Centro-Oeste;5 ou mais;1;2;1;0,1826;0,1142
-25;BR-DWGD;Centro-Oeste;5 ou mais;1;2;2;1,0522;0,6767
-25;BR-DWGD;Centro-Oeste;5 ou mais;2;1;1;0,1482;0,0333
-25;BR-DWGD;Centro-Oeste;5 ou mais;2;1;2;0,9967;0,4863
-25;BR-DWGD;Centro-Oeste;5 ou mais;2;2;1;0,1919;0,1142
-25;BR-DWGD;Centro-Oeste;5 ou mais;2;2;2;1,0686;0,6767
-25;BR-DWGD;Centro-Oeste;7 ou mais;1;1;1;0,0573;0,0084
-25;BR-DWGD;Centro-Oeste;7 ou mais;1;1;2;0,5964;0,2349
+25;BR-DWGD;Norte;14 ou mais;2;1;2;2,0637;1,306
+25;BR-DWGD;Norte;14 ou mais;2;2;1;0,4126;0,1241
+25;BR-DWGD;Norte;14 ou mais;2;2;2;2,9572;1,7218
+25;BR-DWGD;Nordeste;maior sequência;1;1;1;1,2201;0,864
+25;BR-DWGD;Nordeste;maior sequência;1;1;2;4,3318;3,4417
+25;BR-DWGD;Nordeste;maior sequência;1;2;1;1,0598;0,8291
+25;BR-DWGD;Nordeste;maior sequência;1;2;2;3,6767;3,0258
+25;BR-DWGD;Nordeste;maior sequência;2;1;1;1,0423;0,864
+25;BR-DWGD;Nordeste;maior sequência;2;1;2;3,8176;3,4417
+25;BR-DWGD;Nordeste;maior sequência;2;2;1;1,0428;0,8291
+25;BR-DWGD;Nordeste;maior sequência;2;2;2;3,649;3,0258
+25;BR-DWGD;Nordeste;5 ou mais;1;1;1;1,26;0,6732
+25;BR-DWGD;Nordeste;5 ou mais;1;1;2;8,6996;6,6929
+25;BR-DWGD;Nordeste;5 ou mais;1;2;1;0,9918;0,5462
+25;BR-DWGD;Nordeste;5 ou mais;1;2;2;8,2244;6,2616
+25;BR-DWGD;Nordeste;5 ou mais;2;1;1;1,1347;0,6732
+25;BR-DWGD;Nordeste;5 ou mais;2;1;2;8,7405;6,6929
+25;BR-DWGD;Nordeste;5 ou mais;2;2;1;1,0702;0,5462
+25;BR-DWGD;Nordeste;5 ou mais;2;2;2;8,5553;6,2616
+25;BR-DWGD;Nordeste;7 ou mais;1;1;1;0,7308;0,3825
+25;BR-DWGD;Nordeste;7 ou mais;1;1;2;6,7879;4,8784
+25;BR-DWGD;Nordeste;7 ou mais;1;2;1;0,5955;0,2737
+25;BR-DWGD;Nordeste;7 ou mais;1;2;2;6,1922;4,4911
+25;BR-DWGD;Nordeste;7 ou mais;2;1;1;0,6323;0,3825
+25;BR-DWGD;Nordeste;7 ou mais;2;1;2;6,4841;4,8784
+25;BR-DWGD;Nordeste;7 ou mais;2;2;1;0,5607;0,2737
+25;BR-DWGD;Nordeste;7 ou mais;2;2;2;6,2068;4,4911
+25;BR-DWGD;Nordeste;10 ou mais;1;1;1;0,4232;0,2035
+25;BR-DWGD;Nordeste;10 ou mais;1;1;2;5,0034;3,369
+25;BR-DWGD;Nordeste;10 ou mais;1;2;1;0,2809;0,1235
+25;BR-DWGD;Nordeste;10 ou mais;1;2;2;4,4311;3,0113
+25;BR-DWGD;Nordeste;10 ou mais;2;1;1;0,3005;0,2035
+25;BR-DWGD;Nordeste;10 ou mais;2;1;2;4,544;3,369
+25;BR-DWGD;Nordeste;10 ou mais;2;2;1;0,221;0,1235
+25;BR-DWGD;Nordeste;10 ou mais;2;2;2;4,2734;3,0113
+25;BR-DWGD;Nordeste;14 ou mais;1;1;1;0,2209;0,1138
+25;BR-DWGD;Nordeste;14 ou mais;1;1;2;3,3958;2,2949
+25;BR-DWGD;Nordeste;14 ou mais;1;2;1;0,1278;0,0548
+25;BR-DWGD;Nordeste;14 ou mais;1;2;2;2,9213;1,9354
+25;BR-DWGD;Nordeste;14 ou mais;2;1;1;0,1511;0,1138
+25;BR-DWGD;Nordeste;14 ou mais;2;1;2;3,1267;2,2949
+25;BR-DWGD;Nordeste;14 ou mais;2;2;1;0,116;0,0548
+25;BR-DWGD;Nordeste;14 ou mais;2;2;2;2,7168;1,9354
+25;BR-DWGD;Centro-Oeste;maior sequência;1;1;1;0,2194;0,1587
+25;BR-DWGD;Centro-Oeste;maior sequência;1;1;2;0,7082;0,525
+25;BR-DWGD;Centro-Oeste;maior sequência;1;2;1;0,2116;0,1635
+25;BR-DWGD;Centro-Oeste;maior sequência;1;2;2;0,7085;0,5451
+25;BR-DWGD;Centro-Oeste;maior sequência;2;1;1;0,2335;0,1587
+25;BR-DWGD;Centro-Oeste;maior sequência;2;1;2;0,7485;0,525
+25;BR-DWGD;Centro-Oeste;maior sequência;2;2;1;0,2212;0,1635
+25;BR-DWGD;Centro-Oeste;maior sequência;2;2;2;0,721;0,5451
+25;BR-DWGD;Centro-Oeste;5 ou mais;1;1;1;0,1065;0,0335
+25;BR-DWGD;Centro-Oeste;5 ou mais;1;1;2;0,9211;0,4864
+25;BR-DWGD;Centro-Oeste;5 ou mais;1;2;1;0,1827;0,1143
+25;BR-DWGD;Centro-Oeste;5 ou mais;1;2;2;1,054;0,6778
+25;BR-DWGD;Centro-Oeste;5 ou mais;2;1;1;0,1486;0,0335
+25;BR-DWGD;Centro-Oeste;5 ou mais;2;1;2;0,9971;0,4864
+25;BR-DWGD;Centro-Oeste;5 ou mais;2;2;1;0,1919;0,1143
+25;BR-DWGD;Centro-Oeste;5 ou mais;2;2;2;1,0693;0,6778
+25;BR-DWGD;Centro-Oeste;7 ou mais;1;1;1;0,0573;0,0085
+25;BR-DWGD;Centro-Oeste;7 ou mais;1;1;2;0,5965;0,2349
 25;BR-DWGD;Centro-Oeste;7 ou mais;1;2;1;0,1025;0,0692
-25;BR-DWGD;Centro-Oeste;7 ou mais;1;2;2;0,6989;0,4569
-25;BR-DWGD;Centro-Oeste;7 ou mais;2;1;1;0,0606;0,0084
-25;BR-DWGD;Centro-Oeste;7 ou mais;2;1;2;0,6053;0,2349
+25;BR-DWGD;Centro-Oeste;7 ou mais;1;2;2;0,7016;0,4574
+25;BR-DWGD;Centro-Oeste;7 ou mais;2;1;1;0,0609;0,0085
+25;BR-DWGD;Centro-Oeste;7 ou mais;2;1;2;0,6055;0,2349
 25;BR-DWGD;Centro-Oeste;7 ou mais;2;2;1;0,1246;0,0692
-25;BR-DWGD;Centro-Oeste;7 ou mais;2;2;2;0,7021;0,4569
+25;BR-DWGD;Centro-Oeste;7 ou mais;2;2;2;0,7022;0,4574
 25;BR-DWGD;Centro-Oeste;10 ou mais;1;1;1;0,0105;0,0013
 25;BR-DWGD;Centro-Oeste;10 ou mais;1;1;2;0,2477;0,0896
 25;BR-DWGD;Centro-Oeste;10 ou mais;1;2;1;0,0709;0,0378
-25;BR-DWGD;Centro-Oeste;10 ou mais;1;2;2;0,4771;0,3137
+25;BR-DWGD;Centro-Oeste;10 ou mais;1;2;2;0,4774;0,3139
 25;BR-DWGD;Centro-Oeste;10 ou mais;2;1;1;0,0227;0,0013
 25;BR-DWGD;Centro-Oeste;10 ou mais;2;1;2;0,355;0,0896
 25;BR-DWGD;Centro-Oeste;10 ou mais;2;2;1;0,0734;0,0378
-25;BR-DWGD;Centro-Oeste;10 ou mais;2;2;2;0,4807;0,3137
+25;BR-DWGD;Centro-Oeste;10 ou mais;2;2;2;0,4807;0,3139
 25;BR-DWGD;Centro-Oeste;14 ou mais;1;1;1;0,0014;0,0002
 25;BR-DWGD;Centro-Oeste;14 ou mais;1;1;2;0,0962;0,0287
 25;BR-DWGD;Centro-Oeste;14 ou mais;1;2;1;0,0322;0,0172
-25;BR-DWGD;Centro-Oeste;14 ou mais;1;2;2;0,3042;0,2266
+25;BR-DWGD;Centro-Oeste;14 ou mais;1;2;2;0,3043;0,2267
 25;BR-DWGD;Centro-Oeste;14 ou mais;2;1;1;0,0007;0,0002
-25;BR-DWGD;Centro-Oeste;14 ou mais;2;1;2;0,0911;0,0287
+25;BR-DWGD;Centro-Oeste;14 ou mais;2;1;2;0,0912;0,0287
 25;BR-DWGD;Centro-Oeste;14 ou mais;2;2;1;0,0314;0,0172
-25;BR-DWGD;Centro-Oeste;14 ou mais;2;2;2;0,3263;0,2266
-25;BR-DWGD;Sudeste;maior sequência;1;1;1;0,25;0,1713
-25;BR-DWGD;Sudeste;maior sequência;1;1;2;0,4881;0,3229
-25;BR-DWGD;Sudeste;maior sequência;1;2;1;0,2593;0,1797
-25;BR-DWGD;Sudeste;maior sequência;1;2;2;0,4642;0,3163
-25;BR-DWGD;Sudeste;maior sequência;2;1;1;0,238;0,1713
-25;BR-DWGD;Sudeste;maior sequência;2;1;2;0,4553;0,3229
-25;BR-DWGD;Sudeste;maior sequência;2;2;1;0,2506;0,1797
-25;BR-DWGD;Sudeste;maior sequência;2;2;2;0,4614;0,3163
-25;BR-DWGD;Sudeste;5 ou mais;1;1;1;0,1143;0,0156
-25;BR-DWGD;Sudeste;5 ou mais;1;1;2;0,27;0,0509
-25;BR-DWGD;Sudeste;5 ou mais;1;2;1;0,0908;0,0111
-25;BR-DWGD;Sudeste;5 ou mais;1;2;2;0,2291;0,0432
-25;BR-DWGD;Sudeste;5 ou mais;2;1;1;0,0965;0,0156
-25;BR-DWGD;Sudeste;5 ou mais;2;1;2;0,2246;0,0509
-25;BR-DWGD;Sudeste;5 ou mais;2;2;1;0,0688;0,0111
-25;BR-DWGD;Sudeste;5 ou mais;2;2;2;0,2213;0,0432
-25;BR-DWGD;Sudeste;7 ou mais;1;1;1;0,0517;0,0031
-25;BR-DWGD;Sudeste;7 ou mais;1;1;2;0,1437;0,0155
-25;BR-DWGD;Sudeste;7 ou mais;1;2;1;0,0346;0,0017
-25;BR-DWGD;Sudeste;7 ou mais;1;2;2;0,0986;0,0107
-25;BR-DWGD;Sudeste;7 ou mais;2;1;1;0,0349;0,0031
-25;BR-DWGD;Sudeste;7 ou mais;2;1;2;0,0967;0,0155
-25;BR-DWGD;Sudeste;7 ou mais;2;2;1;0,0275;0,0017
-25;BR-DWGD;Sudeste;7 ou mais;2;2;2;0,1051;0,0107
+25;BR-DWGD;Centro-Oeste;14 ou mais;2;2;2;0,3264;0,2267
+25;BR-DWGD;Sudeste;maior sequência;1;1;1;0,2554;0,1738
+25;BR-DWGD;Sudeste;maior sequência;1;1;2;0,4976;0,3283
+25;BR-DWGD;Sudeste;maior sequência;1;2;1;0,265;0,1843
+25;BR-DWGD;Sudeste;maior sequência;1;2;2;0,4735;0,3219
+25;BR-DWGD;Sudeste;maior sequência;2;1;1;0,2431;0,1738
+25;BR-DWGD;Sudeste;maior sequência;2;1;2;0,4626;0,3283
+25;BR-DWGD;Sudeste;maior sequência;2;2;1;0,2558;0,1843
+25;BR-DWGD;Sudeste;maior sequência;2;2;2;0,4696;0,3219
+25;BR-DWGD;Sudeste;5 ou mais;1;1;1;0,1186;0,0159
+25;BR-DWGD;Sudeste;5 ou mais;1;1;2;0,2698;0,0519
+25;BR-DWGD;Sudeste;5 ou mais;1;2;1;0,0942;0,0114
+25;BR-DWGD;Sudeste;5 ou mais;1;2;2;0,2368;0,045
+25;BR-DWGD;Sudeste;5 ou mais;2;1;1;0,0983;0,0159
+25;BR-DWGD;Sudeste;5 ou mais;2;1;2;0,2277;0,0519
+25;BR-DWGD;Sudeste;5 ou mais;2;2;1;0,0721;0,0114
+25;BR-DWGD;Sudeste;5 ou mais;2;2;2;0,2241;0,045
+25;BR-DWGD;Sudeste;7 ou mais;1;1;1;0,0523;0,0032
+25;BR-DWGD;Sudeste;7 ou mais;1;1;2;0,1443;0,016
+25;BR-DWGD;Sudeste;7 ou mais;1;2;1;0,0347;0,0018
+25;BR-DWGD;Sudeste;7 ou mais;1;2;2;0,1039;0,0113
+25;BR-DWGD;Sudeste;7 ou mais;2;1;1;0,0355;0,0032
+25;BR-DWGD;Sudeste;7 ou mais;2;1;2;0,1;0,016
+25;BR-DWGD;Sudeste;7 ou mais;2;2;1;0,0275;0,0018
+25;BR-DWGD;Sudeste;7 ou mais;2;2;2;0,1047;0,0113
 25;BR-DWGD;Sudeste;10 ou mais;1;1;1;0,0242;0,0002
-25;BR-DWGD;Sudeste;10 ou mais;1;1;2;0,0786;0,0025
+25;BR-DWGD;Sudeste;10 ou mais;1;1;2;0,0834;0,0026
 25;BR-DWGD;Sudeste;10 ou mais;1;2;1;0,01;0,0001
-25;BR-DWGD;Sudeste;10 ou mais;1;2;2;0,0293;0,0012
-25;BR-DWGD;Sudeste;10 ou mais;2;1;1;0,0034;0,0002
-25;BR-DWGD;Sudeste;10 ou mais;2;1;2;0,0302;0,0025
+25;BR-DWGD;Sudeste;10 ou mais;1;2;2;0,0308;0,0013
+25;BR-DWGD;Sudeste;10 ou mais;2;1;1;0,0035;0,0002
+25;BR-DWGD;Sudeste;10 ou mais;2;1;2;0,0316;0,0026
 25;BR-DWGD;Sudeste;10 ou mais;2;2;1;0,0041;0,0001
-25;BR-DWGD;Sudeste;10 ou mais;2;2;2;0,0444;0,0012
+25;BR-DWGD;Sudeste;10 ou mais;2;2;2;0,045;0,0013
 25;BR-DWGD;Sudeste;14 ou mais;1;1;1;0,0;0,0
 25;BR-DWGD;Sudeste;14 ou mais;1;1;2;0,0296;0,0001
 25;BR-DWGD;Sudeste;14 ou mais;1;2;1;0,0;0,0
@@ -919,38 +919,38 @@
 25;BR-DWGD;Sudeste;14 ou mais;2;1;2;0,0;0,0001
 25;BR-DWGD;Sudeste;14 ou mais;2;2;1;0,0;0,0
 25;BR-DWGD;Sudeste;14 ou mais;2;2;2;0,0;0,0
-25;BR-DWGD;Sul;maior sequência;1;1;1;0,0632;0,0549
-25;BR-DWGD;Sul;maior sequência;1;1;2;0,2331;0,1864
-25;BR-DWGD;Sul;maior sequência;1;2;1;0,0586;0,0494
-25;BR-DWGD;Sul;maior sequência;1;2;2;0,2062;0,1586
-25;BR-DWGD;Sul;maior sequência;2;1;1;0,0607;0,0549
-25;BR-DWGD;Sul;maior sequência;2;1;2;0,2117;0,1864
-25;BR-DWGD;Sul;maior sequência;2;2;1;0,0545;0,0494
-25;BR-DWGD;Sul;maior sequência;2;2;2;0,212;0,1586
+25;BR-DWGD;Sul;maior sequência;1;1;1;0,0648;0,056
+25;BR-DWGD;Sul;maior sequência;1;1;2;0,2353;0,1881
+25;BR-DWGD;Sul;maior sequência;1;2;1;0,0606;0,0511
+25;BR-DWGD;Sul;maior sequência;1;2;2;0,2094;0,1605
+25;BR-DWGD;Sul;maior sequência;2;1;1;0,062;0,056
+25;BR-DWGD;Sul;maior sequência;2;1;2;0,2147;0,1881
+25;BR-DWGD;Sul;maior sequência;2;2;1;0,0572;0,0511
+25;BR-DWGD;Sul;maior sequência;2;2;2;0,2147;0,1605
 25;BR-DWGD;Sul;5 ou mais;1;1;1;0,0;0,0
 25;BR-DWGD;Sul;5 ou mais;1;1;2;0,0027;0,0001
-25;BR-DWGD;Sul;5 ou mais;1;2;1;0,0012;0,0
-25;BR-DWGD;Sul;5 ou mais;1;2;2;0,0142;0,0007
+25;BR-DWGD;Sul;5 ou mais;1;2;1;0,0012;0,0001
+25;BR-DWGD;Sul;5 ou mais;1;2;2;0,0146;0,0007
 25;BR-DWGD;Sul;5 ou mais;2;1;1;0,0;0,0
-25;BR-DWGD;Sul;5 ou mais;2;1;2;0,0033;0,0001
-25;BR-DWGD;Sul;5 ou mais;2;2;1;0,0034;0,0
-25;BR-DWGD;Sul;5 ou mais;2;2;2;0,0262;0,0007
+25;BR-DWGD;Sul;5 ou mais;2;1;2;0,0047;0,0001
+25;BR-DWGD;Sul;5 ou mais;2;2;1;0,0037;0,0001
+25;BR-DWGD;Sul;5 ou mais;2;2;2;0,0268;0,0007
 25;BR-DWGD;Sul;7 ou mais;1;1;1;0,0;0,0
 25;BR-DWGD;Sul;7 ou mais;1;1;2;0,0;0,0
 25;BR-DWGD;Sul;7 ou mais;1;2;1;0,0;0,0
-25;BR-DWGD;Sul;7 ou mais;1;2;2;0,0024;0,0
+25;BR-DWGD;Sul;7 ou mais;1;2;2;0,0026;0,0
 25;BR-DWGD;Sul;7 ou mais;2;1;1;0,0;0,0
 25;BR-DWGD;Sul;7 ou mais;2;1;2;0,0;0,0
-25;BR-DWGD;Sul;7 ou mais;2;2;1;0,0021;0,0
-25;BR-DWGD;Sul;7 ou mais;2;2;2;0,0083;0,0
+25;BR-DWGD;Sul;7 ou mais;2;2;1;0,0026;0,0
+25;BR-DWGD;Sul;7 ou mais;2;2;2;0,0084;0,0
 25;BR-DWGD;Sul;10 ou mais;1;1;1;0,0;0,0
 25;BR-DWGD;Sul;10 ou mais;1;1;2;0,0;0,0
 25;BR-DWGD;Sul;10 ou mais;1;2;1;0,0;0,0
 25;BR-DWGD;Sul;10 ou mais;1;2;2;0,0;0,0
 25;BR-DWGD;Sul;10 ou mais;2;1;1;0,0;0,0
 25;BR-DWGD;Sul;10 ou mais;2;1;2;0,0;0,0
-25;BR-DWGD;Sul;10 ou mais;2;2;1;0,0;0,0
-25;BR-DWGD;Sul;10 ou mais;2;2;2;0,0032;0,0
+25;BR-DWGD;Sul;10 ou mais;2;2;1;0,0005;0,0
+25;BR-DWGD;Sul;10 ou mais;2;2;2;0,0033;0,0
 25;BR-DWGD;Sul;14 ou mais;1;1;1;0,0;0,0
 25;BR-DWGD;Sul;14 ou mais;1;1;2;0,0;0,0
 25;BR-DWGD;Sul;14 ou mais;1;2;1;0,0;0,0
@@ -959,123 +959,123 @@
 25;BR-DWGD;Sul;14 ou mais;2;1;2;0,0;0,0
 25;BR-DWGD;Sul;14 ou mais;2;2;1;0,0;0,0
 25;BR-DWGD;Sul;14 ou mais;2;2;2;0,0;0,0
-25;BR-DWGD;Brasil sem Manaus;maior sequência;1;1;1;0,5119;0,3653
-25;BR-DWGD;Brasil sem Manaus;maior sequência;1;1;2;1,6854;1,313
-25;BR-DWGD;Brasil sem Manaus;maior sequência;1;2;1;0,4702;0,3597
-25;BR-DWGD;Brasil sem Manaus;maior sequência;1;2;2;1,4983;1,2027
-25;BR-DWGD;Brasil sem Manaus;maior sequência;2;1;1;0,46;0,3653
-25;BR-DWGD;Brasil sem Manaus;maior sequência;2;1;2;1,5299;1,313
-25;BR-DWGD;Brasil sem Manaus;maior sequência;2;2;1;0,4651;0,3597
-25;BR-DWGD;Brasil sem Manaus;maior sequência;2;2;2;1,5036;1,2027
-25;BR-DWGD;Brasil sem Manaus;5 ou mais;1;1;1;0,4462;0,2192
-25;BR-DWGD;Brasil sem Manaus;5 ou mais;1;1;2;2,9978;2,2014
-25;BR-DWGD;Brasil sem Manaus;5 ou mais;1;2;1;0,3616;0,1849
-25;BR-DWGD;Brasil sem Manaus;5 ou mais;1;2;2;2,8506;2,101
-25;BR-DWGD;Brasil sem Manaus;5 ou mais;2;1;1;0,4113;0,2192
-25;BR-DWGD;Brasil sem Manaus;5 ou mais;2;1;2;3,0043;2,2014
-25;BR-DWGD;Brasil sem Manaus;5 ou mais;2;2;1;0,383;0,1849
-25;BR-DWGD;Brasil sem Manaus;5 ou mais;2;2;2;2,9702;2,101
-25;BR-DWGD;Brasil sem Manaus;7 ou mais;1;1;1;0,2513;0,1204
-25;BR-DWGD;Brasil sem Manaus;7 ou mais;1;1;2;2,276;1,5725
-25;BR-DWGD;Brasil sem Manaus;7 ou mais;1;2;1;0,2089;0,0927
-25;BR-DWGD;Brasil sem Manaus;7 ou mais;1;2;2;2,0985;1,4915
-25;BR-DWGD;Brasil sem Manaus;7 ou mais;2;1;1;0,2227;0,1204
-25;BR-DWGD;Brasil sem Manaus;7 ou mais;2;1;2;2,1743;1,5725
-25;BR-DWGD;Brasil sem Manaus;7 ou mais;2;2;1;0,2017;0,0927
-25;BR-DWGD;Brasil sem Manaus;7 ou mais;2;2;2;2,125;1,4915
-25;BR-DWGD;Brasil sem Manaus;10 ou mais;1;1;1;0,1387;0,0628
-25;BR-DWGD;Brasil sem Manaus;10 ou mais;1;1;2;1,631;1,0677
-25;BR-DWGD;Brasil sem Manaus;10 ou mais;1;2;1;0,099;0,0426
-25;BR-DWGD;Brasil sem Manaus;10 ou mais;1;2;2;1,4743;0,9987
-25;BR-DWGD;Brasil sem Manaus;10 ou mais;2;1;1;0,1004;0,0628
-25;BR-DWGD;Brasil sem Manaus;10 ou mais;2;1;2;1,4946;1,0677
-25;BR-DWGD;Brasil sem Manaus;10 ou mais;2;2;1;0,082;0,0426
-25;BR-DWGD;Brasil sem Manaus;10 ou mais;2;2;2;1,4483;0,9987
-25;BR-DWGD;Brasil sem Manaus;14 ou mais;1;1;1;0,0686;0,0347
-25;BR-DWGD;Brasil sem Manaus;14 ou mais;1;1;2;1,0777;0,7192
-25;BR-DWGD;Brasil sem Manaus;14 ou mais;1;2;1;0,0421;0,0192
-25;BR-DWGD;Brasil sem Manaus;14 ou mais;1;2;2;0,9629;0,6479
-25;BR-DWGD;Brasil sem Manaus;14 ou mais;2;1;1;0,0481;0,0347
-25;BR-DWGD;Brasil sem Manaus;14 ou mais;2;1;2;0,9924;0,7192
-25;BR-DWGD;Brasil sem Manaus;14 ou mais;2;2;1;0,0411;0,0192
-25;BR-DWGD;Brasil sem Manaus;14 ou mais;2;2;2;0,9318;0,6479
-25;BR-DWGD;Norte sem Manaus;maior sequência;1;1;1;0,646;0,5043
-25;BR-DWGD;Norte sem Manaus;maior sequência;1;1;2;2,7938;2,2743
-25;BR-DWGD;Norte sem Manaus;maior sequência;1;2;1;0,6324;0,5095
-25;BR-DWGD;Norte sem Manaus;maior sequência;1;2;2;2,8622;2,3844
-25;BR-DWGD;Norte sem Manaus;maior sequência;2;1;1;0,6542;0,5043
-25;BR-DWGD;Norte sem Manaus;maior sequência;2;1;2;2,7595;2,2743
-25;BR-DWGD;Norte sem Manaus;maior sequência;2;2;1;0,6729;0,5095
-25;BR-DWGD;Norte sem Manaus;maior sequência;2;2;2;3,0327;2,3844
-25;BR-DWGD;Norte sem Manaus;5 ou mais;1;1;1;0,6196;0,3533
-25;BR-DWGD;Norte sem Manaus;5 ou mais;1;1;2;5,9087;4,2744
-25;BR-DWGD;Norte sem Manaus;5 ou mais;1;2;1;0,511;0,2995
-25;BR-DWGD;Norte sem Manaus;5 ou mais;1;2;2;5,7175;4,3257
-25;BR-DWGD;Norte sem Manaus;5 ou mais;2;1;1;0,6692;0,3533
-25;BR-DWGD;Norte sem Manaus;5 ou mais;2;1;2;6,0054;4,2744
-25;BR-DWGD;Norte sem Manaus;5 ou mais;2;2;1;0,6299;0,2995
-25;BR-DWGD;Norte sem Manaus;5 ou mais;2;2;2;6,1586;4,3257
-25;BR-DWGD;Norte sem Manaus;7 ou mais;1;1;1;0,3433;0,1874
-25;BR-DWGD;Norte sem Manaus;7 ou mais;1;1;2;4,2814;2,9402
+25;BR-DWGD;Brasil sem Manaus;maior sequência;1;1;1;0,5164;0,3681
+25;BR-DWGD;Brasil sem Manaus;maior sequência;1;1;2;1,6932;1,3183
+25;BR-DWGD;Brasil sem Manaus;maior sequência;1;2;1;0,4744;0,363
+25;BR-DWGD;Brasil sem Manaus;maior sequência;1;2;2;1,5064;1,2086
+25;BR-DWGD;Brasil sem Manaus;maior sequência;2;1;1;0,4642;0,3681
+25;BR-DWGD;Brasil sem Manaus;maior sequência;2;1;2;1,5363;1,3183
+25;BR-DWGD;Brasil sem Manaus;maior sequência;2;2;1;0,4693;0,363
+25;BR-DWGD;Brasil sem Manaus;maior sequência;2;2;2;1,512;1,2086
+25;BR-DWGD;Brasil sem Manaus;5 ou mais;1;1;1;0,4485;0,2194
+25;BR-DWGD;Brasil sem Manaus;5 ou mais;1;1;2;3,0044;2,2066
+25;BR-DWGD;Brasil sem Manaus;5 ou mais;1;2;1;0,3633;0,1854
+25;BR-DWGD;Brasil sem Manaus;5 ou mais;1;2;2;2,859;2,1059
+25;BR-DWGD;Brasil sem Manaus;5 ou mais;2;1;1;0,4131;0,2194
+25;BR-DWGD;Brasil sem Manaus;5 ou mais;2;1;2;3,0112;2,2066
+25;BR-DWGD;Brasil sem Manaus;5 ou mais;2;2;1;0,3854;0,1854
+25;BR-DWGD;Brasil sem Manaus;5 ou mais;2;2;2;2,9802;2,1059
+25;BR-DWGD;Brasil sem Manaus;7 ou mais;1;1;1;0,2516;0,1203
+25;BR-DWGD;Brasil sem Manaus;7 ou mais;1;1;2;2,2809;1,5761
+25;BR-DWGD;Brasil sem Manaus;7 ou mais;1;2;1;0,2094;0,0929
+25;BR-DWGD;Brasil sem Manaus;7 ou mais;1;2;2;2,1038;1,4945
+25;BR-DWGD;Brasil sem Manaus;7 ou mais;2;1;1;0,2225;0,1203
+25;BR-DWGD;Brasil sem Manaus;7 ou mais;2;1;2;2,1802;1,5761
+25;BR-DWGD;Brasil sem Manaus;7 ou mais;2;2;1;0,2024;0,0929
+25;BR-DWGD;Brasil sem Manaus;7 ou mais;2;2;2;2,128;1,4945
+25;BR-DWGD;Brasil sem Manaus;10 ou mais;1;1;1;0,1387;0,0626
+25;BR-DWGD;Brasil sem Manaus;10 ou mais;1;1;2;1,6394;1,0699
+25;BR-DWGD;Brasil sem Manaus;10 ou mais;1;2;1;0,0995;0,0426
+25;BR-DWGD;Brasil sem Manaus;10 ou mais;1;2;2;1,4769;1,0006
+25;BR-DWGD;Brasil sem Manaus;10 ou mais;2;1;1;0,1004;0,0626
+25;BR-DWGD;Brasil sem Manaus;10 ou mais;2;1;2;1,4989;1,0699
+25;BR-DWGD;Brasil sem Manaus;10 ou mais;2;2;1;0,0821;0,0426
+25;BR-DWGD;Brasil sem Manaus;10 ou mais;2;2;2;1,455;1,0006
+25;BR-DWGD;Brasil sem Manaus;14 ou mais;1;1;1;0,0686;0,0346
+25;BR-DWGD;Brasil sem Manaus;14 ou mais;1;1;2;1,0799;0,7203
+25;BR-DWGD;Brasil sem Manaus;14 ou mais;1;2;1;0,0427;0,0193
+25;BR-DWGD;Brasil sem Manaus;14 ou mais;1;2;2;0,9649;0,649
+25;BR-DWGD;Brasil sem Manaus;14 ou mais;2;1;1;0,0481;0,0346
+25;BR-DWGD;Brasil sem Manaus;14 ou mais;2;1;2;0,9925;0,7203
+25;BR-DWGD;Brasil sem Manaus;14 ou mais;2;2;1;0,0426;0,0193
+25;BR-DWGD;Brasil sem Manaus;14 ou mais;2;2;2;0,9341;0,649
+25;BR-DWGD;Norte sem Manaus;maior sequência;1;1;1;0,6497;0,5076
+25;BR-DWGD;Norte sem Manaus;maior sequência;1;1;2;2,7992;2,2788
+25;BR-DWGD;Norte sem Manaus;maior sequência;1;2;1;0,6345;0,5117
+25;BR-DWGD;Norte sem Manaus;maior sequência;1;2;2;2,869;2,3911
+25;BR-DWGD;Norte sem Manaus;maior sequência;2;1;1;0,6576;0,5076
+25;BR-DWGD;Norte sem Manaus;maior sequência;2;1;2;2,7656;2,2788
+25;BR-DWGD;Norte sem Manaus;maior sequência;2;2;1;0,6752;0,5117
+25;BR-DWGD;Norte sem Manaus;maior sequência;2;2;2;3,0396;2,3911
+25;BR-DWGD;Norte sem Manaus;5 ou mais;1;1;1;0,6211;0,3538
+25;BR-DWGD;Norte sem Manaus;5 ou mais;1;1;2;5,9149;4,2769
+25;BR-DWGD;Norte sem Manaus;5 ou mais;1;2;1;0,511;0,2997
+25;BR-DWGD;Norte sem Manaus;5 ou mais;1;2;2;5,7205;4,3277
+25;BR-DWGD;Norte sem Manaus;5 ou mais;2;1;1;0,6704;0,3538
+25;BR-DWGD;Norte sem Manaus;5 ou mais;2;1;2;6,0073;4,2769
+25;BR-DWGD;Norte sem Manaus;5 ou mais;2;2;1;0,63;0,2997
+25;BR-DWGD;Norte sem Manaus;5 ou mais;2;2;2;6,1618;4,3277
+25;BR-DWGD;Norte sem Manaus;7 ou mais;1;1;1;0,3431;0,1877
+25;BR-DWGD;Norte sem Manaus;7 ou mais;1;1;2;4,2848;2,9414
 25;BR-DWGD;Norte sem Manaus;7 ou mais;1;2;1;0,3224;0,1591
-25;BR-DWGD;Norte sem Manaus;7 ou mais;1;2;2;4,1918;3,0421
-25;BR-DWGD;Norte sem Manaus;7 ou mais;2;1;1;0,4016;0,1874
-25;BR-DWGD;Norte sem Manaus;7 ou mais;2;1;2;4,2817;2,9402
+25;BR-DWGD;Norte sem Manaus;7 ou mais;1;2;2;4,1936;3,0432
+25;BR-DWGD;Norte sem Manaus;7 ou mais;2;1;1;0,4026;0,1877
+25;BR-DWGD;Norte sem Manaus;7 ou mais;2;1;2;4,2834;2,9414
 25;BR-DWGD;Norte sem Manaus;7 ou mais;2;2;1;0,3655;0,1591
-25;BR-DWGD;Norte sem Manaus;7 ou mais;2;2;2;4,4418;3,0421
-25;BR-DWGD;Norte sem Manaus;10 ou mais;1;1;1;0,1658;0,0931
-25;BR-DWGD;Norte sem Manaus;10 ou mais;1;1;2;2,935;1,9112
-25;BR-DWGD;Norte sem Manaus;10 ou mais;1;2;1;0,1722;0,0784
-25;BR-DWGD;Norte sem Manaus;10 ou mais;1;2;2;2,8955;2,0477
-25;BR-DWGD;Norte sem Manaus;10 ou mais;2;1;1;0,2022;0,0931
-25;BR-DWGD;Norte sem Manaus;10 ou mais;2;1;2;2,9082;1,9112
-25;BR-DWGD;Norte sem Manaus;10 ou mais;2;2;1;0,1876;0,0784
-25;BR-DWGD;Norte sem Manaus;10 ou mais;2;2;2;3,0826;2,0477
+25;BR-DWGD;Norte sem Manaus;7 ou mais;2;2;2;4,443;3,0432
+25;BR-DWGD;Norte sem Manaus;10 ou mais;1;1;1;0,1659;0,0932
+25;BR-DWGD;Norte sem Manaus;10 ou mais;1;1;2;2,9395;1,9118
+25;BR-DWGD;Norte sem Manaus;10 ou mais;1;2;1;0,1723;0,0784
+25;BR-DWGD;Norte sem Manaus;10 ou mais;1;2;2;2,8966;2,0483
+25;BR-DWGD;Norte sem Manaus;10 ou mais;2;1;1;0,2021;0,0932
+25;BR-DWGD;Norte sem Manaus;10 ou mais;2;1;2;2,9082;1,9118
+25;BR-DWGD;Norte sem Manaus;10 ou mais;2;2;1;0,1875;0,0784
+25;BR-DWGD;Norte sem Manaus;10 ou mais;2;2;2;3,0836;2,0483
 25;BR-DWGD;Norte sem Manaus;14 ou mais;1;1;1;0,1114;0,0478
-25;BR-DWGD;Norte sem Manaus;14 ou mais;1;1;2;1,7911;1,2336
+25;BR-DWGD;Norte sem Manaus;14 ou mais;1;1;2;1,7915;1,2339
 25;BR-DWGD;Norte sem Manaus;14 ou mais;1;2;1;0,0707;0,0389
-25;BR-DWGD;Norte sem Manaus;14 ou mais;1;2;2;1,9107;1,3719
+25;BR-DWGD;Norte sem Manaus;14 ou mais;1;2;2;1,9108;1,3722
 25;BR-DWGD;Norte sem Manaus;14 ou mais;2;1;1;0,0916;0,0478
-25;BR-DWGD;Norte sem Manaus;14 ou mais;2;1;2;1,7724;1,2336
+25;BR-DWGD;Norte sem Manaus;14 ou mais;2;1;2;1,7738;1,2339
 25;BR-DWGD;Norte sem Manaus;14 ou mais;2;2;1;0,1121;0,0389
-25;BR-DWGD;Norte sem Manaus;14 ou mais;2;2;2;2,2182;1,3719
+25;BR-DWGD;Norte sem Manaus;14 ou mais;2;2;2;2,2205;1,3722
 25;BR-DWGD;Manaus;maior sequência;1;1;1;4,169;3,2958
-25;BR-DWGD;Manaus;maior sequência;1;1;2;7,1195;4,908
-25;BR-DWGD;Manaus;maior sequência;1;2;1;3,8487;3,1642
-25;BR-DWGD;Manaus;maior sequência;1;2;2;7,6754;6,3637
+25;BR-DWGD;Manaus;maior sequência;1;1;2;7,1673;4,9224
+25;BR-DWGD;Manaus;maior sequência;1;2;1;3,8284;3,1327
+25;BR-DWGD;Manaus;maior sequência;1;2;2;7,6868;6,3992
 25;BR-DWGD;Manaus;maior sequência;2;1;1;4,333;3,2958
-25;BR-DWGD;Manaus;maior sequência;2;1;2;6,5036;4,908
-25;BR-DWGD;Manaus;maior sequência;2;2;1;5,3423;3,1642
-25;BR-DWGD;Manaus;maior sequência;2;2;2;9,8025;6,3637
-25;BR-DWGD;Manaus;5 ou mais;1;1;1;6,2971;3,9881
-25;BR-DWGD;Manaus;5 ou mais;1;1;2;14,8897;9,4837
-25;BR-DWGD;Manaus;5 ou mais;1;2;1;7,1188;5,0325
-25;BR-DWGD;Manaus;5 ou mais;1;2;2;17,0394;13,5074
-25;BR-DWGD;Manaus;5 ou mais;2;1;1;7,5876;3,9881
-25;BR-DWGD;Manaus;5 ou mais;2;1;2;16,2557;9,4837
-25;BR-DWGD;Manaus;5 ou mais;2;2;1;9,1435;5,0325
-25;BR-DWGD;Manaus;5 ou mais;2;2;2;19,8179;13,5074
-25;BR-DWGD;Manaus;7 ou mais;1;1;1;4,2508;2,469
-25;BR-DWGD;Manaus;7 ou mais;1;1;2;10,2048;5,9204
-25;BR-DWGD;Manaus;7 ou mais;1;2;1;5,0051;3,1547
-25;BR-DWGD;Manaus;7 ou mais;1;2;2;13,3146;9,8734
-25;BR-DWGD;Manaus;7 ou mais;2;1;1;4,733;2,469
-25;BR-DWGD;Manaus;7 ou mais;2;1;2;10,3429;5,9204
-25;BR-DWGD;Manaus;7 ou mais;2;2;1;6,278;3,1547
-25;BR-DWGD;Manaus;7 ou mais;2;2;2;15,7386;9,8734
+25;BR-DWGD;Manaus;maior sequência;2;1;2;6,5347;4,9224
+25;BR-DWGD;Manaus;maior sequência;2;2;1;5,2745;3,1327
+25;BR-DWGD;Manaus;maior sequência;2;2;2;9,8223;6,3992
+25;BR-DWGD;Manaus;5 ou mais;1;1;1;6,2964;3,988
+25;BR-DWGD;Manaus;5 ou mais;1;1;2;15,048;9,6173
+25;BR-DWGD;Manaus;5 ou mais;1;2;1;7,021;4,9544
+25;BR-DWGD;Manaus;5 ou mais;1;2;2;17,2222;13,6083
+25;BR-DWGD;Manaus;5 ou mais;2;1;1;7,5874;3,988
+25;BR-DWGD;Manaus;5 ou mais;2;1;2;16,3879;9,6173
+25;BR-DWGD;Manaus;5 ou mais;2;2;1;9,1292;4,9544
+25;BR-DWGD;Manaus;5 ou mais;2;2;2;20,073;13,6083
+25;BR-DWGD;Manaus;7 ou mais;1;1;1;4,2501;2,4689
+25;BR-DWGD;Manaus;7 ou mais;1;1;2;10,3704;6,0007
+25;BR-DWGD;Manaus;7 ou mais;1;2;1;4,8683;3,0726
+25;BR-DWGD;Manaus;7 ou mais;1;2;2;13,4679;9,9456
+25;BR-DWGD;Manaus;7 ou mais;2;1;1;4,733;2,4689
+25;BR-DWGD;Manaus;7 ou mais;2;1;2;10,5347;6,0007
+25;BR-DWGD;Manaus;7 ou mais;2;2;1;6,2541;3,0726
+25;BR-DWGD;Manaus;7 ou mais;2;2;2;15,7423;9,9456
 25;BR-DWGD;Manaus;10 ou mais;1;1;1;3,0673;1,5214
-25;BR-DWGD;Manaus;10 ou mais;1;1;2;6,7923;3,3586
-25;BR-DWGD;Manaus;10 ou mais;1;2;1;2,8458;1,7153
-25;BR-DWGD;Manaus;10 ou mais;1;2;2;9,6664;6,7266
+25;BR-DWGD;Manaus;10 ou mais;1;1;2;6,9778;3,3932
+25;BR-DWGD;Manaus;10 ou mais;1;2;1;2,7932;1,6417
+25;BR-DWGD;Manaus;10 ou mais;1;2;2;9,6667;6,768
 25;BR-DWGD;Manaus;10 ou mais;2;1;1;3,0648;1,5214
-25;BR-DWGD;Manaus;10 ou mais;2;1;2;6,3089;3,3586
-25;BR-DWGD;Manaus;10 ou mais;2;2;1;4,4113;1,7153
-25;BR-DWGD;Manaus;10 ou mais;2;2;2;12,6132;6,7266
+25;BR-DWGD;Manaus;10 ou mais;2;1;2;6,3713;3,3932
+25;BR-DWGD;Manaus;10 ou mais;2;2;1;4,4512;1,6417
+25;BR-DWGD;Manaus;10 ou mais;2;2;2;12,6171;6,768
 25;BR-DWGD;Manaus;14 ou mais;1;1;1;1,649;1,0103
-25;BR-DWGD;Manaus;14 ou mais;1;1;2;3,7833;1,8305
-25;BR-DWGD;Manaus;14 ou mais;1;2;1;0,9857;0,8089
-25;BR-DWGD;Manaus;14 ou mais;1;2;2;5,4886;4,2953
+25;BR-DWGD;Manaus;14 ou mais;1;1;2;3,816;1,8403
+25;BR-DWGD;Manaus;14 ou mais;1;2;1;1,0064;0,7552
+25;BR-DWGD;Manaus;14 ou mais;1;2;2;5,4886;4,3099
 25;BR-DWGD;Manaus;14 ou mais;2;1;1;1,614;1,0103
-25;BR-DWGD;Manaus;14 ou mais;2;1;2;4,1874;1,8305
-25;BR-DWGD;Manaus;14 ou mais;2;2;1;2,9109;0,8089
-25;BR-DWGD;Manaus;14 ou mais;2;2;2;8,4103;4,2953
+25;BR-DWGD;Manaus;14 ou mais;2;1;2;4,2097;1,8403
+25;BR-DWGD;Manaus;14 ou mais;2;2;1;2,6366;0,7552
+25;BR-DWGD;Manaus;14 ou mais;2;2;2;8,4106;4,3099

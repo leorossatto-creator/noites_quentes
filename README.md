@@ -12,7 +12,7 @@ Autor: Leonardo Rossatto Queiroz, doutor em Ciência do Sistema Terrestre (INPE)
 | Pasta ou arquivo | Conteúdo |
 |---|---|
 | `brasil.html`, `index.html`, `brasil/` | Os dois painéis e os dados de cada estado |
-| `dados/` | 20 tabelas CSV. O significado de cada campo está em [`dados/DICIONARIO.md`](dados/DICIONARIO.md) |
+| `dados/` | 21 tabelas CSV. O significado de cada campo está em [`dados/DICIONARIO.md`](dados/DICIONARIO.md) |
 | `dados/artigo1/` | 21 tabelas das análises de persistência das noites quentes, com [dicionário próprio](dados/artigo1/DICIONARIO.md), e as réplicas dos intervalos |
 | `codigo/` | Programas que geram a referência, a correção de Manaus, as contagens, a confiança, a validação e as tabelas |
 | `codigo/artigo1/` | Programas do teste de permutação, da decomposição, da auditoria e do aquecimento uniforme |
@@ -26,6 +26,8 @@ CSV files use UTF-8 encoding, semicolon delimiters and decimal commas. GitHub's 
 
 A referência diária é o ERA5-Land por município, ajustado por quantis ao nível do BR-DWGD, com dados de 2009 a março de 2024. Cada município é dividido em células de 0,1° (cerca de 11 km), com um desvio mensal próprio, e a contagem de cada célula recebe o peso dos seus moradores no Censo 2022.
 
+Nos arquivos municipais do ERA5-Land de 2024 e de 2025, o último dia de cada mês traz uma hora só. A máxima é igual à mínima nos 5.565 municípios da base, e a mínima fica em média 3,4 °C acima da dos dias vizinhos. São 24 dias. Eles são tratados como ausentes no ajuste por quantis e nos quantis de 1996–2025 que corrigem os modelos. Nas contagens e nas sequências, recebem a média dos dois dias vizinhos, e 31/12/2025, sem dia seguinte na série, recebe o valor da véspera. A mesma troca foi feita no último dia de todos os meses de 1970 a 2023, que têm dado. Em 2006–2023, ela muda a média do país em −0,10 noite de 20 °C e −0,05 noite de 25 °C por ano, e as noites em sequências de dez ou mais em +0,40 e +0,06. Os resultados estão em `dados/teste_dias_vizinhos.csv`.
+
 Em Manaus, o nível vem de três registros da cidade: a estação automática do INMET (A101) e os aeroportos Eduardo Gomes e Ponta Pelada (NOAA/NCEI). A estação convencional (82331) tem registro não homogêneo, com alta de 1,1 a 1,7 °C entre 2008 e 2011 em relação ao ERA5-Land, à A101 e aos aeroportos, e fica fora do nível e do cálculo da margem. As mínimas diárias usadas estão em `dados/manaus_registros_diarios.csv`.
 
 As projeções usam a mínima diária do NEX-GDDP-CMIP6. A correção é um mapeamento de quantis que preserva a mudança projetada por cada modelo, por mês e município, calibrado em 1996–2025. Os quantis corrigidos são postos em ordem crescente. O total de noites e as sequências saem da mesma máscara diária, com as mesmas células e a mesma precisão. Cada ano-alvo é a média de 20 anos, e o valor é a mediana dos 12 modelos.
@@ -34,7 +36,7 @@ As sequências são calculadas de duas formas. Em M2, mostrada no painel, a orde
 
 ## Limites
 
-O teste em período separado é uma reconstrução condicional à referência, porque o ajuste do ERA5-Land usa dados que fazem parte do período avaliado. Em 25 °C, o erro se concentra no Norte: os modelos preveem 29 noites por morador em 1996–2025, e a referência tem 20. Ilhas de calor, praias estreitas e fundos de vale ficam abaixo da resolução. A distribuição da população é a de 2022 em todos os anos.
+O teste em período separado é uma reconstrução condicional à referência, porque o ajuste do ERA5-Land usa dados que fazem parte do período avaliado. Em 25 °C, o erro se concentra no Norte: os modelos preveem 29 noites por morador em 1996–2025, e a referência tem 19. Ilhas de calor, praias estreitas e fundos de vale ficam abaixo da resolução. A distribuição da população é a de 2022 em todos os anos.
 
 Em Manaus, as noites de 25 °C em 2006–25 são 53 por ano, e ficam entre 36 e 81 quando um dos três registros sai do ajuste. Os municípios vizinhos seguem com o nível do BR-DWGD, que interpola estações, e podem carregar parte do desvio corrigido na capital. É o caso de Iranduba, Careiro da Várzea e Careiro.
 
@@ -47,13 +49,16 @@ A margem de confiança foi testada em 39 blocos de 5° por 5°, com cada estaç�
 | `baixar/modelos_nasa.py` | `arquivos_nasa.json`, a lista dos 2.748 arquivos do NEX-GDDP-CMIP6 | `nexbr/`, mínima diária de cada modelo no recorte do Brasil |
 | `baixar/estacoes_automaticas.py` | Arquivos horários do INMET | Mínima diária das estações automáticas |
 | `cadernos/preparacao.ipynb` | Bases originais | `era_mean.npy`, `br_mean.npy`, `cel_br.npz`, `projbr_in.npz`, `SS.pkl` e `est_br.npz` |
-| `1_referencia.py` | `era_mean.npy`, `br_mean.npy`, `cel_br.npz` | `RB.npy`, a referência diária, e os quantis dela |
+| `1_referencia.py` | `era_mean.npy`, `br_mean.npy`, `cel_br.npz`, `projbr_in.npz` | `RB.npy`, a referência diária, e `projbr_in.npz` com os quantis dela |
 | `2_noites_quentes.py` | `RB.npy`, `cel_br.npz`, `projbr_in.npz`, `nexbr/` | Contagens observadas e de cada modelo, em M1 e M2 |
 | `1b_manaus.py` | `RB.npy` e `dados/manaus_registros_diarios.csv` | A referência de Manaus com o nível dos três registros, no formato que o passo 2 lê |
 | `2b_junta_manaus.py` | Saídas do passo 2 para o país e para Manaus | As saídas nacionais com Manaus corrigida |
 | `3_confianca.py` | Saídas do passo 2b e estações | `confianca.npz` |
 | `4_tabelas.py` | Saídas dos passos 2b e 3 | As tabelas de `dados/` |
 | `5_validacao.py` | `confianca.npz` e estações | `brasil_validacao_da_confianca.csv` |
+| `6_teste_dias_vizinhos.py` | `RB.npy` e `cel_br.npz` | `teste_dias_vizinhos.csv` |
+
+A lista dos 24 dias sem dado e a média dos dias vizinhos estão em `comum.py`.
 
 ```
 cd codigo
@@ -68,9 +73,10 @@ python 2b_junta_manaus.py PASTA PASTA_MANAUS PASTA_FINAL
 python 3_confianca.py PASTA_FINAL
 python 4_tabelas.py PASTA_FINAL ../dados PASTA_SAIDA
 python 5_validacao.py PASTA_FINAL PASTA_SAIDA
+python 6_teste_dias_vizinhos.py PASTA PASTA_SAIDA
 ```
 
-Conferência em 25/12/2026. Na versão 2.1, a referência, as contagens observadas e um dos modelos (NorESM2-LM) foram refeitos a partir das entradas guardadas e saíram iguais aos usados na publicação. Na versão 2.2, a correção de Manaus, a confiança, a validação e as tabelas saíram destes programas, e as contagens dos outros 5.569 municípios são idênticas às da 2.1. A tabela de conferência com estações de São Paulo é copiada e vem das células do estudo.
+Conferência em 26/12/2026. Na versão 2.3, todas as etapas foram refeitas com estes programas a partir das entradas guardadas: a referência, as contagens observadas, os 12 modelos, Manaus, a confiança, a validação e as tabelas. Com os dados da versão 2.2, o programa das tabelas devolve as mesmas tabelas da 2.2.
 
 O caderno de preparação é o registro das células que montaram as entradas, sem execução direta de ponta a ponta. As bases originais somam dezenas de gigabytes e ficam nos endereços da lista de fontes. A montagem das páginas HTML fica fora desta pasta.
 
@@ -108,9 +114,9 @@ python a5_auditoria.py PASTA PASTA_SAIDA PASTA_SAIDA
 python a6_aquecimento_uniforme.py PASTA_ARTIGO PASTA_SAIDA
 ```
 
-As réplicas nacionais levam cerca de duas horas em dois núcleos e por isso acompanham as tabelas, em `dados/artigo1/replicas/`. O comando que gera cada arquivo está no cabeçalho de `a2_replicas.py` e de `a4_estacoes_longas.py`.
+As réplicas nacionais levam cerca de uma hora em dois núcleos e por isso acompanham as tabelas, em `dados/artigo1/replicas/`. O comando que gera cada arquivo está no cabeçalho de `a2_replicas.py` e de `a4_estacoes_longas.py`.
 
-Conferência em 25/12/2026. As 21 tabelas saíram destes programas. As réplicas publicadas são as do estudo, e uma amostra foi refeita com as mesmas sementes: dez da média nacional e dez das estações. As das estações saíram idênticas. Nas nacionais, a única diferença está no valor esperado ao acaso da maior sequência, que usa séries embaralhadas, nas médias que incluem Manaus. Ela fica perto de 0,02 noite por réplica no país, porque a correção da cidade entrou depois dos primeiros sorteios.
+Conferência em 26/12/2026. As 21 tabelas e as réplicas nacionais foram refeitas com estes programas e com as sementes indicadas neles. As réplicas das estações são as mesmas da versão 2.2, porque não usam o ERA5-Land. Na versão 2.2, a correção de Manaus entrou depois dos primeiros sorteios, com outros embaralhamentos, e isso alargava os intervalos da maior sequência nas médias que incluem o Norte. Em 2.3, todas as réplicas usam os mesmos embaralhamentos. No Norte, com a ordem dos dias do BR-DWGD, a mudança do excesso da maior sequência passa de 0,75 (0,19 a 1,28) para 0,75 (0,49 a 1,01).
 
 ## Fontes
 
@@ -128,6 +134,8 @@ Conferência em 25/12/2026. As 21 tabelas saíram destes programas. As réplicas
 
 ## Versões
 
+**2.3** (26/12/2026). Trata os 24 dias de 2024 e 2025 em que os arquivos municipais do ERA5-Land trazem uma hora só, o último de cada mês. Na média do país, as noites de 25 °C por morador passam de 22,8 para 19,9 em 2024, de 11,9 para 8,9 em 2025 e de 8,9 para 8,7 por ano em 2006–25. As de 20 °C passam de 166,8 para 166,5 por ano em 2006–25. As noites de 25 °C em sequências de dez ou mais seguem em 2,2. Em 2050, no cenário médio, o total de 25 °C passa de 27,4 para 27,2. Nas 44 estações paulistas, a média de 2023–25 é de 1,5 noite de 25 °C por ano, e o painel, nos mesmos locais, passa de 2,8 para 2,0. O nível de confiança de 2006–25 mudou em 2.729 municípios em ao menos uma das quatro medidas, e no total de 25 °C, 2.471 passam ao nível muito alto, todos com média abaixo de 0,4 noite por ano. As tabelas e as réplicas das análises de persistência foram refeitas. Entram o teste da média dos dias vizinhos e o programa dele. DOI de todas as versões: [10.5281/zenodo.25633121](https://doi.org/10.5281/zenodo.25633121).
+
 **2.2** (25/12/2026). Corrige a referência de Manaus, cujo nível acompanhava um único registro não homogêneo, o da estação 82331. Em 2006–25, a cidade passa de 193 para 53 noites de 25 °C por ano, e a maior sequência, de 46 para 11. Na média do país, 2006–25 passa de 10,4 para 8,9 noites por morador. As noites e as sequências dos outros municípios são as mesmas da 2.1. A margem de confiança foi recalculada sem a 82331, e em 362 municípios além de Manaus o nível de 2006–25 mudou em ao menos uma das quatro medidas. Entram a validação da margem por região, os registros diários de Manaus e os programas da correção. Entram também o código e as tabelas das análises de persistência: permutação, decomposição, auditoria da referência e aquecimento uniforme. DOI [10.5281/zenodo.25643201](https://doi.org/10.5281/zenodo.25643201).
 
 **2.1** (25/12/2026). Os quantis corrigidos passam a ser postos em ordem crescente, no lugar de um máximo acumulado que empurrava as projeções para cima. Total e sequências usam a mesma máscara diária. As tabelas de sequência ganham o método e a cronologia, e a leitura com a ordem dos modelos entra em arquivo próprio. Código, README e dicionário de dados passam a acompanhar o repositório. DOI [10.5281/zenodo.25638687](https://doi.org/10.5281/zenodo.25638687).
@@ -136,8 +144,8 @@ Conferência em 25/12/2026. As 21 tabelas saíram destes programas. As réplicas
 
 ## Como citar
 
-QUEIROZ, Leonardo Rossatto. **Noites quentes nos municípios do Brasil, 1970 a 2050**. Versão 2.2. Zenodo, 2026. DOI: [10.5281/zenodo.25643201](https://doi.org/10.5281/zenodo.25643201).
+QUEIROZ, Leonardo Rossatto. **Noites quentes nos municípios do Brasil, 1970 a 2050**. Versão 2.3. Zenodo, 2026. DOI: [10.5281/zenodo.25633121](https://doi.org/10.5281/zenodo.25633121).
 
-Para citar o trabalho sem fixar a versão, use [10.5281/zenodo.25633121](https://doi.org/10.5281/zenodo.25633121), que leva sempre à mais recente.
+Esse DOI leva sempre à versão arquivada mais recente. A 2.2 está em [10.5281/zenodo.25643201](https://doi.org/10.5281/zenodo.25643201).
 
 Licença [CC BY 4.0](LICENSE).
