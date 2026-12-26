@@ -139,7 +139,7 @@ Conferência em 26/12/2026. As 24 tabelas e as réplicas nacionais foram refeita
 
 ## Versões
 
-**2.3** (26/12/2026). Trata os 24 dias de 2024 e 2025 em que os arquivos municipais do ERA5-Land trazem uma hora só, o último de cada mês. Na média do país, as noites de 25 °C por morador passam de 22,8 para 19,9 em 2024, de 11,9 para 8,9 em 2025 e de 8,9 para 8,7 por ano em 2006–25. As de 20 °C passam de 166,8 para 166,5 por ano em 2006–25. As noites de 25 °C em sequências de dez ou mais seguem em 2,2. Em 2050, no cenário médio, o total de 25 °C passa de 27,4 para 27,2. Nas 44 estações paulistas, a média de 2023–25 é de 1,5 noite de 25 °C por ano, e o painel, nos mesmos locais, passa de 2,8 para 2,0. O nível de confiança de 2006–25 mudou em 2.729 municípios em ao menos uma das quatro medidas, e no total de 25 °C, 2.471 passam ao nível muito alto, todos com média abaixo de 0,4 noite por ano. As tabelas e as réplicas das análises de persistência foram refeitas. Entram o teste da média dos dias vizinhos, a comparação de três tratamentos dos 24 dias e a verificação do bootstrap no Norte sem Manaus, com os programas deles. DOI de todas as versões: [10.5281/zenodo.25633121](https://doi.org/10.5281/zenodo.25633121).
+**2.3** (26/12/2026). Trata os 24 dias de 2024 e 2025 em que os arquivos municipais do ERA5-Land trazem uma hora só, o último de cada mês. Na média do país, as noites de 25 °C por morador passam de 22,8 para 19,9 em 2024, de 11,9 para 8,9 em 2025 e de 8,9 para 8,7 por ano em 2006–25. As de 20 °C passam de 166,8 para 166,5 por ano em 2006–25. As noites de 25 °C em sequências de dez ou mais seguem em 2,2. Em 2050, no cenário médio, o total de 25 °C passa de 27,4 para 27,2. Nas 44 estações paulistas, a média de 2023–25 é de 1,5 noite de 25 °C por ano, e o painel, nos mesmos locais, passa de 2,8 para 2,0. O nível de confiança de 2006–25 mudou em 2.729 municípios em ao menos uma das quatro medidas, e no total de 25 °C, 2.471 passam ao nível muito alto, todos com média abaixo de 0,4 noite por ano. As tabelas e as réplicas das análises de persistência foram refeitas. Entram o teste da média dos dias vizinhos, a comparação de três tratamentos dos 24 dias e a verificação do bootstrap no Norte sem Manaus, com os programas deles. DOI [10.5281/zenodo.25668335](https://doi.org/10.5281/zenodo.25668335).
 
 **2.2** (25/12/2026). Corrige a referência de Manaus, cujo nível acompanhava um único registro não homogêneo, o da estação 82331. Em 2006–25, a cidade passa de 193 para 53 noites de 25 °C por ano, e a maior sequência, de 46 para 11. Na média do país, 2006–25 passa de 10,4 para 8,9 noites por morador. As noites e as sequências dos outros municípios são as mesmas da 2.1. A margem de confiança foi recalculada sem a 82331, e em 362 municípios além de Manaus o nível de 2006–25 mudou em ao menos uma das quatro medidas. Entram a validação da margem por região, os registros diários de Manaus e os programas da correção. Entram também o código e as tabelas das análises de persistência: permutação, decomposição, auditoria da referência e aquecimento uniforme. DOI [10.5281/zenodo.25643201](https://doi.org/10.5281/zenodo.25643201).
 
@@ -149,8 +149,8 @@ Conferência em 26/12/2026. As 24 tabelas e as réplicas nacionais foram refeita
 
 ## Como citar
 
-QUEIROZ, Leonardo Rossatto. **Noites quentes nos municípios do Brasil, 1970 a 2050**. Versão 2.3. Zenodo, 2026. DOI: [10.5281/zenodo.25633121](https://doi.org/10.5281/zenodo.25633121).
+QUEIROZ, Leonardo Rossatto. **Noites quentes nos municípios do Brasil, 1970 a 2050**. Versão 2.3. Zenodo, 2026. DOI: [10.5281/zenodo.25668335](https://doi.org/10.5281/zenodo.25668335).
 
-Esse DOI leva sempre à versão arquivada mais recente. A 2.2 está em [10.5281/zenodo.25643201](https://doi.org/10.5281/zenodo.25643201).
+Para citar o trabalho sem fixar a versão, use [10.5281/zenodo.25633121](https://doi.org/10.5281/zenodo.25633121), que leva sempre à mais recente.
 
 Licença [CC BY 4.0](LICENSE).

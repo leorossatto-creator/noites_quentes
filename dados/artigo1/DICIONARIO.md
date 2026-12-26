@@ -66,6 +66,17 @@ Todas as médias nacionais e regionais são por morador, com a população do Ce
 | `minimas_iguais_pct` | Percentual dos dias em que a mínima do aeroporto e a da estação coincidem |
 | `referencia_menos_estacao_C` | Média da diferença, em °C, nas estações com 1.000 dias válidos ou mais no período |
 
+## Por que a maior sequência a 20 °C aparece como 106,5 e como 105,5
+
+São duas formas de contar as sequências que já vinham de 2005, com os mesmos dados. Na série completa, de 1970 a 2025, a sequência que começou em 2005 conta inteira em 2006, e a média do Brasil em 2006–2025 é de 106,5 noites. Nas análises que tratam 2006–2025 como um período isolado, a série começa em 1º de janeiro de 2006, a sequência é cortada ali, e a média é de 105,5.
+
+| Contagem | Brasil, 2006–2025 | Tabelas |
+|---|---|---|
+| Série completa | 106,54 | `medias_por_morador.csv`, `permutacao_series_anuais.csv` |
+| Período isolado | 105,55 | `permutacao_excesso.csv`, `decomposicao_cenarios.csv`, `sensibilidade_24_dias.csv`, `aquecimento_uniforme_regioes.csv`, `aquecimento_uniforme_municipios.csv` |
+
+A diferença está toda em 2006: 19,8 noites naquele ano, ou 0,99 na média de 20 anos. `ordem_dos_dias_media_nacional.csv` também começa em 1º de janeiro de 2006 e vai até 2023. A 25 °C, as duas contagens dão o mesmo resultado nas médias nacional e regionais. O registro diário começa em 1970, e por isso as sequências daquele ano não têm parte anterior: com o mesmo corte nos dois períodos, a comparação é de 90,0 para 105,5.
+
 ## Leitura dos intervalos
 
 Os intervalos vêm de sorteios de blocos de quatro anos. Nas estações e nos aeroportos, os locais também são sorteados, em caixas de 5°. A 25 °C, cada réplica refaz a decomposição inteira. As três partes têm intervalo próprio, e as medidas são correlacionadas entre si. Os intervalos de `decomposicao_tres_fatores.csv` saem das réplicas em `replicas/` com `a3_permutacao_decomposicao.py`. `sensibilidade_24_dias.csv` traz só estimativas pontuais.
