@@ -13,9 +13,9 @@ Autor: Leonardo Rossatto Queiroz, doutor em Ciência do Sistema Terrestre (INPE)
 |---|---|
 | `brasil.html`, `index.html`, `brasil/` | Os dois painéis e os dados de cada estado |
 | `dados/` | 21 tabelas CSV. O significado de cada campo está em [`dados/DICIONARIO.md`](dados/DICIONARIO.md) |
-| `dados/artigo1/` | 24 tabelas das análises de persistência das noites quentes, com [dicionário próprio](dados/artigo1/DICIONARIO.md), e as réplicas dos intervalos |
+| `dados/artigo1/` | 25 tabelas das análises de persistência das noites quentes, com [dicionário próprio](dados/artigo1/DICIONARIO.md), e as réplicas dos intervalos |
 | `codigo/` | Programas que geram a referência, a correção de Manaus, as contagens, a confiança, a validação e as tabelas |
-| `codigo/artigo1/` | Programas do teste de permutação, da decomposição, da auditoria, do aquecimento uniforme, do teste dos 24 dias e da verificação do bootstrap |
+| `codigo/artigo1/` | Programas do teste de permutação, da decomposição, da auditoria, do aquecimento uniforme, do teste dos 24 dias, da verificação do bootstrap e da razão com o acaso |
 | `CITATION.cff` | Como citar |
 
 ## CSV files (in English)
@@ -102,6 +102,7 @@ Cinco análises de um artigo em preparação sobre as sequências de noites quen
 | `a6_aquecimento_uniforme.py` | A base do artigo | `aquecimento_uniforme_*.csv` |
 | `a7_tratamento_dos_24_dias.py` | A base do artigo e as estações | `sensibilidade_24_dias.csv` e `validacao_da_reconstrucao.csv` |
 | `a8_verificacao_norte_sem_manaus.py` | A base do artigo e as réplicas das versões 2.2 e 2.3 | `verificacao_bootstrap_norte_sem_manaus.csv` |
+| `a9_razao_com_o_acaso.py` | As tabelas e as réplicas de `dados/artigo1/` | `razao_observado_esperado.csv` |
 | `../baixar/aeroportos_noaa.py` | Arquivos diários da NOAA/NCEI | `gsod.pkl`, a mínima diária dos aeroportos |
 
 `nucleo.py` e `nucleo_estacoes.py` guardam as contagens e as trocas usadas por esses programas. A parte pesada está em `tresf.cpp`, compilado com o `g++` na primeira execução.
@@ -117,11 +118,12 @@ python a5_auditoria.py PASTA PASTA_SAIDA PASTA_SAIDA
 python a6_aquecimento_uniforme.py PASTA_ARTIGO PASTA_SAIDA
 python a7_tratamento_dos_24_dias.py PASTA PASTA_ARTIGO PASTA_SAIDA
 python a8_verificacao_norte_sem_manaus.py PASTA_ARTIGO REPLICAS_22 ../../dados/artigo1/replicas PASTA_SAIDA
+python a9_razao_com_o_acaso.py ../../dados/artigo1 PASTA_SAIDA
 ```
 
 As réplicas nacionais levam cerca de uma hora em dois núcleos e por isso acompanham as tabelas, em `dados/artigo1/replicas/`. O comando que gera cada arquivo está no cabeçalho de `a2_replicas.py` e de `a4_estacoes_longas.py`. `REPLICAS_22` é a mesma pasta na versão 2.2 (`git show v2.2:dados/artigo1/replicas/ARQUIVO`).
 
-Conferência em 26/12/2026. As 24 tabelas e as réplicas nacionais foram refeitas com estes programas e com as sementes indicadas neles. As réplicas das estações são as mesmas da versão 2.2, porque não usam o ERA5-Land. Na versão 2.2, a correção de Manaus entrou depois dos primeiros sorteios, com outros embaralhamentos, e isso alargava os intervalos da maior sequência nas médias que incluem o Norte. Em 2.3, todas as réplicas usam os mesmos embaralhamentos. No Norte, com a ordem dos dias do BR-DWGD, a mudança do excesso da maior sequência passa de 0,75 (0,19 a 1,28) para 0,75 (0,49 a 1,01). No Norte sem Manaus, passa de 0,51 (−0,10 a 1,07) para 0,51 (0,32 a 0,70), e com outros quatro embaralhamentos os limites novos variam no máximo 0,02. A comparação completa está no [dicionário das tabelas](dados/artigo1/DICIONARIO.md).
+Conferência em 26 e 27/12/2026. As 25 tabelas e as réplicas nacionais foram refeitas com estes programas e com as sementes indicadas neles. As réplicas das estações são as mesmas da versão 2.2, porque não usam o ERA5-Land. Na versão 2.2, a correção de Manaus entrou depois dos primeiros sorteios, com outros embaralhamentos, e isso alargava os intervalos da maior sequência nas médias que incluem o Norte. Em 2.3, todas as réplicas usam os mesmos embaralhamentos. No Norte, com a ordem dos dias do BR-DWGD, a mudança do excesso da maior sequência passa de 0,75 (0,19 a 1,28) para 0,75 (0,49 a 1,01). No Norte sem Manaus, passa de 0,51 (−0,10 a 1,07) para 0,51 (0,32 a 0,70), e com outros quatro embaralhamentos os limites novos variam no máximo 0,02. A comparação completa está no [dicionário das tabelas](dados/artigo1/DICIONARIO.md).
 
 ## Fontes
 
@@ -139,7 +141,7 @@ Conferência em 26/12/2026. As 24 tabelas e as réplicas nacionais foram refeita
 
 ## Versões
 
-**2.3** (26/12/2026). Trata os 24 dias de 2024 e 2025 em que os arquivos municipais do ERA5-Land trazem uma hora só, o último de cada mês. Na média do país, as noites de 25 °C por morador passam de 22,8 para 19,9 em 2024, de 11,9 para 8,9 em 2025 e de 8,9 para 8,7 por ano em 2006–25. As de 20 °C passam de 166,8 para 166,5 por ano em 2006–25. As noites de 25 °C em sequências de dez ou mais seguem em 2,2. Em 2050, no cenário médio, o total de 25 °C passa de 27,4 para 27,2. Nas 44 estações paulistas, a média de 2023–25 é de 1,5 noite de 25 °C por ano, e o painel, nos mesmos locais, passa de 2,8 para 2,0. O nível de confiança de 2006–25 mudou em 2.729 municípios em ao menos uma das quatro medidas, e no total de 25 °C, 2.471 passam ao nível muito alto, todos com média abaixo de 0,4 noite por ano. As tabelas e as réplicas das análises de persistência foram refeitas. Entram o teste da média dos dias vizinhos, a comparação de três tratamentos dos 24 dias e a verificação do bootstrap no Norte sem Manaus, com os programas deles. DOI [10.5281/zenodo.25668335](https://doi.org/10.5281/zenodo.25668335).
+**2.3** (26/12/2026). Trata os 24 dias de 2024 e 2025 em que os arquivos municipais do ERA5-Land trazem uma hora só, o último de cada mês. Na média do país, as noites de 25 °C por morador passam de 22,8 para 19,9 em 2024, de 11,9 para 8,9 em 2025 e de 8,9 para 8,7 por ano em 2006–25. As de 20 °C passam de 166,8 para 166,5 por ano em 2006–25. As noites de 25 °C em sequências de dez ou mais seguem em 2,2. Em 2050, no cenário médio, o total de 25 °C passa de 27,4 para 27,2. Nas 44 estações paulistas, a média de 2023–25 é de 1,5 noite de 25 °C por ano, e o painel, nos mesmos locais, passa de 2,8 para 2,0. O nível de confiança de 2006–25 mudou em 2.729 municípios em ao menos uma das quatro medidas, e no total de 25 °C, 2.471 passam ao nível muito alto, todos com média abaixo de 0,4 noite por ano. As tabelas e as réplicas das análises de persistência foram refeitas. Entram o teste da média dos dias vizinhos, a comparação de três tratamentos dos 24 dias e a verificação do bootstrap no Norte sem Manaus, com os programas deles. DOI [10.5281/zenodo.25668335](https://doi.org/10.5281/zenodo.25668335). A tabela da razão entre o observado e o esperado ao acaso entrou em 27/12/2026, depois do arquivamento.
 
 **2.2** (25/12/2026). Corrige a referência de Manaus, cujo nível acompanhava um único registro não homogêneo, o da estação 82331. Em 2006–25, a cidade passa de 193 para 53 noites de 25 °C por ano, e a maior sequência, de 46 para 11. Na média do país, 2006–25 passa de 10,4 para 8,9 noites por morador. As noites e as sequências dos outros municípios são as mesmas da 2.1. A margem de confiança foi recalculada sem a 82331, e em 362 municípios além de Manaus o nível de 2006–25 mudou em ao menos uma das quatro medidas. Entram a validação da margem por região, os registros diários de Manaus e os programas da correção. Entram também o código e as tabelas das análises de persistência: permutação, decomposição, auditoria da referência e aquecimento uniforme. DOI [10.5281/zenodo.25643201](https://doi.org/10.5281/zenodo.25643201).
 

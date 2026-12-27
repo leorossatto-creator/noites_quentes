@@ -32,6 +32,7 @@ Todas as médias nacionais e regionais são por morador, com a população do Ce
 | `sensibilidade_24_dias.csv` | 216 | limiar, região, medida e tratamento | Médias, excesso e decomposição com a média dos dias vizinhos, com a exclusão e com a reconstrução dos 24 dias |
 | `validacao_da_reconstrucao.csv` | 6 | região | Erro da média dos vizinhos e da reconstrução nos fins de mês de 2009 a 2023, que têm dado |
 | `verificacao_bootstrap_norte_sem_manaus.csv` | 38 | ordem dos dias, medida e conjunto | Intervalos no Norte sem Manaus a 25 °C, nas versões 2.2 e 2.3 e com outros embaralhamentos |
+| `razao_observado_esperado.csv` | 70 | ordem dos dias, região e medida | Razão entre o observado e o esperado ao acaso nos dois períodos a 25 °C, e a mudança dela, com intervalos |
 
 `replicas/` guarda as réplicas do bootstrap, de onde saem os intervalos da decomposição. O conteúdo de cada arquivo está descrito em `a2_replicas.py` e `a4_estacoes_longas.py`. `verificacao_dados_22_ordem_era5land.npz` serve só à verificação do Norte sem Manaus: são as 400 réplicas de `a2_replicas.py` refeitas com os dados da versão 2.2.
 
@@ -45,6 +46,8 @@ Todas as médias nacionais e regionais são por morador, com a população do Ce
 | `ordem_dos_dias`, `fonte_da_ordem` | Base que dá a ordem dos dias. As noites quentes de cada mês não mudam com ela |
 | `esperado_ao_acaso` | Média sobre as ordens possíveis dos dias dentro de cada mês. Exata nas sequências de 5, 7, 10 e 14 ou mais, e média de séries embaralhadas na maior sequência |
 | `excesso`, `razao` | Observado menos esperado, e observado dividido pelo esperado |
+| `razao_1970_1989`, `razao_periodo_recente`, `mudanca_da_razao` | A mesma razão em cada período, e a segunda menos a primeira |
+| `razao_so_com_a_frequencia_recente`, `observado_so_com_a_frequencia_recente` | Razão e valor observado quando só a frequência passa a ser a do período recente |
 | `periodo_da_ordem`, `periodo_da_distribuicao_entre_anos`, `periodo_da_frequencia` | De qual período vem cada fator no cenário: 1 é 1970–1989, 2 é o período recente |
 | `excesso_periodo_recente` | 2006–2025 com a ordem do ERA5-Land, 2006–2023 com a do BR-DWGD |
 | `frequencia`, `distribuicao_entre_anos`, `ordem_dos_dias` | Parte de cada fator na mudança do excesso, em noites (valor de Shapley). As três somam a mudança |
@@ -76,6 +79,19 @@ São duas formas de contar as sequências que já vinham de 2005, com os mesmos 
 | Período isolado | 105,55 | `permutacao_excesso.csv`, `decomposicao_cenarios.csv`, `sensibilidade_24_dias.csv`, `aquecimento_uniforme_regioes.csv`, `aquecimento_uniforme_municipios.csv` |
 
 A diferença está toda em 2006: 19,8 noites naquele ano, ou 0,99 na média de 20 anos. `ordem_dos_dias_media_nacional.csv` também começa em 1º de janeiro de 2006 e vai até 2023. A 25 °C, as duas contagens dão o mesmo resultado nas médias nacional e regionais. O registro diário começa em 1970, e por isso as sequências daquele ano não têm parte anterior: com o mesmo corte nos dois períodos, a comparação é de 90,0 para 105,5.
+
+## O excesso cresce e a razão com o acaso cai
+
+As duas medidas partem dos mesmos números. A 25 °C, na média do Brasil, as noites em sequências de dez ou mais passam de 0,23 para 2,16, e as esperadas ao acaso, de 0,08 para 1,20. O excesso sobe de 0,16 para 0,96, e a razão cai de 3,0 para 1,8. Isso acontece porque a base ao acaso cresce mais depressa que o excesso quando a frequência aumenta. Só com a frequência do período recente, a razão já vai a 1,9.
+
+| Brasil, ordem dos dias do ERA5-Land | 1970–1989 | 2006–2025 | Mudança |
+|---|---|---|---|
+| Sequências de 5 ou mais | 2,6 (2,3 a 3,4) | 1,6 (1,5 a 1,8) | −1,0 (−1,8 a −0,6) |
+| 7 ou mais | 2,9 (2,3 a 4,0) | 1,7 (1,6 a 2,0) | −1,2 (−2,2 a −0,5) |
+| 10 ou mais | 3,0 (2,0 a 5,1) | 1,8 (1,7 a 2,1) | −1,2 (−3,3 a −0,1) |
+| 14 ou mais | 2,2 (1,5 a 6,8) | 1,9 (1,7 a 2,3) | −0,4 (−5,0 a 0,6) |
+
+O intervalo da mudança inclui zero nas sequências de 14 ou mais. Sem Manaus, inclui zero também nas de 10 ou mais, por pouco: −1,2 (−3,7 a 0,1). Com a ordem dos dias do BR-DWGD, a queda nas de 10 ou mais é de 0,7 (0,2 a 1,5), e de 0,8 (0,2 a 1,6) sem Manaus. A estimativa vem de todas as células habitadas, e o intervalo, das réplicas, que juntam as células em classes de 0,2 °C. A tabela deixa de fora as linhas em que se esperam menos de 0,01 noite em 1970–1989.
 
 ## Leitura dos intervalos
 
