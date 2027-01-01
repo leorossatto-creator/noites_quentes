@@ -1,0 +1,99 @@
+﻿conta;limiar_C;regiao;periodo;item;valor;ic95_inf;ic95_sup;erro_padrao;n;unidade
+tendência por morador;25;Brasil;1970-2017;inclinação de Theil-Sen;1,4121;1,0413;1,8894;;48;noites por década
+tendência por morador;25;Brasil;1970-2025;inclinação de Theil-Sen;1,6003;1,2259;1,9932;;56;noites por década
+tendência por morador;25;Norte;1970-2017;inclinação de Theil-Sen;2,8306;1,8337;4,8731;;48;noites por década
+tendência por morador;25;Norte;1970-2025;inclinação de Theil-Sen;3,3221;2,1741;4,826;;56;noites por década
+tendência por morador;25;Nordeste;1970-2017;inclinação de Theil-Sen;3,6367;2,484;4,7781;;48;noites por década
+tendência por morador;25;Nordeste;1970-2025;inclinação de Theil-Sen;4,1497;3,1557;5,2038;;56;noites por década
+tendência por morador;25;Centro-Oeste;1970-2017;inclinação de Theil-Sen;0,5;0,3334;0,7269;;48;noites por década
+tendência por morador;25;Centro-Oeste;1970-2025;inclinação de Theil-Sen;0,6677;0,4566;0,9416;;56;noites por década
+tendência por morador;25;Sudeste;1970-2017;inclinação de Theil-Sen;0,2383;0,1016;0,3959;;48;noites por década
+tendência por morador;25;Sudeste;1970-2025;inclinação de Theil-Sen;0,2488;0,1284;0,3888;;56;noites por década
+tendência por morador;25;Sul;1970-2017;inclinação de Theil-Sen;0,0075;-0,0059;0,0357;;48;noites por década
+tendência por morador;25;Sul;1970-2025;inclinação de Theil-Sen;0,0266;0,0026;0,0515;;56;noites por década
+tendência por morador;25;Brasil sem Manaus;1970-2017;inclinação de Theil-Sen;1,353;1,0054;1,8087;;48;noites por década
+tendência por morador;25;Brasil sem Manaus;1970-2025;inclinação de Theil-Sen;1,5367;1,172;1,9385;;56;noites por década
+tendência por morador;25;Norte sem Manaus;1970-2017;inclinação de Theil-Sen;2,3296;1,742;3,3208;;48;noites por década
+tendência por morador;25;Norte sem Manaus;1970-2025;inclinação de Theil-Sen;2,6635;2,0209;3,734;;56;noites por década
+tendência por morador;25;Manaus;1970-2017;inclinação de Theil-Sen;5,3296;0,8038;11,5212;;48;noites por década
+tendência por morador;25;Manaus;1970-2025;inclinação de Theil-Sen;5,7814;1,9996;10,4629;;56;noites por década
+tendência por morador;20;Brasil;1970-2017;inclinação de Theil-Sen;5,8904;3,9414;7,95;;48;noites por década
+tendência por morador;20;Brasil;1970-2025;inclinação de Theil-Sen;5,8126;4,129;7,4997;;56;noites por década
+tendência por morador;20;Norte;1970-2017;inclinação de Theil-Sen;3,5863;2,3493;4,8361;;48;noites por década
+tendência por morador;20;Norte;1970-2025;inclinação de Theil-Sen;2,8902;1,97;3,7994;;56;noites por década
+tendência por morador;20;Nordeste;1970-2017;inclinação de Theil-Sen;5,6206;3,2071;7,9444;;48;noites por década
+tendência por morador;20;Nordeste;1970-2025;inclinação de Theil-Sen;5,6062;3,8674;7,4934;;56;noites por década
+tendência por morador;20;Centro-Oeste;1970-2017;inclinação de Theil-Sen;11,9744;9,238;14,4954;;48;noites por década
+tendência por morador;20;Centro-Oeste;1970-2025;inclinação de Theil-Sen;11,4353;9,2117;13,7263;;56;noites por década
+tendência por morador;20;Sudeste;1970-2017;inclinação de Theil-Sen;6,0359;3,8638;8,5533;;48;noites por década
+tendência por morador;20;Sudeste;1970-2025;inclinação de Theil-Sen;6,0975;4,1522;8,2368;;56;noites por década
+tendência por morador;20;Sul;1970-2017;inclinação de Theil-Sen;3,9207;1,96;5,5638;;48;noites por década
+tendência por morador;20;Sul;1970-2025;inclinação de Theil-Sen;3,5876;1,9759;5,1676;;56;noites por década
+tendência por morador;20;Brasil sem Manaus;1970-2017;inclinação de Theil-Sen;5,9466;3,9829;8,03;;48;noites por década
+tendência por morador;20;Brasil sem Manaus;1970-2025;inclinação de Theil-Sen;5,8635;4,1696;7,5756;;56;noites por década
+tendência por morador;20;Norte sem Manaus;1970-2017;inclinação de Theil-Sen;4,0494;2,6614;5,3985;;48;noites por década
+tendência por morador;20;Norte sem Manaus;1970-2025;inclinação de Theil-Sen;3,2748;2,22;4,2771;;56;noites por década
+tendência por morador;20;Manaus;1970-2017;inclinação de Theil-Sen;0,0316;0,0008;0,3295;;48;noites por década
+tendência por morador;20;Manaus;1970-2025;inclinação de Theil-Sen;0,0192;-0,0037;0,24;;56;noites por década
+tendência nos municípios com estação convencional;20;Brasil;1970-2017;média das inclinações de Theil-Sen;6,3291;;;0,5496;134;noites por década
+tendência nos municípios com estação convencional;20;Brasil;registros a partir de 1961;tendência publicada nas estações (Regoto et al. 2021);11,59;;;0,96;247;noites por década
+tendência nos municípios com estação convencional;20;Norte;1970-2017;média das inclinações de Theil-Sen;4,0805;;;1,0774;29;noites por década
+tendência nos municípios com estação convencional;20;Norte;registros a partir de 1961;tendência publicada nas estações (Regoto et al. 2021);12,65;;;2,28;;noites por década
+tendência nos municípios com estação convencional;20;Nordeste;1970-2017;média das inclinações de Theil-Sen;5,442;;;0,8381;46;noites por década
+tendência nos municípios com estação convencional;20;Nordeste;registros a partir de 1961;tendência publicada nas estações (Regoto et al. 2021);11,6;;;1,92;;noites por década
+tendência nos municípios com estação convencional;20;Centro-Oeste;1970-2017;média das inclinações de Theil-Sen;14,2665;;;1,6044;17;noites por década
+tendência nos municípios com estação convencional;20;Centro-Oeste;registros a partir de 1961;tendência publicada nas estações (Regoto et al. 2021);16,93;;;4,22;;noites por década
+tendência nos municípios com estação convencional;20;Sudeste;1970-2017;média das inclinações de Theil-Sen;6,9005;;;0,9963;28;noites por década
+tendência nos municípios com estação convencional;20;Sudeste;registros a partir de 1961;tendência publicada nas estações (Regoto et al. 2021);11,93;;;1,2;;noites por década
+tendência nos municípios com estação convencional;20;Sul;1970-2017;média das inclinações de Theil-Sen;3,1204;;;0,8392;14;noites por década
+tendência nos municípios com estação convencional;20;Sul;registros a partir de 1961;tendência publicada nas estações (Regoto et al. 2021);5,12;;;1,03;;noites por década
+deriva da referência em noites;20;Brasil;1970-1989 a 2006-2023;estação menos referência;0,212;0,112;0,311;;72;°C
+deriva da referência em noites;20;Brasil;2006-2025;noites equivalentes no aquecimento uniforme;7,4404;3,9308;10,9044;;;noites por ano
+parcela do Norte e do Nordeste;25;Norte e Nordeste;2006-2025;parcela das noites do país;87,425;;;;;%
+parcela do Norte e do Nordeste;;Norte;;peso da região na média do país;8,5422;;;;;%
+parcela do Norte e do Nordeste;;Nordeste;;peso da região na média do país;26,9177;;;;;%
+parcela do Norte e do Nordeste;;Centro-Oeste;;peso da região na média do país;8,0217;;;;;%
+parcela do Norte e do Nordeste;;Sudeste;;peso da região na média do país;41,7767;;;;;%
+parcela do Norte e do Nordeste;;Sul;;peso da região na média do país;14,7421;;;;;%
+degraus das estações longas;;Brasil;;degraus para cima na estação;60,0;;;;91;estações
+degraus das estações longas;;Brasil;;degraus para baixo na estação;31,0;;;;91;estações
+degraus das estações longas;;Brasil;;mediana do degrau;0,38;;;;91;°C
+degraus das estações longas;;Brasil;;degraus de 0,75 °C ou mais;31,0;;;;91;estações
+degraus das estações longas;;Brasil;;para cima, de 0,75 °C ou mais;17,0;;;;91;estações
+degraus das estações longas;;Brasil;;para baixo, de 0,75 °C ou mais;14,0;;;;91;estações
+degraus das estações longas;;Norte;;degraus para cima na estação;17,0;;;;23;estações
+degraus das estações longas;;Norte;;degraus para baixo na estação;6,0;;;;23;estações
+degraus das estações longas;;Norte;;mediana do degrau;0,59;;;;23;°C
+degraus das estações longas;;Norte;;degraus de 0,75 °C ou mais;12,0;;;;23;estações
+degraus das estações longas;;Norte;;para cima, de 0,75 °C ou mais;8,0;;;;23;estações
+degraus das estações longas;;Norte;;para baixo, de 0,75 °C ou mais;4,0;;;;23;estações
+degraus das estações longas;;Nordeste;;degraus para cima na estação;12,0;;;;27;estações
+degraus das estações longas;;Nordeste;;degraus para baixo na estação;15,0;;;;27;estações
+degraus das estações longas;;Nordeste;;mediana do degrau;-0,4;;;;27;°C
+degraus das estações longas;;Nordeste;;degraus de 0,75 °C ou mais;10,0;;;;27;estações
+degraus das estações longas;;Nordeste;;para cima, de 0,75 °C ou mais;3,0;;;;27;estações
+degraus das estações longas;;Nordeste;;para baixo, de 0,75 °C ou mais;7,0;;;;27;estações
+degraus das estações longas;;Centro-Oeste;;degraus para cima na estação;8,0;;;;12;estações
+degraus das estações longas;;Centro-Oeste;;degraus para baixo na estação;4,0;;;;12;estações
+degraus das estações longas;;Centro-Oeste;;mediana do degrau;0,31;;;;12;°C
+degraus das estações longas;;Centro-Oeste;;degraus de 0,75 °C ou mais;3,0;;;;12;estações
+degraus das estações longas;;Centro-Oeste;;para cima, de 0,75 °C ou mais;1,0;;;;12;estações
+degraus das estações longas;;Centro-Oeste;;para baixo, de 0,75 °C ou mais;2,0;;;;12;estações
+degraus das estações longas;;Sudeste;;degraus para cima na estação;14,0;;;;17;estações
+degraus das estações longas;;Sudeste;;degraus para baixo na estação;3,0;;;;17;estações
+degraus das estações longas;;Sudeste;;mediana do degrau;0,6;;;;17;°C
+degraus das estações longas;;Sudeste;;degraus de 0,75 °C ou mais;4,0;;;;17;estações
+degraus das estações longas;;Sudeste;;para cima, de 0,75 °C ou mais;4,0;;;;17;estações
+degraus das estações longas;;Sudeste;;para baixo, de 0,75 °C ou mais;0,0;;;;17;estações
+degraus das estações longas;;Sul;;degraus para cima na estação;9,0;;;;12;estações
+degraus das estações longas;;Sul;;degraus para baixo na estação;3,0;;;;12;estações
+degraus das estações longas;;Sul;;mediana do degrau;0,3;;;;12;°C
+degraus das estações longas;;Sul;;degraus de 0,75 °C ou mais;2,0;;;;12;estações
+degraus das estações longas;;Sul;;para cima, de 0,75 °C ou mais;1,0;;;;12;estações
+degraus das estações longas;;Sul;;para baixo, de 0,75 °C ou mais;1,0;;;;12;estações
+estações no município de São Paulo;20;São Paulo (SP);2009-2025;estação A771, automática;34,4;;;;;noites por ano
+estações no município de São Paulo;20;São Paulo (SP);2009-2025;painel na célula da estação A771;33,0;;;;;noites por ano
+estações no município de São Paulo;20;São Paulo (SP);2009-2025;estação A701, automática;59,6;;;;;noites por ano
+estações no município de São Paulo;20;São Paulo (SP);2009-2025;painel na célula da estação A701;37,3;;;;;noites por ano
+estações no município de São Paulo;20;São Paulo (SP);2009-2025;estação 83781, convencional;63,1;;;;;noites por ano
+estações no município de São Paulo;20;São Paulo (SP);2009-2025;painel na célula da estação 83781;38,7;;;;;noites por ano

@@ -13,9 +13,9 @@ Autor: Leonardo Rossatto Queiroz, doutor em Ciência do Sistema Terrestre (INPE)
 |---|---|
 | `brasil.html`, `index.html`, `brasil/` | Os dois painéis e os dados de cada estado |
 | `dados/` | 21 tabelas CSV. O significado de cada campo está em [`dados/DICIONARIO.md`](dados/DICIONARIO.md) |
-| `dados/artigo1/` | 25 tabelas das análises de persistência das noites quentes, com [dicionário próprio](dados/artigo1/DICIONARIO.md), e as réplicas dos intervalos |
+| `dados/artigo1/` | 26 tabelas das análises de persistência das noites quentes, com [dicionário próprio](dados/artigo1/DICIONARIO.md), e as réplicas dos intervalos |
 | `codigo/` | Programas que geram a referência, a correção de Manaus, as contagens, a confiança, a validação e as tabelas |
-| `codigo/artigo1/` | Programas do teste de permutação, da decomposição, da auditoria, do aquecimento uniforme, do teste dos 24 dias, da verificação do bootstrap e da razão com o acaso |
+| `codigo/artigo1/` | Programas do teste de permutação, da decomposição, da auditoria, do aquecimento uniforme, do teste dos 24 dias, da verificação do bootstrap, da razão com o acaso e do confronto com a literatura |
 | `CITATION.cff` | Como citar |
 
 ## CSV files (in English)
@@ -103,6 +103,7 @@ Cinco análises de um artigo em preparação sobre as sequências de noites quen
 | `a7_tratamento_dos_24_dias.py` | A base do artigo e as estações | `sensibilidade_24_dias.csv` e `validacao_da_reconstrucao.csv` |
 | `a8_verificacao_norte_sem_manaus.py` | A base do artigo e as réplicas das versões 2.2 e 2.3 | `verificacao_bootstrap_norte_sem_manaus.csv` |
 | `a9_razao_com_o_acaso.py` | As tabelas e as réplicas de `dados/artigo1/` | `razao_observado_esperado.csv` |
+| `a10_confronto_com_a_literatura.py` | As tabelas de `dados/` e de `dados/artigo1/` | `confronto_com_a_literatura.csv` |
 | `../baixar/aeroportos_noaa.py` | Arquivos diários da NOAA/NCEI | `gsod.pkl`, a mínima diária dos aeroportos |
 
 `nucleo.py` e `nucleo_estacoes.py` guardam as contagens e as trocas usadas por esses programas. A parte pesada está em `tresf.cpp`, compilado com o `g++` na primeira execução.
@@ -119,11 +120,14 @@ python a6_aquecimento_uniforme.py PASTA_ARTIGO PASTA_SAIDA
 python a7_tratamento_dos_24_dias.py PASTA PASTA_ARTIGO PASTA_SAIDA
 python a8_verificacao_norte_sem_manaus.py PASTA_ARTIGO REPLICAS_22 ../../dados/artigo1/replicas PASTA_SAIDA
 python a9_razao_com_o_acaso.py ../../dados/artigo1 PASTA_SAIDA
+python a10_confronto_com_a_literatura.py ../../dados PASTA_SAIDA
 ```
 
 As réplicas nacionais levam cerca de uma hora em dois núcleos e por isso acompanham as tabelas, em `dados/artigo1/replicas/`. O comando que gera cada arquivo está no cabeçalho de `a2_replicas.py` e de `a4_estacoes_longas.py`. `REPLICAS_22` é a mesma pasta na versão 2.2 (`git show v2.2:dados/artigo1/replicas/ARQUIVO`).
 
 Conferência em 26 e 27/12/2026. As 25 tabelas e as réplicas nacionais foram refeitas com estes programas e com as sementes indicadas neles. As réplicas das estações são as mesmas da versão 2.2, porque não usam o ERA5-Land. Na versão 2.2, a correção de Manaus entrou depois dos primeiros sorteios, com outros embaralhamentos, e isso alargava os intervalos da maior sequência nas médias que incluem o Norte. Em 2.3, todas as réplicas usam os mesmos embaralhamentos. No Norte, com a ordem dos dias do BR-DWGD, a mudança do excesso da maior sequência passa de 0,75 (0,19 a 1,28) para 0,75 (0,49 a 1,01). No Norte sem Manaus, passa de 0,51 (−0,10 a 1,07) para 0,51 (0,32 a 0,70), e com outros quatro embaralhamentos os limites novos variam no máximo 0,02. A comparação completa está no [dicionário das tabelas](dados/artigo1/DICIONARIO.md).
+
+Em 01/01/2027 entrou a tabela `confronto_com_a_literatura.csv`, que `a10_confronto_com_a_literatura.py` grava a partir das tabelas publicadas, com as versões do `requirements.txt`. Ela põe a tendência das noites a 20 °C na referência ao lado da publicada nas estações (Regoto et al. 2021, [10.1002/joc.7119](https://doi.org/10.1002/joc.7119)) e traduz em noites a diferença de aquecimento entre a referência e as estações longas.
 
 ## Fontes
 

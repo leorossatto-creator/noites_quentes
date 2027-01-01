@@ -1,6 +1,6 @@
 # Tabelas do artigo sobre a persistência das noites quentes
 
-Resultados do teste de permutação, da decomposição em três fatores, da auditoria da referência, do aquecimento uniforme, do tratamento dos 24 dias de 2024 e 2025 e da verificação do bootstrap, com Manaus corrigida. Os programas estão em [`codigo/artigo1`](../../codigo/artigo1). O formato é o mesmo das outras tabelas: ponto e vírgula, vírgula decimal e UTF-8 com BOM.
+Resultados do teste de permutação, da decomposição em três fatores, da auditoria da referência, do aquecimento uniforme, do tratamento dos 24 dias de 2024 e 2025, da verificação do bootstrap e do confronto com a literatura, com Manaus corrigida. Os programas estão em [`codigo/artigo1`](../../codigo/artigo1). O formato é o mesmo das outras tabelas: ponto e vírgula, vírgula decimal e UTF-8 com BOM.
 
 Todas as médias nacionais e regionais são por morador, com a população do Censo 2022. As noites são contadas por ano.
 
@@ -33,6 +33,7 @@ Todas as médias nacionais e regionais são por morador, com a população do Ce
 | `validacao_da_reconstrucao.csv` | 6 | região | Erro da média dos vizinhos e da reconstrução nos fins de mês de 2009 a 2023, que têm dado |
 | `verificacao_bootstrap_norte_sem_manaus.csv` | 38 | ordem dos dias, medida e conjunto | Intervalos no Norte sem Manaus a 25 °C, nas versões 2.2 e 2.3 e com outros embaralhamentos |
 | `razao_observado_esperado.csv` | 70 | ordem dos dias, região e medida | Razão entre o observado e o esperado ao acaso nos dois períodos a 25 °C, e a mudança dela, com intervalos |
+| `confronto_com_a_literatura.csv` | 98 | conta, limiar, região, período e item | Tendência das noites por morador e nos municípios com estação convencional, ao lado da publicada nas estações; diferença de aquecimento entre referência e estações, em noites; parcela do Norte e do Nordeste a 25 °C; degraus das estações longas; estações do município de São Paulo |
 
 `replicas/` guarda as réplicas do bootstrap, de onde saem os intervalos da decomposição. O conteúdo de cada arquivo está descrito em `a2_replicas.py` e `a4_estacoes_longas.py`. `verificacao_dados_22_ordem_era5land.npz` serve só à verificação do Norte sem Manaus: são as 400 réplicas de `a2_replicas.py` refeitas com os dados da versão 2.2.
 
@@ -68,6 +69,9 @@ Todas as médias nacionais e regionais são por morador, com a população do Ce
 | `municipio`, `uf` em `auditoria_aeroportos.csv` | Município da célula habitada mais próxima do aeroporto, usada para ler o ERA5-Land e o BR-DWGD |
 | `minimas_iguais_pct` | Percentual dos dias em que a mínima do aeroporto e a da estação coincidem |
 | `referencia_menos_estacao_C` | Média da diferença, em °C, nas estações com 1.000 dias válidos ou mais no período |
+| `conta`, `item` | Em `confronto_com_a_literatura.csv`, a conta a que a linha pertence, entre as seis descritas no cabeçalho de `a10_confronto_com_a_literatura.py`, e o valor que a linha traz. Nessa tabela, `regiao` traz também `Norte e Nordeste` e `São Paulo (SP)` |
+| `periodo` em `confronto_com_a_literatura.csv` | Anos a que o valor se refere. Vazio nos degraus e nos pesos das regiões |
+| `valor`, `erro_padrao`, `n`, `unidade` | O valor, o erro-padrão onde ele é uma média, o número de anos, municípios ou estações na conta, e a unidade. As tendências de Regoto et al. (2021) entram como constantes, com o erro-padrão publicado |
 
 ## Por que a maior sequência a 20 °C aparece como 106,5 e como 105,5
 
